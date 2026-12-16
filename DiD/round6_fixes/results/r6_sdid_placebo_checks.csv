@@ -1,0 +1,17 @@
+"check","outcome","pseudo_treated","estimate","se_placebo","pre_fit_rmse"
+"state placebo","public_share","Andhra Pradesh",-2.16265270725844,1.6805938592488,1.49963512662455
+"state placebo","public_share","Karnataka",2.20937222559163,1.51827677778171,1.32187523615797
+"state placebo","public_share","Maharashtra",-1.11967146385203,2.08357053042321,2.37359607053854
+"time placebo (fake start Dec 2016, pre-period data only)","public_share","Telangana",2.35428440054342,1.15909455132562,1.43338941782648
+"state placebo","private_share","Andhra Pradesh",2.16088798271685,1.77126154641377,1.47858019494193
+"state placebo","private_share","Karnataka",-2.55121147891482,1.50526867989435,1.38031253084022
+"state placebo","private_share","Maharashtra",1.179640838601,2.21995720492987,2.40118082198556
+"time placebo (fake start Dec 2016, pre-period data only)","private_share","Telangana",-1.83018415165841,1.13016447171644,1.4214859147773
+"state placebo","public_share_of_institutional","Andhra Pradesh",-1.88018387871679,1.76808160862063,1.49938121181426
+"state placebo","public_share_of_institutional","Karnataka",2.43973263362173,1.50869170473512,1.36070656644191
+"state placebo","public_share_of_institutional","Maharashtra",-1.28953591238058,2.18794077903516,2.39795649650063
+"time placebo (fake start Dec 2016, pre-period data only)","public_share_of_institutional","Telangana",2.11247060781736,1.13381393906237,1.43291655654752
+"state placebo","public_cs_rate","Andhra Pradesh",-1.12266805255592,0.930760392269594,0.75453595575516
+"state placebo","public_cs_rate","Karnataka",0.379261372740047,0.842513244110659,0.696829061965493
+"state placebo","public_cs_rate","Maharashtra",0.715699399474888,1.27413094251801,0.754753776974712
+"time placebo (fake start Dec 2016, pre-period data only)","public_cs_rate","Telangana",2.09402451734811,0.988485744204452,0.459044400058348

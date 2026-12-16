@@ -1,0 +1,1381 @@
+controls,outcome,model,month,gap
+AP,public_share,state,2016-04,3.9649412796971006
+AP,public_share,state,2016-05,4.95121721625798
+AP,public_share,state,2016-06,1.8617741034032491
+AP,public_share,state,2016-07,3.2556507492662377
+AP,public_share,state,2016-08,7.563512152482865
+AP,public_share,state,2016-09,1.5686229263099563
+AP,public_share,state,2016-10,-1.6228880898378293
+AP,public_share,state,2016-11,4.251357740748439
+AP,public_share,state,2016-12,2.3294421371836904
+AP,public_share,state,2017-01,4.199458570418578
+AP,public_share,state,2017-02,7.030939590920454
+AP,public_share,state,2017-03,5.5272029208699465
+AP,public_share,state,2017-04,4.870776365064273
+AP,public_share,state,2017-05,6.106840021295653
+AP,public_share,state,2017-07,9.984187403564675
+AP,public_share,state,2017-08,11.131083787758222
+AP,public_share,state,2017-09,7.322539242470285
+AP,public_share,state,2017-10,8.44346178292782
+AP,public_share,state,2017-11,9.019482441614933
+AP,public_share,state,2017-12,11.133192010470914
+AP,public_share,state,2018-01,11.642408485424987
+AP,public_share,state,2018-02,13.096368112860915
+AP,public_share,state,2018-03,11.757803574414027
+AP,public_share,state,2018-04,11.890983324270294
+AP,public_share,state,2018-05,13.087535391907139
+AP,public_share,state,2018-06,12.069422767407566
+AP,public_share,state,2018-07,11.687916229275935
+AP,public_share,state,2018-08,9.070799823174575
+AP,public_share,state,2018-09,10.884284723934655
+AP,public_share,state,2018-10,8.108905532273148
+AP,public_share,state,2018-11,10.248610138289493
+AP,public_share,state,2018-12,12.898518035076421
+AP,public_share,state,2019-01,5.577585650275118
+AP,public_share,state,2019-02,6.307190092315388
+AP,public_share,state,2019-03,12.389893613655907
+AP,public_share,state,2019-04,5.7080131150407
+AP,public_share,state,2019-05,3.76634508652932
+AP,public_share,state,2019-06,1.5439605601340674
+AP,public_share,state,2019-07,7.863574805036684
+AP,public_share,state,2019-08,5.693606763992648
+AP,public_share,state,2019-09,5.865304259141311
+AP,public_share,state,2019-10,5.458265357328095
+AP,public_share,state,2019-11,6.032761062139279
+AP,public_share,state,2019-12,8.400073924162939
+AP,public_share,state,2020-01,7.306410679857784
+AP,public_share,state,2020-02,6.233934264105933
+AP,public_share,district W,2016-04,0.34182805291266183
+AP,public_share,district W,2016-05,0.6783219013768853
+AP,public_share,district W,2016-06,-2.194238393746883
+AP,public_share,district W,2016-07,-0.07961160748888729
+AP,public_share,district W,2016-08,2.968383027373205
+AP,public_share,district W,2016-09,-2.2166707588157584
+AP,public_share,district W,2016-10,-6.129299928148418
+AP,public_share,district W,2016-11,-0.031595539524186034
+AP,public_share,district W,2016-12,-2.2088154979015853
+AP,public_share,district W,2017-01,-0.08705815530930172
+AP,public_share,district W,2017-02,2.9155010835165234
+AP,public_share,district W,2017-03,0.9084512708394181
+AP,public_share,district W,2017-04,1.5529249147040094
+AP,public_share,district W,2017-05,3.581879630212316
+AP,public_share,district W,2017-07,6.416351259005758
+AP,public_share,district W,2017-08,7.7548344234237465
+AP,public_share,district W,2017-09,4.230516563871266
+AP,public_share,district W,2017-10,4.908983145544258
+AP,public_share,district W,2017-11,5.930539956660283
+AP,public_share,district W,2017-12,7.340070614929604
+AP,public_share,district W,2018-01,8.07351018512998
+AP,public_share,district W,2018-02,9.997773176374954
+AP,public_share,district W,2018-03,8.415298185067893
+AP,public_share,district W,2018-04,9.051352560303059
+AP,public_share,district W,2018-05,10.066382099635492
+AP,public_share,district W,2018-06,9.708978647693442
+AP,public_share,district W,2018-07,9.288060100012169
+AP,public_share,district W,2018-08,7.097998040874302
+AP,public_share,district W,2018-09,8.033832270114878
+AP,public_share,district W,2018-10,5.613703538562988
+AP,public_share,district W,2018-11,7.461057776794427
+AP,public_share,district W,2018-12,9.89314381835868
+AP,public_share,district W,2019-01,4.541370349192903
+AP,public_share,district W,2019-02,5.428783396531208
+AP,public_share,district W,2019-03,10.605531411318703
+AP,public_share,district W,2019-04,4.373071728396474
+AP,public_share,district W,2019-05,2.6498745141130136
+AP,public_share,district W,2019-06,1.2274996983304862
+AP,public_share,district W,2019-07,6.313560397775069
+AP,public_share,district W,2019-08,4.18387741661202
+AP,public_share,district W,2019-09,4.488741357627426
+AP,public_share,district W,2019-10,4.102722666964304
+AP,public_share,district W,2019-11,4.898243053998929
+AP,public_share,district W,2019-12,7.174271448661205
+AP,public_share,district W,2020-01,6.640375678072294
+AP,public_share,district W,2020-02,6.029972228930544
+AP,public_share,district U,2016-04,-1.1662836515104305
+AP,public_share,district U,2016-05,-0.19547418635035763
+AP,public_share,district U,2016-06,-2.5683548448237885
+AP,public_share,district U,2016-07,-0.9268100036637694
+AP,public_share,district U,2016-08,2.77025809907315
+AP,public_share,district U,2016-09,-2.422113147590142
+AP,public_share,district U,2016-10,-5.577526570117319
+AP,public_share,district U,2016-11,-0.007450526738881802
+AP,public_share,district U,2016-12,-1.672295139800896
+AP,public_share,district U,2017-01,0.017784927292594177
+AP,public_share,district U,2017-02,3.1615655888676626
+AP,public_share,district U,2017-03,1.3126900819741047
+AP,public_share,district U,2017-04,2.67415406246195
+AP,public_share,district U,2017-05,4.599855310926155
+AP,public_share,district U,2017-07,7.882871102196731
+AP,public_share,district U,2017-08,9.337829587120826
+AP,public_share,district U,2017-09,6.087968154112987
+AP,public_share,district U,2017-10,7.2981978211429865
+AP,public_share,district U,2017-11,8.328997092110352
+AP,public_share,district U,2017-12,9.807149645852062
+AP,public_share,district U,2018-01,10.465638217913574
+AP,public_share,district U,2018-02,11.792056843329117
+AP,public_share,district U,2018-03,10.54675005063595
+AP,public_share,district U,2018-04,10.464730640477889
+AP,public_share,district U,2018-05,11.403496098735015
+AP,public_share,district U,2018-06,11.415356029502938
+AP,public_share,district U,2018-07,10.669939808617194
+AP,public_share,district U,2018-08,8.586806922130972
+AP,public_share,district U,2018-09,9.33403846645068
+AP,public_share,district U,2018-10,6.915752858858328
+AP,public_share,district U,2018-11,8.802601098030756
+AP,public_share,district U,2018-12,11.152371526365961
+AP,public_share,district U,2019-01,6.377381852666887
+AP,public_share,district U,2019-02,7.148072287056436
+AP,public_share,district U,2019-03,12.266412507695579
+AP,public_share,district U,2019-04,5.119394467551418
+AP,public_share,district U,2019-05,4.233019001370629
+AP,public_share,district U,2019-06,3.4342952036455987
+AP,public_share,district U,2019-07,6.515864696829017
+AP,public_share,district U,2019-08,5.287664610395941
+AP,public_share,district U,2019-09,5.43904668693455
+AP,public_share,district U,2019-10,4.971584102085109
+AP,public_share,district U,2019-11,5.853792264521025
+AP,public_share,district U,2019-12,7.494619957560353
+AP,public_share,district U,2020-01,6.953164213303137
+AP,public_share,district U,2020-02,6.463032118169657
+AP,private_share,state,2016-04,-3.8497736767808775
+AP,private_share,state,2016-05,-4.661569025132913
+AP,private_share,state,2016-06,-1.597260172807971
+AP,private_share,state,2016-07,-2.9502592925348026
+AP,private_share,state,2016-08,-7.131293492814834
+AP,private_share,state,2016-09,-1.5067178438806152
+AP,private_share,state,2016-10,2.1643301752376445
+AP,private_share,state,2016-11,-3.8361536813370023
+AP,private_share,state,2016-12,-1.7489832845546616
+AP,private_share,state,2017-01,-3.4096826133233336
+AP,private_share,state,2017-02,-6.2174964434685975
+AP,private_share,state,2017-03,-4.451309774170447
+AP,private_share,state,2017-04,-3.9657585655742196
+AP,private_share,state,2017-05,-5.318880760191256
+AP,private_share,state,2017-07,-9.22229229209887
+AP,private_share,state,2017-08,-10.561713417504507
+AP,private_share,state,2017-09,-6.770382490634795
+AP,private_share,state,2017-10,-7.674555242866049
+AP,private_share,state,2017-11,-8.403355112775294
+AP,private_share,state,2017-12,-10.511218794791738
+AP,private_share,state,2018-01,-11.246506674085843
+AP,private_share,state,2018-02,-12.399465760522723
+AP,private_share,state,2018-03,-10.830541675421642
+AP,private_share,state,2018-04,-11.293050260628618
+AP,private_share,state,2018-05,-12.520327959535507
+AP,private_share,state,2018-06,-11.400533151760023
+AP,private_share,state,2018-07,-11.135869367878364
+AP,private_share,state,2018-08,-8.595270908086448
+AP,private_share,state,2018-09,-10.414483735118615
+AP,private_share,state,2018-10,-7.741213059351239
+AP,private_share,state,2018-11,-9.870072728952032
+AP,private_share,state,2018-12,-12.575765855596401
+AP,private_share,state,2019-01,-5.213638226123813
+AP,private_share,state,2019-02,-5.833222626907272
+AP,private_share,state,2019-03,-11.860879474844765
+AP,private_share,state,2019-04,-5.2490198855351835
+AP,private_share,state,2019-05,-3.3830377687039643
+AP,private_share,state,2019-06,-1.163620830012249
+AP,private_share,state,2019-07,-7.613624686768006
+AP,private_share,state,2019-08,-5.536029552671934
+AP,private_share,state,2019-09,-5.7726585797321235
+AP,private_share,state,2019-10,-5.423145090497812
+AP,private_share,state,2019-11,-5.86688879654006
+AP,private_share,state,2019-12,-8.3055229284845
+AP,private_share,state,2020-01,-7.172840752231856
+AP,private_share,state,2020-02,-5.949697375048515
+AP,private_share,district W,2016-04,-0.7499323653177645
+AP,private_share,district W,2016-05,-0.8285310885842843
+AP,private_share,district W,2016-06,1.9634502179668443
+AP,private_share,district W,2016-07,-0.19789487257372892
+AP,private_share,district W,2016-08,-3.047873017705103
+AP,private_share,district W,2016-09,1.760970792484335
+AP,private_share,district W,2016-10,6.220054989734124
+AP,private_share,district W,2016-11,0.017511099703793942
+AP,private_share,district W,2016-12,2.346060343331447
+AP,private_share,district W,2017-01,0.33844465979533433
+AP,private_share,district W,2017-02,-2.730804334787203
+AP,private_share,district W,2017-03,-0.4076990832011935
+AP,private_share,district W,2017-04,-1.2691403231947458
+AP,private_share,district W,2017-05,-3.4146170176518362
+AP,private_share,district W,2017-07,-6.15376113157574
+AP,private_share,district W,2017-08,-7.7845432810623825
+AP,private_share,district W,2017-09,-4.181160762541129
+AP,private_share,district W,2017-10,-4.700791864664327
+AP,private_share,district W,2017-11,-5.852616295192124
+AP,private_share,district W,2017-12,-7.247710655987757
+AP,private_share,district W,2018-01,-8.171589727946484
+AP,private_share,district W,2018-02,-9.935575397134585
+AP,private_share,district W,2018-03,-8.145788010966509
+AP,private_share,district W,2018-04,-9.045152606885578
+AP,private_share,district W,2018-05,-10.12577010767975
+AP,private_share,district W,2018-06,-9.649058691187381
+AP,private_share,district W,2018-07,-9.351861981780923
+AP,private_share,district W,2018-08,-7.224486505093414
+AP,private_share,district W,2018-09,-8.14834781590514
+AP,private_share,district W,2018-10,-5.792676690052978
+AP,private_share,district W,2018-11,-7.62440085260212
+AP,private_share,district W,2018-12,-10.131421936411357
+AP,private_share,district W,2019-01,-4.763988259354111
+AP,private_share,district W,2019-02,-5.521742040334777
+AP,private_share,district W,2019-03,-10.621179334752131
+AP,private_share,district W,2019-04,-4.466854585124218
+AP,private_share,district W,2019-05,-2.815546409265172
+AP,private_share,district W,2019-06,-1.3227935101370565
+AP,private_share,district W,2019-07,-6.618286221044954
+AP,private_share,district W,2019-08,-4.606632072302837
+AP,private_share,district W,2019-09,-4.9675748873677765
+AP,private_share,district W,2019-10,-4.67521214394733
+AP,private_share,district W,2019-11,-5.287314601873113
+AP,private_share,district W,2019-12,-7.653872777139101
+AP,private_share,district W,2020-01,-7.072668016460668
+AP,private_share,district W,2020-02,-6.377093487296181
+AP,private_share,district U,2016-04,0.681417025348106
+AP,private_share,district U,2016-05,-0.05352360201514733
+AP,private_share,district U,2016-06,2.239524029873485
+AP,private_share,district U,2016-07,0.6198651432935045
+AP,private_share,district U,2016-08,-2.851270987604138
+AP,private_share,district U,2016-09,1.9837043650412325
+AP,private_share,district U,2016-10,5.628637718921565
+AP,private_share,district U,2016-11,-0.02545092609830335
+AP,private_share,district U,2016-12,1.8218945125104802
+AP,private_share,district U,2017-01,0.24362932140325033
+AP,private_share,district U,2017-02,-2.943290433879808
+AP,private_share,district U,2017-03,-0.7627655384133263
+AP,private_share,district U,2017-04,-2.303448511246133
+AP,private_share,district U,2017-05,-4.27892211713478
+AP,private_share,district U,2017-07,-7.585314662170976
+AP,private_share,district U,2017-08,-9.327556016798464
+AP,private_share,district U,2017-09,-5.969012006923967
+AP,private_share,district U,2017-10,-7.0457740581681385
+AP,private_share,district U,2017-11,-8.185554790395264
+AP,private_share,district U,2017-12,-9.597959570713323
+AP,private_share,district U,2018-01,-10.443770517061374
+AP,private_share,district U,2018-02,-11.669507989805478
+AP,private_share,district U,2018-03,-10.183955735382234
+AP,private_share,district U,2018-04,-10.346495080965104
+AP,private_share,district U,2018-05,-11.342109476730931
+AP,private_share,district U,2018-06,-11.243301768407878
+AP,private_share,district U,2018-07,-10.596894891435415
+AP,private_share,district U,2018-08,-8.583347271965925
+AP,private_share,district U,2018-09,-9.313580141710581
+AP,private_share,district U,2018-10,-6.946405863197889
+AP,private_share,district U,2018-11,-8.825963849536468
+AP,private_share,district U,2018-12,-11.23309167976576
+AP,private_share,district U,2019-01,-6.458097706431266
+AP,private_share,district U,2019-02,-7.116700413198943
+AP,private_share,district U,2019-03,-12.138991286442813
+AP,private_share,district U,2019-04,-5.069640032412844
+AP,private_share,district U,2019-05,-4.257509911275877
+AP,private_share,district U,2019-06,-3.382408435803939
+AP,private_share,district U,2019-07,-6.639207942733782
+AP,private_share,district U,2019-08,-5.542226679899226
+AP,private_share,district U,2019-09,-5.725116284354472
+AP,private_share,district U,2019-10,-5.349277238546721
+AP,private_share,district U,2019-11,-6.059624517790619
+AP,private_share,district U,2019-12,-7.785016307278007
+AP,private_share,district U,2020-01,-7.188577708900816
+AP,private_share,district U,2020-02,-6.617128153556354
+AP,home_share,state,2016-04,-0.1151676029162243
+AP,home_share,state,2016-05,-0.28964819112507145
+AP,home_share,state,2016-06,-0.2645139305952775
+AP,home_share,state,2016-07,-0.3053914567314422
+AP,home_share,state,2016-08,-0.4322186596680222
+AP,home_share,state,2016-09,-0.061905082429341673
+AP,home_share,state,2016-10,-0.5414420853998111
+AP,home_share,state,2016-11,-0.4152040594114408
+AP,home_share,state,2016-12,-0.5804588526290284
+AP,home_share,state,2017-01,-0.7897759570952473
+AP,home_share,state,2017-02,-0.8134431474518563
+AP,home_share,state,2017-03,-1.0758931466995008
+AP,home_share,state,2017-04,-0.905017799490052
+AP,home_share,state,2017-05,-0.7879592611043933
+AP,home_share,state,2017-07,-0.7618951114658058
+AP,home_share,state,2017-08,-0.5693703702537113
+AP,home_share,state,2017-09,-0.5521567518354876
+AP,home_share,state,2017-10,-0.7689065400617667
+AP,home_share,state,2017-11,-0.6161273288396357
+AP,home_share,state,2017-12,-0.621973215679178
+AP,home_share,state,2018-01,-0.3959018113391397
+AP,home_share,state,2018-02,-0.6969023523381948
+AP,home_share,state,2018-03,-0.9272618989923804
+AP,home_share,state,2018-04,-0.597933063641678
+AP,home_share,state,2018-05,-0.5672074323716328
+AP,home_share,state,2018-06,-0.6688896156475435
+AP,home_share,state,2018-07,-0.552046861397572
+AP,home_share,state,2018-08,-0.4755289150881275
+AP,home_share,state,2018-09,-0.4698009888160316
+AP,home_share,state,2018-10,-0.3676924729219101
+AP,home_share,state,2018-11,-0.37853740933745783
+AP,home_share,state,2018-12,-0.32275217948002716
+AP,home_share,state,2019-01,-0.36394742415130205
+AP,home_share,state,2019-02,-0.4739674654081118
+AP,home_share,state,2019-03,-0.5290141388111389
+AP,home_share,state,2019-04,-0.4589932295055119
+AP,home_share,state,2019-05,-0.3833073178253522
+AP,home_share,state,2019-06,-0.38033973012181554
+AP,home_share,state,2019-07,-0.24995011826867358
+AP,home_share,state,2019-08,-0.15757721132071573
+AP,home_share,state,2019-09,-0.09264567940919177
+AP,home_share,state,2019-10,-0.03512026683027683
+AP,home_share,state,2019-11,-0.16587226559921922
+AP,home_share,state,2019-12,-0.09455099567843911
+AP,home_share,state,2020-01,-0.1335699276259278
+AP,home_share,state,2020-02,-0.2842368890574197
+AP,home_share,district W,2016-04,0.4081043124051017
+AP,home_share,district W,2016-05,0.15020918720739962
+AP,home_share,district W,2016-06,0.23078817578003963
+AP,home_share,district W,2016-07,0.27750648006261935
+AP,home_share,district W,2016-08,0.0794899903319004
+AP,home_share,district W,2016-09,0.45569996633142573
+AP,home_share,district W,2016-10,-0.09075506158570512
+AP,home_share,district W,2016-11,0.014084439820393424
+AP,home_share,district W,2016-12,-0.13724484542986176
+AP,home_share,district W,2017-01,-0.2513865044860324
+AP,home_share,district W,2017-02,-0.18469674872931938
+AP,home_share,district W,2017-03,-0.5007521876382206
+AP,home_share,district W,2017-04,-0.28378459150926244
+AP,home_share,district W,2017-05,-0.16726261256047864
+AP,home_share,district W,2017-07,-0.2625901274300161
+AP,home_share,district W,2017-08,0.029708857638635205
+AP,home_share,district W,2017-09,-0.04935580133013534
+AP,home_share,district W,2017-10,-0.20819128087992964
+AP,home_share,district W,2017-11,-0.07792366146816096
+AP,home_share,district W,2017-12,-0.0923599589418478
+AP,home_share,district W,2018-01,0.09807954281650666
+AP,home_share,district W,2018-02,-0.062197779240369
+AP,home_share,district W,2018-03,-0.269510174101386
+AP,home_share,district W,2018-04,-0.006199953417478907
+AP,home_share,district W,2018-05,0.059388008044259116
+AP,home_share,district W,2018-06,-0.059919956506059
+AP,home_share,district W,2018-07,0.0638018817687531
+AP,home_share,district W,2018-08,0.12648846421911358
+AP,home_share,district W,2018-09,0.11451554579026216
+AP,home_share,district W,2018-10,0.17897315148998624
+AP,home_share,district W,2018-11,0.16334307580769378
+AP,home_share,district W,2018-12,0.23827811805267912
+AP,home_share,district W,2019-01,0.22261791016120933
+AP,home_share,district W,2019-02,0.09295864380357247
+AP,home_share,district W,2019-03,0.015647923433429745
+AP,home_share,district W,2019-04,0.093782856727744
+AP,home_share,district W,2019-05,0.1656718951521589
+AP,home_share,district W,2019-06,0.0952938118065737
+AP,home_share,district W,2019-07,0.3047258232698873
+AP,home_share,district W,2019-08,0.42275465569081716
+AP,home_share,district W,2019-09,0.4788335297403503
+AP,home_share,district W,2019-10,0.5724894769830273
+AP,home_share,district W,2019-11,0.38907154787418646
+AP,home_share,district W,2019-12,0.47960132847789927
+AP,home_share,district W,2020-01,0.43229233838837533
+AP,home_share,district W,2020-02,0.34712125836563734
+AP,home_share,district U,2016-04,0.48486662616232434
+AP,home_share,district U,2016-05,0.2489977883655059
+AP,home_share,district U,2016-06,0.32883081495030464
+AP,home_share,district U,2016-07,0.30694486037026725
+AP,home_share,district U,2016-08,0.08101288853098854
+AP,home_share,district U,2016-09,0.4384087825489112
+AP,home_share,district U,2016-10,-0.05111114880424378
+AP,home_share,district U,2016-11,0.03290145283718682
+AP,home_share,district U,2016-12,-0.14959937270958393
+AP,home_share,district U,2017-01,-0.26141424869584373
+AP,home_share,district U,2017-02,-0.21827515498785346
+AP,home_share,district U,2017-03,-0.5499245435607748
+AP,home_share,district U,2017-04,-0.37070555121581455
+AP,home_share,district U,2017-05,-0.3209331937913765
+AP,home_share,district U,2017-07,-0.29755644002575427
+AP,home_share,district U,2017-08,-0.010273570322360731
+AP,home_share,district U,2017-09,-0.11895614718901737
+AP,home_share,district U,2017-10,-0.25242376297484714
+AP,home_share,district U,2017-11,-0.14344230171508882
+AP,home_share,district U,2017-12,-0.209190075138737
+AP,home_share,district U,2018-01,-0.021867700852198496
+AP,home_share,district U,2018-02,-0.12254885352363429
+AP,home_share,district U,2018-03,-0.36279431525371664
+AP,home_share,district U,2018-04,-0.1182355595127843
+AP,home_share,district U,2018-05,-0.0613866220040806
+AP,home_share,district U,2018-06,-0.1720542610950565
+AP,home_share,district U,2018-07,-0.07304491718178013
+AP,home_share,district U,2018-08,-0.0034596501650456246
+AP,home_share,district U,2018-09,-0.020458324740096512
+AP,home_share,district U,2018-10,0.03065300433955731
+AP,home_share,district U,2018-11,0.023362751505715262
+AP,home_share,district U,2018-12,0.0807201533998031
+AP,home_share,district U,2019-01,0.08071585376437818
+AP,home_share,district U,2019-02,-0.031371873857489685
+AP,home_share,district U,2019-03,-0.12742122125276342
+AP,home_share,district U,2019-04,-0.04975443513857358
+AP,home_share,district U,2019-05,0.024490909905247937
+AP,home_share,district U,2019-06,-0.051886767841656356
+AP,home_share,district U,2019-07,0.12334324590476525
+AP,home_share,district U,2019-08,0.2545620695032876
+AP,home_share,district U,2019-09,0.2860695974199231
+AP,home_share,district U,2019-10,0.3776931364616131
+AP,home_share,district U,2019-11,0.20583225326959476
+AP,home_share,district U,2019-12,0.2903963497176569
+AP,home_share,district U,2020-01,0.23541349559767943
+AP,home_share,district U,2020-02,0.15409603538669792
+AP,public_share_of_institutional,state,2016-04,3.970416540898974
+AP,public_share_of_institutional,state,2016-05,4.886230135998659
+AP,public_share_of_institutional,state,2016-06,1.770764258382954
+AP,public_share_of_institutional,state,2016-07,3.1658054232279014
+AP,public_share_of_institutional,state,2016-08,7.463902798987625
+AP,public_share_of_institutional,state,2016-09,1.5632022315542642
+AP,public_share_of_institutional,state,2016-10,-1.8949097701391224
+AP,public_share_of_institutional,state,2016-11,4.101954485945548
+AP,public_share_of_institutional,state,2016-12,2.077855423926472
+AP,public_share_of_institutional,state,2017-01,3.8720871575107054
+AP,public_share_of_institutional,state,2017-02,6.745521088007941
+AP,public_share_of_institutional,state,2017-03,5.0672374196988486
+AP,public_share_of_institutional,state,2017-04,4.465039090340262
+AP,public_share_of_institutional,state,2017-05,5.7713741713743545
+AP,public_share_of_institutional,state,2017-07,9.685482059444674
+AP,public_share_of_institutional,state,2017-08,10.921098825801131
+AP,public_share_of_institutional,state,2017-09,7.106391437188563
+AP,public_share_of_institutional,state,2017-10,8.12375256105905
+AP,public_share_of_institutional,state,2017-11,8.781051124312214
+AP,public_share_of_institutional,state,2017-12,10.89077963808247
+AP,public_share_of_institutional,state,2018-01,11.54024139969733
+AP,public_share_of_institutional,state,2018-02,12.857912655611607
+AP,public_share_of_institutional,state,2018-03,11.39198199465877
+AP,public_share_of_institutional,state,2018-04,11.658754894248446
+AP,public_share_of_institutional,state,2018-05,12.883363066446904
+AP,public_share_of_institutional,state,2018-06,11.808423502961595
+AP,public_share_of_institutional,state,2018-07,11.472983494603199
+AP,public_share_of_institutional,state,2018-08,8.863997589363422
+AP,public_share_of_institutional,state,2018-09,10.685030717295064
+AP,public_share_of_institutional,state,2018-10,7.950605008726953
+AP,public_share_of_institutional,state,2018-11,10.091409119721604
+AP,public_share_of_institutional,state,2018-12,12.77513572300009
+AP,public_share_of_institutional,state,2019-01,5.4256702224987805
+AP,public_share_of_institutional,state,2019-02,6.110828754347963
+AP,public_share_of_institutional,state,2019-03,12.179356260186864
+AP,public_share_of_institutional,state,2019-04,5.510734635452991
+AP,public_share_of_institutional,state,2019-05,3.6056320305682164
+AP,public_share_of_institutional,state,2019-06,1.3841084172733602
+AP,public_share_of_institutional,state,2019-07,7.76567435876423
+AP,public_share_of_institutional,state,2019-08,5.638039848695804
+AP,public_share_of_institutional,state,2019-09,5.835279234639152
+AP,public_share_of_institutional,state,2019-10,5.454595311523491
+AP,public_share_of_institutional,state,2019-11,5.96802490423395
+AP,public_share_of_institutional,state,2019-12,8.369436568994523
+AP,public_share_of_institutional,state,2020-01,7.25896100936459
+AP,public_share_of_institutional,state,2020-02,6.125279099437321
+AP,public_share_of_institutional,district W,2016-04,0.5172084347914385
+AP,public_share_of_institutional,district W,2016-05,0.7713302972436589
+AP,public_share_of_institutional,district W,2016-06,-2.12123805233358
+AP,public_share_of_institutional,district W,2016-07,0.023314886130247903
+AP,public_share_of_institutional,district W,2016-08,2.997346437611452
+AP,public_share_of_institutional,district W,2016-09,-2.0741213284627142
+AP,public_share_of_institutional,district W,2016-10,-6.233811813536425
+AP,public_share_of_institutional,district W,2016-11,0.004998702707680103
+AP,public_share_of_institutional,district W,2016-12,-2.2380284795618355
+AP,public_share_of_institutional,district W,2017-01,-0.1708609129064076
+AP,public_share_of_institutional,district W,2017-02,2.893980602063361
+AP,public_share_of_institutional,district W,2017-03,0.676966855539189
+AP,public_share_of_institutional,district W,2017-04,1.4108158640861403
+AP,public_share_of_institutional,district W,2017-05,3.5420985066277524
+AP,public_share_of_institutional,district W,2017-07,6.27808362069689
+AP,public_share_of_institutional,district W,2017-08,7.8589704295047085
+AP,public_share_of_institutional,district W,2017-09,4.196575765528923
+AP,public_share_of_institutional,district W,2017-10,4.828504800217536
+AP,public_share_of_institutional,district W,2017-11,5.924790813525895
+AP,public_share_of_institutional,district W,2017-12,7.347238738370363
+AP,public_share_of_institutional,district W,2018-01,8.194627714995296
+AP,public_share_of_institutional,district W,2018-02,10.034680067885455
+AP,public_share_of_institutional,district W,2018-03,8.315075742175178
+AP,public_share_of_institutional,district W,2018-04,9.123591643614533
+AP,public_share_of_institutional,district W,2018-05,10.181258440168012
+AP,public_share_of_institutional,district W,2018-06,9.75934842737398
+AP,public_share_of_institutional,district W,2018-07,9.395486281715677
+AP,public_share_of_institutional,district W,2018-08,7.2250289700902774
+AP,public_share_of_institutional,district W,2018-09,8.157062637383676
+AP,public_share_of_institutional,district W,2018-10,5.782725423568987
+AP,public_share_of_institutional,district W,2018-11,7.6249161715059035
+AP,public_share_of_institutional,district W,2018-12,10.121690359681184
+AP,public_share_of_institutional,district W,2019-01,4.746846582056532
+AP,public_share_of_institutional,district W,2019-02,5.565509451287197
+AP,public_share_of_institutional,district W,2019-03,10.70736383398659
+AP,public_share_of_institutional,district W,2019-04,4.4705667016506165
+AP,public_share_of_institutional,district W,2019-05,2.7760830546665494
+AP,public_share_of_institutional,district W,2019-06,1.3071250785425357
+AP,public_share_of_institutional,district W,2019-07,6.544526081875983
+AP,public_share_of_institutional,district W,2019-08,4.464657549877027
+AP,public_share_of_institutional,district W,2019-09,4.776891902612926
+AP,public_share_of_institutional,district W,2019-10,4.440243923505191
+AP,public_share_of_institutional,district W,2019-11,5.137317737954629
+AP,public_share_of_institutional,district W,2019-12,7.457368066658802
+AP,public_share_of_institutional,district W,2020-01,6.913701269339391
+AP,public_share_of_institutional,district W,2020-02,6.238226059678668
+AP,public_share_of_institutional,district U,2016-04,-1.0301840757345457
+AP,public_share_of_institutional,district U,2016-05,-0.12016601658178147
+AP,public_share_of_institutional,district U,2016-06,-2.4810791825771856
+AP,public_share_of_institutional,district U,2016-07,-0.8141691951954111
+AP,public_share_of_institutional,district U,2016-08,2.7977046906163454
+AP,public_share_of_institutional,district U,2016-09,-2.276383597675281
+AP,public_share_of_institutional,district U,2016-10,-5.65881714300931
+AP,public_share_of_institutional,district U,2016-11,0.022801566972444398
+AP,public_share_of_institutional,district U,2016-12,-1.7498006864389055
+AP,public_share_of_institutional,district U,2017-01,-0.09342619324126661
+AP,public_share_of_institutional,district U,2017-02,3.1435783940721276
+AP,public_share_of_institutional,district U,2017-03,1.089892601102684
+AP,public_share_of_institutional,district U,2017-04,2.5784590058309966
+AP,public_share_of_institutional,district U,2017-05,4.591589831859054
+AP,public_share_of_institutional,district U,2017-07,7.738633687178736
+AP,public_share_of_institutional,district U,2017-08,9.487078193487912
+AP,public_share_of_institutional,district U,2017-09,6.066111000507435
+AP,public_share_of_institutional,district U,2017-10,7.267544751713645
+AP,public_share_of_institutional,district U,2017-11,8.386345555798295
+AP,public_share_of_institutional,district U,2017-12,9.80755170843407
+AP,public_share_of_institutional,district U,2018-01,10.546168348988667
+AP,public_share_of_institutional,district U,2018-02,11.858924865912883
+AP,public_share_of_institutional,district U,2018-03,10.492167758312736
+AP,public_share_of_institutional,district U,2018-04,10.541381293752476
+AP,public_share_of_institutional,district U,2018-05,11.535851503085587
+AP,public_share_of_institutional,district U,2018-06,11.4720330917423
+AP,public_share_of_institutional,district U,2018-07,10.81055819486475
+AP,public_share_of_institutional,district U,2018-08,8.727306743762199
+AP,public_share_of_institutional,district U,2018-09,9.45151645526404
+AP,public_share_of_institutional,district U,2018-10,7.040092874215164
+AP,public_share_of_institutional,district U,2018-11,8.940024713647238
+AP,public_share_of_institutional,district U,2018-12,11.330055076853876
+AP,public_share_of_institutional,district U,2019-01,6.535554974222662
+AP,public_share_of_institutional,district U,2019-02,7.218594161474206
+AP,public_share_of_institutional,district U,2019-03,12.295641766624904
+AP,public_share_of_institutional,district U,2019-04,5.207592999598592
+AP,public_share_of_institutional,district U,2019-05,4.3582379368397195
+AP,public_share_of_institutional,district U,2019-06,3.468026295374124
+AP,public_share_of_institutional,district U,2019-07,6.718138493282614
+AP,public_share_of_institutional,district U,2019-08,5.562135921550411
+AP,public_share_of_institutional,district U,2019-09,5.735923958398534
+AP,public_share_of_institutional,district U,2019-10,5.331713106032449
+AP,public_share_of_institutional,district U,2019-11,6.109758475251764
+AP,public_share_of_institutional,district U,2019-12,7.796197462113381
+AP,public_share_of_institutional,district U,2020-01,7.211956905725105
+AP,public_share_of_institutional,district U,2020-02,6.700521605922218
+AP,public_cs_rate,state,2016-04,7.543977149612761
+AP,public_cs_rate,state,2016-05,8.263739829574778
+AP,public_cs_rate,state,2016-06,9.467903472711953
+AP,public_cs_rate,state,2016-07,8.24338027312266
+AP,public_cs_rate,state,2016-08,7.093665274010451
+AP,public_cs_rate,state,2016-09,7.267223519845679
+AP,public_cs_rate,state,2016-10,7.372627748591309
+AP,public_cs_rate,state,2016-11,7.132396159234439
+AP,public_cs_rate,state,2016-12,8.148846957825096
+AP,public_cs_rate,state,2017-01,10.338033261455639
+AP,public_cs_rate,state,2017-02,11.719054011683834
+AP,public_cs_rate,state,2017-03,10.550205117252244
+AP,public_cs_rate,state,2017-04,11.21111349704002
+AP,public_cs_rate,state,2017-05,10.781938745183744
+AP,public_cs_rate,state,2017-07,14.44231963946039
+AP,public_cs_rate,state,2017-08,12.30265617157194
+AP,public_cs_rate,state,2017-09,12.86013338830433
+AP,public_cs_rate,state,2017-10,13.103369876992613
+AP,public_cs_rate,state,2017-11,14.86583743544098
+AP,public_cs_rate,state,2017-12,14.876697397930094
+AP,public_cs_rate,state,2018-01,14.992518319740743
+AP,public_cs_rate,state,2018-02,12.38739395151082
+AP,public_cs_rate,state,2018-03,15.140181116831375
+AP,public_cs_rate,state,2018-04,13.002251437668672
+AP,public_cs_rate,state,2018-05,13.31922877866414
+AP,public_cs_rate,state,2018-06,16.732601318168626
+AP,public_cs_rate,state,2018-07,13.510094435826268
+AP,public_cs_rate,state,2018-08,12.992750980135039
+AP,public_cs_rate,state,2018-09,13.393593888641359
+AP,public_cs_rate,state,2018-10,13.547061758167562
+AP,public_cs_rate,state,2018-11,14.328775345815416
+AP,public_cs_rate,state,2018-12,15.28921170754942
+AP,public_cs_rate,state,2019-01,15.623724408154622
+AP,public_cs_rate,state,2019-02,15.592362076484324
+AP,public_cs_rate,state,2019-03,16.444803160317655
+AP,public_cs_rate,state,2019-04,17.043630486812166
+AP,public_cs_rate,state,2019-05,14.877522892861773
+AP,public_cs_rate,state,2019-06,12.942991818281513
+AP,public_cs_rate,state,2019-07,10.9000463503248
+AP,public_cs_rate,state,2019-08,9.905042322142894
+AP,public_cs_rate,state,2019-09,8.945497274846879
+AP,public_cs_rate,state,2019-10,10.769009811791435
+AP,public_cs_rate,state,2019-11,11.104261989974162
+AP,public_cs_rate,state,2019-12,10.146474882208786
+AP,public_cs_rate,state,2020-01,12.087098845436628
+AP,public_cs_rate,state,2020-02,11.681520308942012
+AP,public_cs_rate,district W,2016-04,-2.1183529598381297
+AP,public_cs_rate,district W,2016-05,-0.9130158296468158
+AP,public_cs_rate,district W,2016-06,0.39767613609323327
+AP,public_cs_rate,district W,2016-07,-0.8829092615335519
+AP,public_cs_rate,district W,2016-08,-1.3826285852330058
+AP,public_cs_rate,district W,2016-09,-1.373114036987446
+AP,public_cs_rate,district W,2016-10,-1.2518392309799942
+AP,public_cs_rate,district W,2016-11,-1.6861009848710817
+AP,public_cs_rate,district W,2016-12,-0.6628308159085156
+AP,public_cs_rate,district W,2017-01,1.7697065089779314
+AP,public_cs_rate,district W,2017-02,2.9705108003028178
+AP,public_cs_rate,district W,2017-03,1.8218574108074725
+AP,public_cs_rate,district W,2017-04,1.2773806660938245
+AP,public_cs_rate,district W,2017-05,2.033660182723266
+AP,public_cs_rate,district W,2017-07,4.738781527269245
+AP,public_cs_rate,district W,2017-08,2.3031493911220386
+AP,public_cs_rate,district W,2017-09,3.5036365681698474
+AP,public_cs_rate,district W,2017-10,3.2348957315234035
+AP,public_cs_rate,district W,2017-11,4.8788259520217725
+AP,public_cs_rate,district W,2017-12,5.23654303449638
+AP,public_cs_rate,district W,2018-01,4.884422070651359
+AP,public_cs_rate,district W,2018-02,1.8485560893146757
+AP,public_cs_rate,district W,2018-03,4.770213521147046
+AP,public_cs_rate,district W,2018-04,3.2268105548990773
+AP,public_cs_rate,district W,2018-05,3.4400261441344413
+AP,public_cs_rate,district W,2018-06,6.73124015231238
+AP,public_cs_rate,district W,2018-07,3.9102232828152346
+AP,public_cs_rate,district W,2018-08,4.024200759031603
+AP,public_cs_rate,district W,2018-09,4.233214695470536
+AP,public_cs_rate,district W,2018-10,4.647522558680719
+AP,public_cs_rate,district W,2018-11,5.83280176571145
+AP,public_cs_rate,district W,2018-12,6.180263422683668
+AP,public_cs_rate,district W,2019-01,6.174830300451315
+AP,public_cs_rate,district W,2019-02,6.2587762261454465
+AP,public_cs_rate,district W,2019-03,6.280858181625601
+AP,public_cs_rate,district W,2019-04,7.327902209959572
+AP,public_cs_rate,district W,2019-05,5.219429284097789
+AP,public_cs_rate,district W,2019-06,3.555534466299224
+AP,public_cs_rate,district W,2019-07,1.5153708169075966
+AP,public_cs_rate,district W,2019-08,0.20684128522451228
+AP,public_cs_rate,district W,2019-09,-0.25833194310565544
+AP,public_cs_rate,district W,2019-10,1.2819601327626806
+AP,public_cs_rate,district W,2019-11,1.836356124853658
+AP,public_cs_rate,district W,2019-12,0.08056119021356167
+AP,public_cs_rate,district W,2020-01,2.3505343015110602
+AP,public_cs_rate,district W,2020-02,2.435485098138299
+AP,public_cs_rate,district U,2016-04,-1.4103448632409226
+AP,public_cs_rate,district U,2016-05,-1.1028220323824027
+AP,public_cs_rate,district U,2016-06,0.5691590105386832
+AP,public_cs_rate,district U,2016-07,-1.1362628522230644
+AP,public_cs_rate,district U,2016-08,-1.0857560292666921
+AP,public_cs_rate,district U,2016-09,-1.3126971355175692
+AP,public_cs_rate,district U,2016-10,-1.4296755958891239
+AP,public_cs_rate,district U,2016-11,-1.5892413850064022
+AP,public_cs_rate,district U,2016-12,-1.7995067765692037
+AP,public_cs_rate,district U,2017-01,2.0742236108417442
+AP,public_cs_rate,district U,2017-02,3.506311463544575
+AP,public_cs_rate,district U,2017-03,2.2888585062858553
+AP,public_cs_rate,district U,2017-04,0.5614172654187352
+AP,public_cs_rate,district U,2017-05,1.8663368134657863
+AP,public_cs_rate,district U,2017-07,4.641937215539526
+AP,public_cs_rate,district U,2017-08,2.869895491848705
+AP,public_cs_rate,district U,2017-09,2.6987492939571003
+AP,public_cs_rate,district U,2017-10,3.525902576358557
+AP,public_cs_rate,district U,2017-11,5.082842973638787
+AP,public_cs_rate,district U,2017-12,5.128610281461118
+AP,public_cs_rate,district U,2018-01,5.243020610202097
+AP,public_cs_rate,district U,2018-02,3.1223866991573623
+AP,public_cs_rate,district U,2018-03,4.346867373134724
+AP,public_cs_rate,district U,2018-04,3.2658236162376224
+AP,public_cs_rate,district U,2018-05,3.125756508673459
+AP,public_cs_rate,district U,2018-06,6.910733627851266
+AP,public_cs_rate,district U,2018-07,4.329119598153358
+AP,public_cs_rate,district U,2018-08,4.36362711116686
+AP,public_cs_rate,district U,2018-09,3.822858592406079
+AP,public_cs_rate,district U,2018-10,4.057784751018559
+AP,public_cs_rate,district U,2018-11,5.818520820517079
+AP,public_cs_rate,district U,2018-12,7.124113301180537
+AP,public_cs_rate,district U,2019-01,6.398683301726136
+AP,public_cs_rate,district U,2019-02,6.6903830846269505
+AP,public_cs_rate,district U,2019-03,6.5933759027258105
+AP,public_cs_rate,district U,2019-04,7.535991782715341
+AP,public_cs_rate,district U,2019-05,4.965717948473319
+AP,public_cs_rate,district U,2019-06,3.339277624626392
+AP,public_cs_rate,district U,2019-07,1.0781206868124773
+AP,public_cs_rate,district U,2019-08,-0.29551515519058746
+AP,public_cs_rate,district U,2019-09,-1.0753538279691184
+AP,public_cs_rate,district U,2019-10,0.8260852635103495
+AP,public_cs_rate,district U,2019-11,1.594126180927975
+AP,public_cs_rate,district U,2019-12,0.3077608104943419
+AP,public_cs_rate,district U,2020-01,2.300925176536646
+AP,public_cs_rate,district U,2020-02,2.238000349228442
+all3,public_share,state,2016-04,-10.362603654555073
+all3,public_share,state,2016-05,-9.864390203265827
+all3,public_share,state,2016-06,-12.420031767513386
+all3,public_share,state,2016-07,-7.589321571336626
+all3,public_share,state,2016-08,-3.696793727137276
+all3,public_share,state,2016-09,-8.636046325321232
+all3,public_share,state,2016-10,-10.179558887213403
+all3,public_share,state,2016-11,-5.323642859948357
+all3,public_share,state,2016-12,-5.808705082937955
+all3,public_share,state,2017-01,-5.702007868744801
+all3,public_share,state,2017-02,-5.618089478083817
+all3,public_share,state,2017-03,-4.235731816404602
+all3,public_share,state,2017-04,-2.4276299779571886
+all3,public_share,state,2017-05,-2.031459397038205
+all3,public_share,state,2017-07,1.3908641175217369
+all3,public_share,state,2017-08,2.272048621632109
+all3,public_share,state,2017-09,-2.254089449975808
+all3,public_share,state,2017-10,-1.4780869436536719
+all3,public_share,state,2017-11,-1.6424344976891305
+all3,public_share,state,2017-12,1.3886042811421788
+all3,public_share,state,2018-01,1.0654369463332003
+all3,public_share,state,2018-02,1.2928883119063173
+all3,public_share,state,2018-03,-0.7980321911850083
+all3,public_share,state,2018-04,3.6413380936430926
+all3,public_share,state,2018-05,2.6741640069214156
+all3,public_share,state,2018-06,2.6875921322690886
+all3,public_share,state,2018-07,1.9397948776432585
+all3,public_share,state,2018-08,0.9274569974048816
+all3,public_share,state,2018-09,1.4982837836999252
+all3,public_share,state,2018-10,-0.8614400884597657
+all3,public_share,state,2018-11,0.42179160726524856
+all3,public_share,state,2018-12,2.88698259749043
+all3,public_share,state,2019-01,-3.090466132485709
+all3,public_share,state,2019-02,-2.462361336785804
+all3,public_share,state,2019-03,1.5556488122986778
+all3,public_share,state,2019-04,-0.415030689030786
+all3,public_share,state,2019-05,-3.3887652679076865
+all3,public_share,state,2019-06,-5.461170384423383
+all3,public_share,state,2019-07,-0.9814297453327185
+all3,public_share,state,2019-08,-3.5386032789208315
+all3,public_share,state,2019-09,-3.406250817651454
+all3,public_share,state,2019-10,-4.161410561946333
+all3,public_share,state,2019-11,-3.4309997767204976
+all3,public_share,state,2019-12,-1.1356981305047
+all3,public_share,state,2020-01,-1.3775563709849976
+all3,public_share,state,2020-02,-3.692771842085719
+all3,public_share,district W,2016-04,-3.045291781451498
+all3,public_share,district W,2016-05,-3.6208845056442343
+all3,public_share,district W,2016-06,-6.249449504140129
+all3,public_share,district W,2016-07,-0.6429918431124493
+all3,public_share,district W,2016-08,2.7773537921841376
+all3,public_share,district W,2016-09,-1.4620214469627788
+all3,public_share,district W,2016-10,-3.7450645832787073
+all3,public_share,district W,2016-11,1.5334235878279632
+all3,public_share,district W,2016-12,0.5513402665175164
+all3,public_share,district W,2017-01,0.5244364346717925
+all3,public_share,district W,2017-02,1.0451696666692911
+all3,public_share,district W,2017-03,2.269730259545203
+all3,public_share,district W,2017-04,4.442867875982913
+all3,public_share,district W,2017-05,5.621381781191008
+all3,public_share,district W,2017-07,8.487895437645843
+all3,public_share,district W,2017-08,9.775731344757169
+all3,public_share,district W,2017-09,5.36448639759184
+all3,public_share,district W,2017-10,6.158207653424341
+all3,public_share,district W,2017-11,6.007417816789534
+all3,public_share,district W,2017-12,8.366313243633858
+all3,public_share,district W,2018-01,8.445318178867339
+all3,public_share,district W,2018-02,8.844971295139182
+all3,public_share,district W,2018-03,7.15366530398244
+all3,public_share,district W,2018-04,11.281263377857995
+all3,public_share,district W,2018-05,10.142952864003382
+all3,public_share,district W,2018-06,10.659293583926479
+all3,public_share,district W,2018-07,9.77906218825707
+all3,public_share,district W,2018-08,9.448793155648527
+all3,public_share,district W,2018-09,9.305792275473834
+all3,public_share,district W,2018-10,7.322491015522767
+all3,public_share,district W,2018-11,8.371298044991063
+all3,public_share,district W,2018-12,10.59238810300839
+all3,public_share,district W,2019-01,6.0396793307668855
+all3,public_share,district W,2019-02,6.922332259176876
+all3,public_share,district W,2019-03,10.436588289324094
+all3,public_share,district W,2019-04,7.85221830634662
+all3,public_share,district W,2019-05,5.342708957199653
+all3,public_share,district W,2019-06,4.405258742262081
+all3,public_share,district W,2019-07,7.327006050385815
+all3,public_share,district W,2019-08,5.02232714593543
+all3,public_share,district W,2019-09,5.3271282692783135
+all3,public_share,district W,2019-10,4.53932137662293
+all3,public_share,district W,2019-11,5.4638283002481645
+all3,public_share,district W,2019-12,7.42575998899421
+all3,public_share,district W,2020-01,7.279726791608827
+all3,public_share,district W,2020-02,5.614648147155839
+all3,public_share,district U,2016-04,-2.841268312117532
+all3,public_share,district U,2016-05,-2.8867776851380533
+all3,public_share,district U,2016-06,-4.964089975801252
+all3,public_share,district U,2016-07,-1.18312231862174
+all3,public_share,district U,2016-08,2.677749211938618
+all3,public_share,district U,2016-09,-2.0802976579787256
+all3,public_share,district U,2016-10,-3.7002996198002878
+all3,public_share,district U,2016-11,0.9530800148129217
+all3,public_share,district U,2016-12,0.2869245293446339
+all3,public_share,district U,2017-01,0.018495378250495298
+all3,public_share,district U,2017-02,0.007263235153764702
+all3,public_share,district U,2017-03,1.7524931855584303
+all3,public_share,district U,2017-04,5.665726026436016
+all3,public_share,district U,2017-05,6.294123987962743
+all3,public_share,district U,2017-07,9.632178475184622
+all3,public_share,district U,2017-08,11.471859764157637
+all3,public_share,district U,2017-09,7.411476743918293
+all3,public_share,district U,2017-10,7.9952645754432
+all3,public_share,district U,2017-11,7.729105690100937
+all3,public_share,district U,2017-12,9.551018342226321
+all3,public_share,district U,2018-01,9.528624267549835
+all3,public_share,district U,2018-02,9.29280424047991
+all3,public_share,district U,2018-03,8.45434516076958
+all3,public_share,district U,2018-04,12.054770687429336
+all3,public_share,district U,2018-05,11.002200047528683
+all3,public_share,district U,2018-06,11.401569637068333
+all3,public_share,district U,2018-07,10.681710062016238
+all3,public_share,district U,2018-08,10.516634458852263
+all3,public_share,district U,2018-09,10.301496257803098
+all3,public_share,district U,2018-10,8.060223448007193
+all3,public_share,district U,2018-11,9.184603183530562
+all3,public_share,district U,2018-12,11.435691438981204
+all3,public_share,district U,2019-01,7.152249797454237
+all3,public_share,district U,2019-02,7.726098696730159
+all3,public_share,district U,2019-03,10.962637743902452
+all3,public_share,district U,2019-04,7.473272205275298
+all3,public_share,district U,2019-05,5.564436735443206
+all3,public_share,district U,2019-06,5.291038028462262
+all3,public_share,district U,2019-07,6.314981633622552
+all3,public_share,district U,2019-08,5.127480421459454
+all3,public_share,district U,2019-09,5.3052028293400095
+all3,public_share,district U,2019-10,4.682531028525561
+all3,public_share,district U,2019-11,5.2123871673379885
+all3,public_share,district U,2019-12,6.904125015010834
+all3,public_share,district U,2020-01,6.2240893582574275
+all3,public_share,district U,2020-02,4.650041200810655
+all3,private_share,state,2016-04,9.837590097039595
+all3,private_share,state,2016-05,9.577063181801158
+all3,private_share,state,2016-06,12.172186380247133
+all3,private_share,state,2016-07,7.370912228109567
+all3,private_share,state,2016-08,3.541211413316887
+all3,private_share,state,2016-09,8.177417137372686
+all3,private_share,state,2016-10,10.130848480028064
+all3,private_share,state,2016-11,5.277792304262263
+all3,private_share,state,2016-12,5.988566482844327
+all3,private_share,state,2017-01,5.914364648188396
+all3,private_share,state,2017-02,5.707684333563641
+all3,private_share,state,2017-03,4.62473869676073
+all3,private_share,state,2017-04,2.764120119384401
+all3,private_share,state,2017-05,2.2246094923560236
+all3,private_share,state,2017-07,-0.985649237409433
+all3,private_share,state,2017-08,-1.9863011352667144
+all3,private_share,state,2017-09,2.4567477940142055
+all3,private_share,state,2017-10,1.9497433115062321
+all3,private_share,state,2017-11,1.9946463702695425
+all3,private_share,state,2017-12,-0.9561777826572708
+all3,private_share,state,2018-01,-0.92705555361389
+all3,private_share,state,2018-02,-0.9129018595768699
+all3,private_share,state,2018-03,1.3272038290406414
+all3,private_share,state,2018-04,-3.240514972493166
+all3,private_share,state,2018-05,-2.2434116064169487
+all3,private_share,state,2018-06,-2.1060278669714947
+all3,private_share,state,2018-07,-1.3896442761276546
+all3,private_share,state,2018-08,-0.48005536512608415
+all3,private_share,state,2018-09,-1.0816952744973918
+all3,private_share,state,2018-10,1.2455995090578043
+all3,private_share,state,2018-11,-0.056840457766163865
+all3,private_share,state,2018-12,-2.547503383283072
+all3,private_share,state,2019-01,3.39062559780907
+all3,private_share,state,2019-02,2.83654240316735
+all3,private_share,state,2019-03,-1.2026460427053465
+all3,private_share,state,2019-04,0.7884932973746643
+all3,private_share,state,2019-05,3.713527350275932
+all3,private_share,state,2019-06,5.894915410693741
+all3,private_share,state,2019-07,1.4334217206689175
+all3,private_share,state,2019-08,3.8439494519439634
+all3,private_share,state,2019-09,3.69739097381035
+all3,private_share,state,2019-10,4.324835318250543
+all3,private_share,state,2019-11,3.7567857479221303
+all3,private_share,state,2019-12,1.3754159245231605
+all3,private_share,state,2020-01,1.6506715952182631
+all3,private_share,state,2020-02,4.024829620444095
+all3,private_share,district W,2016-04,2.5667325114126815
+all3,private_share,district W,2016-05,3.397618931762193
+all3,private_share,district W,2016-06,5.988575040786693
+all3,private_share,district W,2016-07,0.38727851416067777
+all3,private_share,district W,2016-08,-2.9521496985885203
+all3,private_share,district W,2016-09,1.101287840536825
+all3,private_share,district W,2016-10,3.7768498825671424
+all3,private_share,district W,2016-11,-1.4789887112507876
+all3,private_share,district W,2016-12,-0.30006516384724274
+all3,private_share,district W,2017-01,-0.26811833763623616
+all3,private_share,district W,2017-02,-0.9044183502792023
+all3,private_share,district W,2017-03,-1.8272041447801204
+all3,private_share,district W,2017-04,-4.058162396409218
+all3,private_share,district W,2017-05,-5.429235918434894
+all3,private_share,district W,2017-07,-8.110940198168795
+all3,private_share,district W,2017-08,-9.539693365216689
+all3,private_share,district W,2017-09,-5.139689642146976
+all3,private_share,district W,2017-10,-5.6838590000847535
+all3,private_share,district W,2017-11,-5.639333690403959
+all3,private_share,district W,2017-12,-7.906495319723235
+all3,private_share,district W,2018-01,-8.250807518681755
+all3,private_share,district W,2018-02,-8.470475090513684
+all3,private_share,district W,2018-03,-6.617417257308627
+all3,private_share,district W,2018-04,-10.867656638603655
+all3,private_share,district W,2018-05,-9.71224701464092
+all3,private_share,district W,2018-06,-10.085069518652178
+all3,private_share,district W,2018-07,-9.252077427466926
+all3,private_share,district W,2018-08,-9.018045702383017
+all3,private_share,district W,2018-09,-8.894446947567946
+all3,private_share,district W,2018-10,-6.925850054434678
+all3,private_share,district W,2018-11,-7.97722718558503
+all3,private_share,district W,2018-12,-10.23330698829914
+all3,private_share,district W,2019-01,-5.729342642813008
+all3,private_share,district W,2019-02,-6.5105637875817095
+all3,private_share,district W,2019-03,-10.023612065472395
+all3,private_share,district W,2019-04,-7.4454957619365985
+all3,private_share,district W,2019-05,-4.985708955241552
+all3,private_share,district W,2019-06,-3.944064339531892
+all3,private_share,district W,2019-07,-6.898211028784064
+all3,private_share,district W,2019-08,-4.744627375108067
+all3,private_share,district W,2019-09,-5.044544998362504
+all3,private_share,district W,2019-10,-4.404233211096407
+all3,private_share,district W,2019-11,-5.120258206376752
+all3,private_share,district W,2019-12,-7.184204792947792
+all3,private_share,district W,2020-01,-6.989001888353709
+all3,private_share,district W,2020-02,-5.280936169132383
+all3,private_share,district U,2016-04,2.275265512214391
+all3,private_share,district U,2016-05,2.5713876962399183
+all3,private_share,district U,2016-06,4.687416325550993
+all3,private_share,district U,2016-07,0.9905258698033803
+all3,private_share,district U,2016-08,-2.799899926345827
+all3,private_share,district U,2016-09,1.772576174064953
+all3,private_share,district U,2016-10,3.7042129222439275
+all3,private_share,district U,2016-11,-0.9150268771048996
+all3,private_share,district U,2016-12,-0.033913077879277054
+all3,private_share,district U,2017-01,0.24122514109180337
+all3,private_share,district U,2017-02,0.14945869326178474
+all3,private_share,district U,2017-03,-1.313454344900164
+all3,private_share,district U,2017-04,-5.243915633042077
+all3,private_share,district U,2017-05,-6.085858475198889
+all3,private_share,district U,2017-07,-9.254380085602767
+all3,private_share,district U,2017-08,-11.266387600924885
+all3,private_share,district U,2017-09,-7.1781918006367285
+all3,private_share,district U,2017-10,-7.546021623024883
+all3,private_share,district U,2017-11,-7.41669414496176
+all3,private_share,district U,2017-12,-9.08054809965465
+all3,private_share,district U,2018-01,-9.347314815320011
+all3,private_share,district U,2018-02,-8.941539174046367
+all3,private_share,district U,2018-03,-7.938086920661336
+all3,private_share,district U,2018-04,-11.642075505079937
+all3,private_share,district U,2018-05,-10.546711662680027
+all3,private_share,district U,2018-06,-10.770225171543935
+all3,private_share,district U,2018-07,-10.0811946015687
+all3,private_share,district U,2018-08,-10.025559798321058
+all3,private_share,district U,2018-09,-9.820645684865204
+all3,private_share,district U,2018-10,-7.60890606264933
+all3,private_share,district U,2018-11,-8.725204173459451
+all3,private_share,district U,2018-12,-10.99282058626501
+all3,private_share,district U,2019-01,-6.769679134099906
+all3,private_share,district U,2019-02,-7.265380672954597
+all3,private_share,district U,2019-03,-10.504687101999624
+all3,private_share,district U,2019-04,-7.018723757545192
+all3,private_share,district U,2019-05,-5.150487908654325
+all3,private_share,district U,2019-06,-4.749122411071084
+all3,private_share,district U,2019-07,-5.7869103255826895
+all3,private_share,district U,2019-08,-4.7694458171824134
+all3,private_share,district U,2019-09,-4.928836158653957
+all3,private_share,district U,2019-10,-4.466061474948161
+all3,private_share,district U,2019-11,-4.799852240549836
+all3,private_share,district U,2019-12,-6.619519463834547
+all3,private_share,district U,2020-01,-5.8664813859611336
+all3,private_share,district U,2020-02,-4.272114705228389
+all3,home_share,state,2016-04,0.5250135575154738
+all3,home_share,state,2016-05,0.2873270214646656
+all3,home_share,state,2016-06,0.24784538726625427
+all3,home_share,state,2016-07,0.21840934322705308
+all3,home_share,state,2016-08,0.15558231382039311
+all3,home_share,state,2016-09,0.4586291879485468
+all3,home_share,state,2016-10,0.048710407185340476
+all3,home_share,state,2016-11,0.045850555686088534
+all3,home_share,state,2016-12,-0.17986139990636918
+all3,home_share,state,2017-01,-0.21235677944360065
+all3,home_share,state,2017-02,-0.08959485547982249
+all3,home_share,state,2017-03,-0.3890068803561244
+all3,home_share,state,2017-04,-0.3364901414272161
+all3,home_share,state,2017-05,-0.1931500953178208
+all3,home_share,state,2017-07,-0.40521488011229945
+all3,home_share,state,2017-08,-0.2857474863653936
+all3,home_share,state,2017-09,-0.20265834403839456
+all3,home_share,state,2017-10,-0.471656367852568
+all3,home_share,state,2017-11,-0.3522118725804112
+all3,home_share,state,2017-12,-0.4324264984849066
+all3,home_share,state,2018-01,-0.13838139271930605
+all3,home_share,state,2018-02,-0.3799864523294412
+all3,home_share,state,2018-03,-0.5291716378556388
+all3,home_share,state,2018-04,-0.4008231211499215
+all3,home_share,state,2018-05,-0.43075240050446595
+all3,home_share,state,2018-06,-0.5815642652975956
+all3,home_share,state,2018-07,-0.5501506015156121
+all3,home_share,state,2018-08,-0.447401632278798
+all3,home_share,state,2018-09,-0.4165885092025283
+all3,home_share,state,2018-10,-0.3841594205980362
+all3,home_share,state,2018-11,-0.36495114949908236
+all3,home_share,state,2018-12,-0.33947921420736565
+all3,home_share,state,2019-01,-0.30015946532335347
+all3,home_share,state,2019-02,-0.3741810663815434
+all3,home_share,state,2019-03,-0.35300276959333254
+all3,home_share,state,2019-04,-0.3734626083438748
+all3,home_share,state,2019-05,-0.32476208236824444
+all3,home_share,state,2019-06,-0.43374502627035405
+all3,home_share,state,2019-07,-0.4519919753361944
+all3,home_share,state,2019-08,-0.3053461730231327
+all3,home_share,state,2019-09,-0.2911401561589
+all3,home_share,state,2019-10,-0.16342475630420508
+all3,home_share,state,2019-11,-0.32578597120163455
+all3,home_share,state,2019-12,-0.23971779401846427
+all3,home_share,state,2020-01,-0.2731152242332653
+all3,home_share,state,2020-02,-0.3320577783583785
+all3,home_share,district W,2016-04,0.4785592700388165
+all3,home_share,district W,2016-05,0.22326557388204243
+all3,home_share,district W,2016-06,0.260874463353437
+all3,home_share,district W,2016-07,0.25571332895177507
+all3,home_share,district W,2016-08,0.1747959064043847
+all3,home_share,district W,2016-09,0.36073360642595503
+all3,home_share,district W,2016-10,-0.03178529928843285
+all3,home_share,district W,2016-11,-0.054434876577173885
+all3,home_share,district W,2016-12,-0.25127510267027253
+all3,home_share,district W,2017-01,-0.25631809703555597
+all3,home_share,district W,2017-02,-0.14075131639008676
+all3,home_share,district W,2017-03,-0.4425261147650801
+all3,home_share,district W,2017-04,-0.3847054795736937
+all3,home_share,district W,2017-05,-0.19214586275611484
+all3,home_share,district W,2017-07,-0.3769552394770468
+all3,home_share,district W,2017-08,-0.23603797954047934
+all3,home_share,district W,2017-09,-0.2247967554448621
+all3,home_share,district W,2017-10,-0.47434865333958764
+all3,home_share,district W,2017-11,-0.3680841263855742
+all3,home_share,district W,2017-12,-0.4598179239106221
+all3,home_share,district W,2018-01,-0.19451066018557928
+all3,home_share,district W,2018-02,-0.3744962046254975
+all3,home_share,district W,2018-03,-0.5362480466738144
+all3,home_share,district W,2018-04,-0.41360673925433855
+all3,home_share,district W,2018-05,-0.4307058493624632
+all3,home_share,district W,2018-06,-0.574224065274298
+all3,home_share,district W,2018-07,-0.5269847607901419
+all3,home_share,district W,2018-08,-0.4307474532655082
+all3,home_share,district W,2018-09,-0.41134532790588857
+all3,home_share,district W,2018-10,-0.39664096108809255
+all3,home_share,district W,2018-11,-0.3940708594060299
+all3,home_share,district W,2018-12,-0.35908111470924775
+all3,home_share,district W,2019-01,-0.3103366879538758
+all3,home_share,district W,2019-02,-0.4117684715951652
+all3,home_share,district W,2019-03,-0.4129762238516983
+all3,home_share,district W,2019-04,-0.40672254441002054
+all3,home_share,district W,2019-05,-0.35700000195810067
+all3,home_share,district W,2019-06,-0.46119440273018525
+all3,home_share,district W,2019-07,-0.4287950216017503
+all3,home_share,district W,2019-08,-0.27769977082736136
+all3,home_share,district W,2019-09,-0.28258327091580937
+all3,home_share,district W,2019-10,-0.13508816552652142
+all3,home_share,district W,2019-11,-0.3435700938714107
+all3,home_share,district W,2019-12,-0.2415551960464179
+all3,home_share,district W,2020-01,-0.29072490325511724
+all3,home_share,district W,2020-02,-0.33371197802345376
+all3,home_share,district U,2016-04,0.5660027999031431
+all3,home_share,district U,2016-05,0.31538998889813924
+all3,home_share,district U,2016-06,0.27667365025026136
+all3,home_share,district U,2016-07,0.19259644881836457
+all3,home_share,district U,2016-08,0.1221507144072132
+all3,home_share,district U,2016-09,0.3077214839137754
+all3,home_share,district U,2016-10,-0.003913302443636024
+all3,home_share,district U,2016-11,-0.038053137708018575
+all3,home_share,district U,2016-12,-0.2530114514653541
+all3,home_share,district U,2017-01,-0.25972051934229595
+all3,home_share,district U,2017-02,-0.15672192841554589
+all3,home_share,district U,2017-03,-0.439038840658261
+all3,home_share,district U,2017-04,-0.42181039339393506
+all3,home_share,district U,2017-05,-0.20826551276384989
+all3,home_share,district U,2017-07,-0.37779838958185075
+all3,home_share,district U,2017-08,-0.20547216323274403
+all3,home_share,district U,2017-09,-0.2332849432815608
+all3,home_share,district U,2017-10,-0.44924295241831347
+all3,home_share,district U,2017-11,-0.312411545139174
+all3,home_share,district U,2017-12,-0.47047024257167
+all3,home_share,district U,2018-01,-0.18130945222981734
+all3,home_share,district U,2018-02,-0.35126506643353733
+all3,home_share,district U,2018-03,-0.5162582401082434
+all3,home_share,district U,2018-04,-0.4126951823493963
+all3,home_share,district U,2018-05,-0.45548838484865317
+all3,home_share,district U,2018-06,-0.6313444655243989
+all3,home_share,district U,2018-07,-0.6005154604475358
+all3,home_share,district U,2018-08,-0.49107466053119886
+all3,home_share,district U,2018-09,-0.4808505729378914
+all3,home_share,district U,2018-10,-0.4513173853578591
+all3,home_share,district U,2018-11,-0.4593990100711058
+all3,home_share,district U,2018-12,-0.4428708527161875
+all3,home_share,district U,2019-01,-0.382570663354328
+all3,home_share,district U,2019-02,-0.46071802377555726
+all3,home_share,district U,2019-03,-0.4579506419028248
+all3,home_share,district U,2019-04,-0.4545484477301029
+all3,home_share,district U,2019-05,-0.4139488267888794
+all3,home_share,district U,2019-06,-0.5419156173911736
+all3,home_share,district U,2019-07,-0.5280713080398598
+all3,home_share,district U,2019-08,-0.3580346042770358
+all3,home_share,district U,2019-09,-0.37636667068604923
+all3,home_share,district U,2019-10,-0.2164695535773954
+all3,home_share,district U,2019-11,-0.4125349267881512
+all3,home_share,district U,2019-12,-0.28460555117628367
+all3,home_share,district U,2020-01,-0.357607972296292
+all3,home_share,district U,2020-02,-0.37792649558226493
+all3,public_share_of_institutional,state,2016-04,-10.198963701699206
+all3,public_share_of_institutional,state,2016-05,-9.818181714861424
+all3,public_share_of_institutional,state,2016-06,-12.441456675654713
+all3,public_share_of_institutional,state,2016-07,-7.573127149562097
+all3,public_share_of_institutional,state,2016-08,-3.6554045539568705
+all3,public_share_of_institutional,state,2016-09,-8.505968895059844
+all3,public_share_of_institutional,state,2016-10,-10.242525180452304
+all3,public_share_of_institutional,state,2016-11,-5.347110238877555
+all3,public_share_of_institutional,state,2016-12,-5.943016861523802
+all3,public_share_of_institutional,state,2017-01,-5.848085539696271
+all3,public_share_of_institutional,state,2017-02,-5.698111681154749
+all3,public_share_of_institutional,state,2017-03,-4.458701282165009
+all3,public_share_of_institutional,state,2017-04,-2.6205741505460836
+all3,public_share_of_institutional,state,2017-05,-2.147694614425049
+all3,public_share_of_institutional,state,2017-07,1.1758019150412693
+all3,public_share_of_institutional,state,2017-08,2.122537080064589
+all3,public_share_of_institutional,state,2017-09,-2.3856798722440473
+all3,public_share_of_institutional,state,2017-10,-1.7464426707840346
+all3,public_share_of_institutional,state,2017-11,-1.8455746107883044
+all3,public_share_of_institutional,state,2017-12,1.159722831871548
+all3,public_share_of_institutional,state,2018-01,0.9974772315828133
+all3,public_share_of_institutional,state,2018-02,1.0974892860131646
+all3,public_share_of_institutional,state,2018-03,-1.0874718441352158
+all3,public_share_of_institutional,state,2018-04,3.443821712682343
+all3,public_share_of_institutional,state,2018-05,2.4601616657794096
+all3,public_share_of_institutional,state,2018-06,2.3953476416949755
+all3,public_share_of_institutional,state,2018-07,1.6596643202863035
+all3,public_share_of_institutional,state,2018-08,0.6845823547361718
+all3,public_share_of_institutional,state,2018-09,1.2714888009413343
+all3,public_share_of_institutional,state,2018-10,-1.0732882884747426
+all3,public_share_of_institutional,state,2018-11,0.22346057394887708
+all3,public_share_of_institutional,state,2018-12,2.7102292266619443
+all3,public_share_of_institutional,state,2019-01,-3.2540378324907877
+all3,public_share_of_institutional,state,2019-02,-2.658309956586905
+all3,public_share_of_institutional,state,2019-03,1.371478508104218
+all3,public_share_of_institutional,state,2019-04,-0.6021309591550192
+all3,public_share_of_institutional,state,2019-05,-3.554086284759279
+all3,public_share_of_institutional,state,2019-06,-5.6783472445156065
+all3,public_share_of_institutional,state,2019-07,-1.2095311387220775
+all3,public_share_of_institutional,state,2019-08,-3.702262400839146
+all3,public_share_of_institutional,state,2019-09,-3.561424503932294
+all3,public_share_of_institutional,state,2019-10,-4.255294018734595
+all3,public_share_of_institutional,state,2019-11,-3.603131098128337
+all3,public_share_of_institutional,state,2019-12,-1.2594195303860545
+all3,public_share_of_institutional,state,2020-01,-1.5144892971574393
+all3,public_share_of_institutional,state,2020-02,-3.8584770377799558
+all3,public_share_of_institutional,district W,2016-04,-2.8342928227190813
+all3,public_share_of_institutional,district W,2016-05,-3.541052835452378
+all3,public_share_of_institutional,district W,2016-06,-6.222273465804118
+all3,public_share_of_institutional,district W,2016-07,-0.5967141398934539
+all3,public_share_of_institutional,district W,2016-08,2.8359149877221155
+all3,public_share_of_institutional,district W,2016-09,-1.3765708451551744
+all3,public_share_of_institutional,district W,2016-10,-3.7725643892227865
+all3,public_share_of_institutional,district W,2016-11,1.543063394303433
+all3,public_share_of_institutional,district W,2016-12,0.4789489835336758
+all3,public_share_of_institutional,district W,2017-01,0.4555361859064143
+all3,public_share_of_institutional,district W,2017-02,1.0252915960005142
+all3,public_share_of_institutional,district W,2017-03,2.110986918640912
+all3,public_share_of_institutional,district W,2017-04,4.286634261792338
+all3,public_share_of_institutional,district W,2017-05,5.607092170347648
+all3,public_share_of_institutional,district W,2017-07,8.318121590874362
+all3,public_share_of_institutional,district W,2017-08,9.75801788083179
+all3,public_share_of_institutional,district W,2017-09,5.278063659252962
+all3,public_share_of_institutional,district W,2017-10,5.939660526110054
+all3,public_share_of_institutional,district W,2017-11,5.866005710184527
+all3,public_share_of_institutional,district W,2017-12,8.202535069146283
+all3,public_share_of_institutional,district W,2018-01,8.421650300463815
+all3,public_share_of_institutional,district W,2018-02,8.708291574986601
+all3,public_share_of_institutional,district W,2018-03,6.930754839765518
+all3,public_share_of_institutional,district W,2018-04,11.179147588502278
+all3,public_share_of_institutional,district W,2018-05,10.016995290626417
+all3,public_share_of_institutional,district W,2018-06,10.449215946304939
+all3,public_share_of_institutional,district W,2018-07,9.595170303057694
+all3,public_share_of_institutional,district W,2018-08,9.324701223544738
+all3,public_share_of_institutional,district W,2018-09,9.188488858776818
+all3,public_share_of_institutional,district W,2018-10,7.222875636990218
+all3,public_share_of_institutional,district W,2018-11,8.265283102211153
+all3,public_share_of_institutional,district W,2018-12,10.530442225350898
+all3,public_share_of_institutional,district W,2019-01,5.989495701934202
+all3,public_share_of_institutional,district W,2019-02,6.822626085450804
+all3,public_share_of_institutional,district W,2019-03,10.338641496634674
+all3,public_share_of_institutional,district W,2019-04,7.743050080023311
+all3,public_share_of_institutional,district W,2019-05,5.258138972374109
+all3,public_share_of_institutional,district W,2019-06,4.231614105786562
+all3,public_share_of_institutional,district W,2019-07,7.188717773223085
+all3,public_share_of_institutional,district W,2019-08,4.958731408064622
+all3,public_share_of_institutional,district W,2019-09,5.265381501118814
+all3,public_share_of_institutional,district W,2019-10,4.576985757737059
+all3,public_share_of_institutional,district W,2019-11,5.367996885523445
+all3,public_share_of_institutional,district W,2019-12,7.407065299297154
+all3,public_share_of_institutional,district W,2020-01,7.235918143698295
+all3,public_share_of_institutional,district W,2020-02,5.525398661506039
+all3,public_share_of_institutional,district U,2016-04,-2.589767234384807
+all3,public_share_of_institutional,district U,2016-05,-2.774178639256335
+all3,public_share_of_institutional,district U,2016-06,-4.953941724006325
+all3,public_share_of_institutional,district U,2016-07,-1.1996353400907769
+all3,public_share_of_institutional,district U,2016-08,2.6995069501637774
+all3,public_share_of_institutional,district U,2016-09,-2.056792120471613
+all3,public_share_of_institutional,district U,2016-10,-3.7135060420252355
+all3,public_share_of_institutional,district U,2016-11,0.9362691751114645
+all3,public_share_of_institutional,district U,2016-12,0.1865390776136524
+all3,public_share_of_institutional,district U,2017-01,-0.050010968812442935
+all3,public_share_of_institutional,district U,2017-02,0.003866881876239514
+all3,public_share_of_institutional,district U,2017-03,1.6394995726419068
+all3,public_share_of_institutional,district U,2017-04,5.535296495854331
+all3,public_share_of_institutional,district U,2017-05,6.336853915786135
+all3,public_share_of_institutional,district U,2017-07,9.47509898924403
+all3,public_share_of_institutional,district U,2017-08,11.51014853313914
+all3,public_share_of_institutional,district U,2017-09,7.372717939150345
+all3,public_share_of_institutional,district U,2017-10,7.850449104381698
+all3,public_share_of_institutional,district U,2017-11,7.685399258207234
+all3,public_share_of_institutional,district U,2017-12,9.425017771125871
+all3,public_share_of_institutional,district U,2018-01,9.55711559088714
+all3,public_share_of_institutional,district U,2018-02,9.206353698619385
+all3,public_share_of_institutional,district U,2018-03,8.308776570460903
+all3,public_share_of_institutional,district U,2018-04,12.009244591092848
+all3,public_share_of_institutional,district U,2018-05,10.925518996071418
+all3,public_share_of_institutional,district U,2018-06,11.19281808932495
+all3,public_share_of_institutional,district U,2018-07,10.508663702793855
+all3,public_share_of_institutional,district U,2018-08,10.41489115742117
+all3,public_share_of_institutional,district U,2018-09,10.207662029355212
+all3,public_share_of_institutional,district U,2018-10,7.972026264990434
+all3,public_share_of_institutional,district U,2018-11,9.099488240267087
+all3,public_share_of_institutional,district U,2018-12,11.365679220267877
+all3,public_share_of_institutional,district U,2019-01,7.11220859578829
+all3,public_share_of_institutional,district U,2019-02,7.643706748095184
+all3,public_share_of_institutional,district U,2019-03,10.895041800923247
+all3,public_share_of_institutional,district U,2019-04,7.4156120478876675
+all3,public_share_of_institutional,district U,2019-05,5.525141621866612
+all3,public_share_of_institutional,district U,2019-06,5.149360273154029
+all3,public_share_of_institutional,district U,2019-07,6.1930126635348
+all3,public_share_of_institutional,district U,2019-08,5.104525721449012
+all3,public_share_of_institutional,district U,2019-09,5.28363288582203
+all3,public_share_of_institutional,district U,2019-10,4.777562711993548
+all3,public_share_of_institutional,district U,2019-11,5.175351262232175
+all3,public_share_of_institutional,district U,2019-12,6.959100618100912
+all3,public_share_of_institutional,district U,2020-01,6.2343917279150025
+all3,public_share_of_institutional,district U,2020-02,4.6603755740622885
+all3,public_cs_rate,state,2016-04,15.085533321343366
+all3,public_cs_rate,state,2016-05,16.798203306594793
+all3,public_cs_rate,state,2016-06,18.212108062968365
+all3,public_cs_rate,state,2016-07,15.720599658361124
+all3,public_cs_rate,state,2016-08,15.857503712448121
+all3,public_cs_rate,state,2016-09,15.698991999184802
+all3,public_cs_rate,state,2016-10,15.913999546943028
+all3,public_cs_rate,state,2016-11,17.091249950743244
+all3,public_cs_rate,state,2016-12,17.536710967321493
+all3,public_cs_rate,state,2017-01,18.13107807184476
+all3,public_cs_rate,state,2017-02,20.301814073344612
+all3,public_cs_rate,state,2017-03,19.10345876432333
+all3,public_cs_rate,state,2017-04,19.029770663740063
+all3,public_cs_rate,state,2017-05,17.858972210575697
+all3,public_cs_rate,state,2017-07,20.586531756034617
+all3,public_cs_rate,state,2017-08,19.552932728113745
+all3,public_cs_rate,state,2017-09,20.149976548054116
+all3,public_cs_rate,state,2017-10,20.516221382002122
+all3,public_cs_rate,state,2017-11,21.517482430930002
+all3,public_cs_rate,state,2017-12,21.264025145184554
+all3,public_cs_rate,state,2018-01,20.83678220139039
+all3,public_cs_rate,state,2018-02,18.410880775313974
+all3,public_cs_rate,state,2018-03,20.675468667301516
+all3,public_cs_rate,state,2018-04,18.95127214554581
+all3,public_cs_rate,state,2018-05,20.233899679986006
+all3,public_cs_rate,state,2018-06,22.60694005800588
+all3,public_cs_rate,state,2018-07,20.891746156421796
+all3,public_cs_rate,state,2018-08,19.812349020989146
+all3,public_cs_rate,state,2018-09,19.480358254217457
+all3,public_cs_rate,state,2018-10,20.071659531454785
+all3,public_cs_rate,state,2018-11,20.810904449930188
+all3,public_cs_rate,state,2018-12,21.687069577379425
+all3,public_cs_rate,state,2019-01,21.798759840861972
+all3,public_cs_rate,state,2019-02,21.80493562372519
+all3,public_cs_rate,state,2019-03,22.001296926000943
+all3,public_cs_rate,state,2019-04,23.442942543445028
+all3,public_cs_rate,state,2019-05,21.823694365946572
+all3,public_cs_rate,state,2019-06,19.62863353332265
+all3,public_cs_rate,state,2019-07,18.34525556874124
+all3,public_cs_rate,state,2019-08,17.573529952343815
+all3,public_cs_rate,state,2019-09,16.906140902037123
+all3,public_cs_rate,state,2019-10,18.925470268616284
+all3,public_cs_rate,state,2019-11,19.35833180656357
+all3,public_cs_rate,state,2019-12,17.762620224377002
+all3,public_cs_rate,state,2020-01,17.982659947168262
+all3,public_cs_rate,state,2020-02,17.708485131944133
+all3,public_cs_rate,district W,2016-04,-3.1200533075776287
+all3,public_cs_rate,district W,2016-05,-1.2860748444380397
+all3,public_cs_rate,district W,2016-06,-0.19795191383337585
+all3,public_cs_rate,district W,2016-07,-2.232362226570683
+all3,public_cs_rate,district W,2016-08,-1.5728451327559276
+all3,public_cs_rate,district W,2016-09,-1.6339228032852335
+all3,public_cs_rate,district W,2016-10,-1.1207420319109
+all3,public_cs_rate,district W,2016-11,-0.024212262214365232
+all3,public_cs_rate,district W,2016-12,0.5531434317092208
+all3,public_cs_rate,district W,2017-01,1.4759423348398204
+all3,public_cs_rate,district W,2017-02,3.789583908362045
+all3,public_cs_rate,district W,2017-03,2.9173486326797264
+all3,public_cs_rate,district W,2017-04,1.2933958411904776
+all3,public_cs_rate,district W,2017-05,1.1587503738048737
+all3,public_cs_rate,district W,2017-07,2.673730154313653
+all3,public_cs_rate,district W,2017-08,0.7569135371354068
+all3,public_cs_rate,district W,2017-09,2.0864692754702374
+all3,public_cs_rate,district W,2017-10,2.1647292772206765
+all3,public_cs_rate,district W,2017-11,3.092497928083018
+all3,public_cs_rate,district W,2017-12,3.2448260226194012
+all3,public_cs_rate,district W,2018-01,2.740350612923998
+all3,public_cs_rate,district W,2018-02,0.3132514225373909
+all3,public_cs_rate,district W,2018-03,2.773149036238066
+all3,public_cs_rate,district W,2018-04,0.9044749810991225
+all3,public_cs_rate,district W,2018-05,1.9345189057380774
+all3,public_cs_rate,district W,2018-06,4.369036263510193
+all3,public_cs_rate,district W,2018-07,2.760594874849947
+all3,public_cs_rate,district W,2018-08,1.8616377846022798
+all3,public_cs_rate,district W,2018-09,1.715366318804349
+all3,public_cs_rate,district W,2018-10,2.6794751014845257
+all3,public_cs_rate,district W,2018-11,4.09419975832831
+all3,public_cs_rate,district W,2018-12,4.612995192035677
+all3,public_cs_rate,district W,2019-01,4.2201878941521365
+all3,public_cs_rate,district W,2019-02,4.528432438534351
+all3,public_cs_rate,district W,2019-03,4.10191658583619
+all3,public_cs_rate,district W,2019-04,5.796568699192961
+all3,public_cs_rate,district W,2019-05,4.321487997279272
+all3,public_cs_rate,district W,2019-06,2.0075871849011646
+all3,public_cs_rate,district W,2019-07,0.606024251070342
+all3,public_cs_rate,district W,2019-08,-0.8304183515617525
+all3,public_cs_rate,district W,2019-09,-0.8799093117917276
+all3,public_cs_rate,district W,2019-10,0.8250314990449823
+all3,public_cs_rate,district W,2019-11,1.7528115828663084
+all3,public_cs_rate,district W,2019-12,-0.5153483353753829
+all3,public_cs_rate,district W,2020-01,0.34782097267998324
+all3,public_cs_rate,district W,2020-02,1.0242422459267537
+all3,public_cs_rate,district U,2016-04,-2.2605071661742473
+all3,public_cs_rate,district U,2016-05,-1.1571272590232287
+all3,public_cs_rate,district U,2016-06,-0.10279485908050878
+all3,public_cs_rate,district U,2016-07,-1.972793199658569
+all3,public_cs_rate,district U,2016-08,-1.180259703665408
+all3,public_cs_rate,district U,2016-09,-1.0145935164842972
+all3,public_cs_rate,district U,2016-10,-0.8901092107087343
+all3,public_cs_rate,district U,2016-11,-0.19672888911728936
+all3,public_cs_rate,district U,2016-12,-0.8729972866859055
+all3,public_cs_rate,district U,2017-01,1.5199139234706294
+all3,public_cs_rate,district U,2017-02,4.174485881669137
+all3,public_cs_rate,district U,2017-03,2.8201301677187267
+all3,public_cs_rate,district U,2017-04,0.6194457217631268
+all3,public_cs_rate,district U,2017-05,0.5139353959765602
+all3,public_cs_rate,district U,2017-07,2.6474832384384084
+all3,public_cs_rate,district U,2017-08,1.2243379586248353
+all3,public_cs_rate,district U,2017-09,0.8540073798510575
+all3,public_cs_rate,district U,2017-10,2.5088285339215757
+all3,public_cs_rate,district U,2017-11,3.682009568370252
+all3,public_cs_rate,district U,2017-12,3.165879851087264
+all3,public_cs_rate,district U,2018-01,3.083512692606904
+all3,public_cs_rate,district U,2018-02,1.4433864987339429
+all3,public_cs_rate,district U,2018-03,2.663617986822249
+all3,public_cs_rate,district U,2018-04,1.5162538073327763
+all3,public_cs_rate,district U,2018-05,2.0981666769483502
+all3,public_cs_rate,district U,2018-06,4.367904348965397
+all3,public_cs_rate,district U,2018-07,3.0735314164581937
+all3,public_cs_rate,district U,2018-08,1.9316988577813439
+all3,public_cs_rate,district U,2018-09,1.200793104815749
+all3,public_cs_rate,district U,2018-10,1.826809863097879
+all3,public_cs_rate,district U,2018-11,3.8104439515829513
+all3,public_cs_rate,district U,2018-12,4.637881969402933
+all3,public_cs_rate,district U,2019-01,4.488809312621198
+all3,public_cs_rate,district U,2019-02,5.269825298815059
+all3,public_cs_rate,district U,2019-03,3.938391993610581
+all3,public_cs_rate,district U,2019-04,5.5576918608056225
+all3,public_cs_rate,district U,2019-05,4.039159237022833
+all3,public_cs_rate,district U,2019-06,1.634354740338384
+all3,public_cs_rate,district U,2019-07,0.04367062630967711
+all3,public_cs_rate,district U,2019-08,-1.2655834613180243
+all3,public_cs_rate,district U,2019-09,-1.5516242165966567
+all3,public_cs_rate,district U,2019-10,0.36153417874706584
+all3,public_cs_rate,district U,2019-11,1.7008266375003847
+all3,public_cs_rate,district U,2019-12,-0.6070701031448498
+all3,public_cs_rate,district U,2020-01,0.3259156530631504
+all3,public_cs_rate,district U,2020-02,1.1095824211598373

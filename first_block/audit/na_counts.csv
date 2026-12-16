@@ -1,0 +1,217 @@
+state,fy,column,na_count,non_na_count
+Telangana,2014-15,state,0,120
+Telangana,2014-15,district,0,120
+Telangana,2014-15,district_key,0,120
+Telangana,2014-15,fy,0,120
+Telangana,2014-15,month,0,120
+Telangana,2014-15,public_deliveries,0,120
+Telangana,2014-15,private_deliveries,66,54
+Telangana,2014-15,public_cs,0,120
+Telangana,2014-15,private_cs,65,55
+Telangana,2014-15,home_deliveries,24,96
+Telangana,2014-15,total_deliveries,67,53
+Telangana,2014-15,public_delivery_share,67,53
+Telangana,2014-15,private_delivery_share,67,53
+Telangana,2014-15,public_cs_rate,0,120
+Telangana,2014-15,private_cs_rate,66,54
+Telangana,2014-15,treatment,0,120
+Telangana,2014-15,post,0,120
+Telangana,2014-15,time_index,0,120
+Telangana,2015-16,state,0,372
+Telangana,2015-16,district,0,372
+Telangana,2015-16,district_key,0,372
+Telangana,2015-16,fy,0,372
+Telangana,2015-16,month,0,372
+Telangana,2015-16,public_deliveries,252,120
+Telangana,2015-16,private_deliveries,252,120
+Telangana,2015-16,public_cs,252,120
+Telangana,2015-16,private_cs,267,105
+Telangana,2015-16,home_deliveries,266,106
+Telangana,2015-16,total_deliveries,266,106
+Telangana,2015-16,public_delivery_share,266,106
+Telangana,2015-16,private_delivery_share,266,106
+Telangana,2015-16,public_cs_rate,252,120
+Telangana,2015-16,private_cs_rate,267,105
+Telangana,2015-16,treatment,0,372
+Telangana,2015-16,post,0,372
+Telangana,2015-16,time_index,0,372
+Telangana,2016-17,state,0,372
+Telangana,2016-17,district,0,372
+Telangana,2016-17,district_key,0,372
+Telangana,2016-17,fy,0,372
+Telangana,2016-17,month,0,372
+Telangana,2016-17,public_deliveries,0,372
+Telangana,2016-17,private_deliveries,263,109
+Telangana,2016-17,public_cs,0,372
+Telangana,2016-17,private_cs,276,96
+Telangana,2016-17,home_deliveries,30,342
+Telangana,2016-17,total_deliveries,279,93
+Telangana,2016-17,public_delivery_share,279,93
+Telangana,2016-17,private_delivery_share,279,93
+Telangana,2016-17,public_cs_rate,0,372
+Telangana,2016-17,private_cs_rate,276,96
+Telangana,2016-17,treatment,0,372
+Telangana,2016-17,post,0,372
+Telangana,2016-17,time_index,0,372
+Andhra Pradesh,2014-15,state,0,156
+Andhra Pradesh,2014-15,district,0,156
+Andhra Pradesh,2014-15,district_key,0,156
+Andhra Pradesh,2014-15,fy,0,156
+Andhra Pradesh,2014-15,month,0,156
+Andhra Pradesh,2014-15,public_deliveries,0,156
+Andhra Pradesh,2014-15,private_deliveries,78,78
+Andhra Pradesh,2014-15,public_cs,1,155
+Andhra Pradesh,2014-15,private_cs,93,63
+Andhra Pradesh,2014-15,home_deliveries,0,156
+Andhra Pradesh,2014-15,total_deliveries,78,78
+Andhra Pradesh,2014-15,public_delivery_share,78,78
+Andhra Pradesh,2014-15,private_delivery_share,78,78
+Andhra Pradesh,2014-15,public_cs_rate,1,155
+Andhra Pradesh,2014-15,private_cs_rate,93,63
+Andhra Pradesh,2014-15,treatment,0,156
+Andhra Pradesh,2014-15,post,0,156
+Andhra Pradesh,2014-15,time_index,0,156
+Andhra Pradesh,2015-16,state,0,156
+Andhra Pradesh,2015-16,district,0,156
+Andhra Pradesh,2015-16,district_key,0,156
+Andhra Pradesh,2015-16,fy,0,156
+Andhra Pradesh,2015-16,month,0,156
+Andhra Pradesh,2015-16,public_deliveries,0,156
+Andhra Pradesh,2015-16,private_deliveries,0,156
+Andhra Pradesh,2015-16,public_cs,0,156
+Andhra Pradesh,2015-16,private_cs,12,144
+Andhra Pradesh,2015-16,home_deliveries,0,156
+Andhra Pradesh,2015-16,total_deliveries,0,156
+Andhra Pradesh,2015-16,public_delivery_share,0,156
+Andhra Pradesh,2015-16,private_delivery_share,0,156
+Andhra Pradesh,2015-16,public_cs_rate,0,156
+Andhra Pradesh,2015-16,private_cs_rate,12,144
+Andhra Pradesh,2015-16,treatment,0,156
+Andhra Pradesh,2015-16,post,0,156
+Andhra Pradesh,2015-16,time_index,0,156
+Andhra Pradesh,2016-17,state,0,156
+Andhra Pradesh,2016-17,district,0,156
+Andhra Pradesh,2016-17,district_key,0,156
+Andhra Pradesh,2016-17,fy,0,156
+Andhra Pradesh,2016-17,month,0,156
+Andhra Pradesh,2016-17,public_deliveries,0,156
+Andhra Pradesh,2016-17,private_deliveries,0,156
+Andhra Pradesh,2016-17,public_cs,0,156
+Andhra Pradesh,2016-17,private_cs,0,156
+Andhra Pradesh,2016-17,home_deliveries,0,156
+Andhra Pradesh,2016-17,total_deliveries,0,156
+Andhra Pradesh,2016-17,public_delivery_share,0,156
+Andhra Pradesh,2016-17,private_delivery_share,0,156
+Andhra Pradesh,2016-17,public_cs_rate,0,156
+Andhra Pradesh,2016-17,private_cs_rate,0,156
+Andhra Pradesh,2016-17,treatment,0,156
+Andhra Pradesh,2016-17,post,0,156
+Andhra Pradesh,2016-17,time_index,0,156
+Karnataka,2014-15,state,0,360
+Karnataka,2014-15,district,0,360
+Karnataka,2014-15,district_key,0,360
+Karnataka,2014-15,fy,0,360
+Karnataka,2014-15,month,0,360
+Karnataka,2014-15,public_deliveries,0,360
+Karnataka,2014-15,private_deliveries,0,360
+Karnataka,2014-15,public_cs,0,360
+Karnataka,2014-15,private_cs,0,360
+Karnataka,2014-15,home_deliveries,0,360
+Karnataka,2014-15,total_deliveries,0,360
+Karnataka,2014-15,public_delivery_share,0,360
+Karnataka,2014-15,private_delivery_share,0,360
+Karnataka,2014-15,public_cs_rate,0,360
+Karnataka,2014-15,private_cs_rate,1,359
+Karnataka,2014-15,treatment,0,360
+Karnataka,2014-15,post,0,360
+Karnataka,2014-15,time_index,0,360
+Karnataka,2015-16,state,0,360
+Karnataka,2015-16,district,0,360
+Karnataka,2015-16,district_key,0,360
+Karnataka,2015-16,fy,0,360
+Karnataka,2015-16,month,0,360
+Karnataka,2015-16,public_deliveries,0,360
+Karnataka,2015-16,private_deliveries,0,360
+Karnataka,2015-16,public_cs,0,360
+Karnataka,2015-16,private_cs,0,360
+Karnataka,2015-16,home_deliveries,0,360
+Karnataka,2015-16,total_deliveries,0,360
+Karnataka,2015-16,public_delivery_share,0,360
+Karnataka,2015-16,private_delivery_share,0,360
+Karnataka,2015-16,public_cs_rate,0,360
+Karnataka,2015-16,private_cs_rate,0,360
+Karnataka,2015-16,treatment,0,360
+Karnataka,2015-16,post,0,360
+Karnataka,2015-16,time_index,0,360
+Karnataka,2016-17,state,0,360
+Karnataka,2016-17,district,0,360
+Karnataka,2016-17,district_key,0,360
+Karnataka,2016-17,fy,0,360
+Karnataka,2016-17,month,0,360
+Karnataka,2016-17,public_deliveries,0,360
+Karnataka,2016-17,private_deliveries,0,360
+Karnataka,2016-17,public_cs,0,360
+Karnataka,2016-17,private_cs,0,360
+Karnataka,2016-17,home_deliveries,0,360
+Karnataka,2016-17,total_deliveries,0,360
+Karnataka,2016-17,public_delivery_share,0,360
+Karnataka,2016-17,private_delivery_share,0,360
+Karnataka,2016-17,public_cs_rate,0,360
+Karnataka,2016-17,private_cs_rate,0,360
+Karnataka,2016-17,treatment,0,360
+Karnataka,2016-17,post,0,360
+Karnataka,2016-17,time_index,0,360
+Maharashtra,2014-15,state,0,420
+Maharashtra,2014-15,district,0,420
+Maharashtra,2014-15,district_key,0,420
+Maharashtra,2014-15,fy,0,420
+Maharashtra,2014-15,month,0,420
+Maharashtra,2014-15,public_deliveries,0,420
+Maharashtra,2014-15,private_deliveries,1,419
+Maharashtra,2014-15,public_cs,0,420
+Maharashtra,2014-15,private_cs,0,420
+Maharashtra,2014-15,home_deliveries,0,420
+Maharashtra,2014-15,total_deliveries,1,419
+Maharashtra,2014-15,public_delivery_share,1,419
+Maharashtra,2014-15,private_delivery_share,1,419
+Maharashtra,2014-15,public_cs_rate,0,420
+Maharashtra,2014-15,private_cs_rate,1,419
+Maharashtra,2014-15,treatment,0,420
+Maharashtra,2014-15,post,0,420
+Maharashtra,2014-15,time_index,0,420
+Maharashtra,2015-16,state,0,420
+Maharashtra,2015-16,district,0,420
+Maharashtra,2015-16,district_key,0,420
+Maharashtra,2015-16,fy,0,420
+Maharashtra,2015-16,month,0,420
+Maharashtra,2015-16,public_deliveries,0,420
+Maharashtra,2015-16,private_deliveries,0,420
+Maharashtra,2015-16,public_cs,0,420
+Maharashtra,2015-16,private_cs,0,420
+Maharashtra,2015-16,home_deliveries,5,415
+Maharashtra,2015-16,total_deliveries,5,415
+Maharashtra,2015-16,public_delivery_share,5,415
+Maharashtra,2015-16,private_delivery_share,5,415
+Maharashtra,2015-16,public_cs_rate,0,420
+Maharashtra,2015-16,private_cs_rate,0,420
+Maharashtra,2015-16,treatment,0,420
+Maharashtra,2015-16,post,0,420
+Maharashtra,2015-16,time_index,0,420
+Maharashtra,2016-17,state,0,420
+Maharashtra,2016-17,district,0,420
+Maharashtra,2016-17,district_key,0,420
+Maharashtra,2016-17,fy,0,420
+Maharashtra,2016-17,month,0,420
+Maharashtra,2016-17,public_deliveries,0,420
+Maharashtra,2016-17,private_deliveries,0,420
+Maharashtra,2016-17,public_cs,0,420
+Maharashtra,2016-17,private_cs,0,420
+Maharashtra,2016-17,home_deliveries,9,411
+Maharashtra,2016-17,total_deliveries,9,411
+Maharashtra,2016-17,public_delivery_share,9,411
+Maharashtra,2016-17,private_delivery_share,9,411
+Maharashtra,2016-17,public_cs_rate,0,420
+Maharashtra,2016-17,private_cs_rate,0,420
+Maharashtra,2016-17,treatment,0,420
+Maharashtra,2016-17,post,0,420
+Maharashtra,2016-17,time_index,0,420

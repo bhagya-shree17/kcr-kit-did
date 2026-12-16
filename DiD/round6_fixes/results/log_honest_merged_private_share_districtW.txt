@@ -1,0 +1,3 @@
+merged_private_share_districtW                 avg_all_post  est  -4.41 | orig [ -5.21,  -3.61] | breakdown RM 0.2 | SD 0 | open-endpoint rows 10
+merged_private_share_districtW                 first_year    est  -5.24 | orig [ -6.06,  -4.42] | breakdown RM 0.4 | SD 0.4 | open-endpoint rows 0
+merged_private_share_districtW                 first_quarter est  -3.70 | orig [ -4.83,  -2.56] | breakdown RM 0.6 | SD 1.1 | open-endpoint rows 0

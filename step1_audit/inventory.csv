@@ -1,0 +1,25 @@
+state,role,fy,raw_file,detected_format,hmis_format,districts_in_data,districts_with_any_value,district_months,first_month,last_month,variables_available,public_deliveries_reported_%,private_deliveries_reported_%,public_cs_reported_%,private_cs_reported_%,home_deliveries_reported_%
+Telangana,treated,2014-15,2014-2015/Telangana2.xls,html,pre-2017 (one value per month),10,10,120,2014-04,2015-03,5,100.0,45.0,100.0,45.8,80.0
+Telangana,treated,2015-16,2015-2016/Telangana.xls,html,pre-2017 (one value per month),31,10,372,2015-04,2016-03,5,32.3,32.3,32.3,28.2,28.5
+Telangana,treated,2016-17,2016-2017/Telangana.xls,html,pre-2017 (one value per month),31,31,372,2016-04,2017-03,5,100.0,29.3,100.0,25.8,91.9
+Telangana,treated,2017-18,2017-2018/Telangana.xlsx,zip_xlsx,revised 2017 (Total/Public/Private/Urban/Rural per month),31,31,372,2017-04,2018-03,5,100.0,100.0,100.0,100.0,92.2
+Telangana,treated,2018-19,2018-2019/Telangana.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),31,31,372,2018-04,2019-03,5,100.0,100.0,100.0,90.9,91.4
+Telangana,treated,2019-20,2019-2020/Telangana.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),31,31,372,2019-04,2020-03,5,100.0,98.1,100.0,90.3,89.2
+Andhra Pradesh,control,2014-15,2014-2015/Andhra Pradesh.xls,html,pre-2017 (one value per month),13,13,156,2014-04,2015-03,5,100.0,50.0,99.4,40.4,100.0
+Andhra Pradesh,control,2015-16,2015-2016/Andhra Pradesh.xls,html,pre-2017 (one value per month),13,13,156,2015-04,2016-03,5,100.0,100.0,100.0,92.3,100.0
+Andhra Pradesh,control,2016-17,2016-2017/Andhra Pradesh.xls,html,pre-2017 (one value per month),13,13,156,2016-04,2017-03,5,100.0,100.0,100.0,100.0,100.0
+Andhra Pradesh,control,2017-18,2017-2018/Andhra Pradesh.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),13,13,156,2017-04,2018-03,5,100.0,99.4,100.0,89.7,100.0
+Andhra Pradesh,control,2018-19,2018-2019/Andhra Pradesh.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),13,13,156,2018-04,2019-03,5,100.0,100.0,100.0,91.0,100.0
+Andhra Pradesh,control,2019-20,2019-2020/Andhra Pradesh.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),13,13,156,2019-04,2020-03,5,100.0,100.0,100.0,89.1,100.0
+Karnataka,control,2014-15,2014-2015/Karnataka.xls,html,pre-2017 (one value per month),30,30,360,2014-04,2015-03,5,100.0,100.0,100.0,100.0,100.0
+Karnataka,control,2015-16,2015-2016/Karnataka.xls,html,pre-2017 (one value per month),30,30,360,2015-04,2016-03,5,100.0,100.0,100.0,100.0,100.0
+Karnataka,control,2016-17,2016-2017/Karnataka.xls,html,pre-2017 (one value per month),30,30,360,2016-04,2017-03,5,100.0,100.0,100.0,100.0,100.0
+Karnataka,control,2017-18,2017-2018/Karnataka.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),30,30,360,2017-04,2018-03,5,100.0,100.0,100.0,100.0,100.0
+Karnataka,control,2018-19,2018-2019/Karnataka.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),30,30,360,2018-04,2019-03,5,100.0,100.0,100.0,100.0,100.0
+Karnataka,control,2019-20,2019-2020/Karnataka.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),30,30,360,2019-04,2020-03,5,100.0,100.0,100.0,100.0,100.0
+Maharashtra,control,2014-15,2014-2015/Maharashtra.xls,html,pre-2017 (one value per month),35,35,420,2014-04,2015-03,5,100.0,99.8,100.0,100.0,100.0
+Maharashtra,control,2015-16,2015-2016/Maharashtra.xls,html,pre-2017 (one value per month),35,35,420,2015-04,2016-03,5,100.0,100.0,100.0,100.0,98.8
+Maharashtra,control,2016-17,2016-2017/Maharashtra.xls,html,pre-2017 (one value per month),35,35,420,2016-04,2017-03,5,100.0,100.0,100.0,100.0,97.9
+Maharashtra,control,2017-18,2017-2018/Maharashtra.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),35,35,420,2017-04,2018-03,5,100.0,100.0,100.0,98.6,100.0
+Maharashtra,control,2018-19,2018-2019/Maharashtra.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),35,35,420,2018-04,2019-03,5,100.0,99.5,100.0,99.5,100.0
+Maharashtra,control,2019-20,2019-2020/Maharashtra.xls,html,revised 2017 (Total/Public/Private/Urban/Rural per month),35,35,420,2019-04,2020-03,5,100.0,100.0,100.0,100.0,100.0

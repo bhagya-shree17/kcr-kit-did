@@ -1,0 +1,3 @@
+quarterly_public_cs_rate_state                 avg_all_post  est   2.37 | orig [  2.11,   2.62] | breakdown RM 0.2 | SD 0.2 | open-endpoint rows 3
+quarterly_public_cs_rate_state                 first_year    est   3.01 | orig [  2.55,   3.46] | breakdown RM 0.4 | SD 0 | open-endpoint rows 0
+quarterly_public_cs_rate_state                 first_quarter est   2.21 | orig [  1.59,   2.82] | breakdown RM 0.6 | SD 1.6 | open-endpoint rows 0

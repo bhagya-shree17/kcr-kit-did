@@ -1,0 +1,9 @@
+check,state,fy,district,district_key,month,column,code,value,expected,detail
+7_cs_le_deliveries,Telangana,2019-20,JAGITIAL,JAGITIAL,2020-03,private_cs,,476,50,private_cs=476 > private_deliveries=50
+7_cs_le_deliveries,Telangana,2019-20,KOMARAM BHEEM,KOMARAM BHEEM,2019-04,private_cs,,81,12,private_cs=81 > private_deliveries=12
+7_cs_le_deliveries,Telangana,2018-19,YADADRI BHONAGIRI,YADADRI BHONAGIRI,2019-02,public_cs,,221,183,public_cs=221 > public_deliveries=183
+7_cs_le_deliveries,Telangana,2019-20,YADADRI BHONAGIRI,YADADRI BHONAGIRI,2019-11,public_cs,,267,195,public_cs=267 > public_deliveries=195
+10_cs_rate_above_1,Telangana,2019-20,JAGITIAL,JAGITIAL,2020-03,private_cs_rate,,9.52,<=1,"cs rate above 1 (reported, not changed)"
+10_cs_rate_above_1,Telangana,2019-20,KOMARAM BHEEM,KOMARAM BHEEM,2019-04,private_cs_rate,,6.75,<=1,"cs rate above 1 (reported, not changed)"
+10_cs_rate_above_1,Telangana,2018-19,YADADRI BHONAGIRI,YADADRI BHONAGIRI,2019-02,public_cs_rate,,1.2076502732240437,<=1,"cs rate above 1 (reported, not changed)"
+10_cs_rate_above_1,Telangana,2019-20,YADADRI BHONAGIRI,YADADRI BHONAGIRI,2019-11,public_cs_rate,,1.3692307692307693,<=1,"cs rate above 1 (reported, not changed)"

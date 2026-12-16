@@ -1,0 +1,13 @@
+state,fy,detected_format,sheet,header_rows,district_count,item_count,data_rows,measure_groups,measures_per_group
+Telangana,2017-18,zip_xlsx,Sheet1,6-7,31,124,16616,13,5
+Andhra Pradesh,2017-18,html,Sheet1,1-2,13,52,6968,13,5
+Karnataka,2017-18,html,Sheet1,1-2,30,120,16080,13,5
+Maharashtra,2017-18,html,Sheet1,1-2,35,140,18760,13,5
+Telangana,2018-19,html,Sheet1,1-2,31,124,16616,13,5
+Andhra Pradesh,2018-19,html,Sheet1,1-2,13,52,6968,13,5
+Karnataka,2018-19,html,Sheet1,1-2,30,120,16080,13,5
+Maharashtra,2018-19,html,Sheet1,1-2,35,140,18760,13,5
+Telangana,2019-20,html,Sheet1,1-2,31,124,16616,13,5
+Andhra Pradesh,2019-20,html,Sheet1,1-2,13,52,6968,13,5
+Karnataka,2019-20,html,Sheet1,1-2,30,120,16080,13,5
+Maharashtra,2019-20,html,Sheet1,1-2,35,140,18760,13,5

@@ -1,0 +1,25 @@
+outcome,design,model,estimate,n_placebos,as_large,p_value,smallest_possible_p,placebo_sd,placebo_p95_abs
+public_share,"RI-A time, L=6",state,4.494881177175709,24,1,0.08,0.04,,
+public_share,"RI-A time, L=12",state,6.9696482614138535,9,0,0.1,0.1,,
+public_share,"RI-A time, L=6",district W,4.986402119562256,24,0,0.04,0.04,,
+public_share,"RI-A time, L=12",district W,7.742895064327441,9,0,0.1,0.1,,
+public_share,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",state,4.810845497055932,1000,128,0.12887112887112886,0.000999000999000999,2.912882332825659,6.427540056788301
+public_share,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",district W,6.623133803402556,1000,25,0.025974025974025976,0.000999000999000999,2.7786710742032485,5.790308242251646
+public_share,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",state,6.146429846648737,1000,61,0.061938061938061936,0.000999000999000999,3.2761209765743917,6.481608218461402
+public_share,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",district W,7.640808538619585,1000,15,0.015984015984015984,0.000999000999000999,3.228899032865339,6.072020660872551
+private_share,"RI-A time, L=6",state,-4.671900984898122,24,0,0.04,0.04,,
+private_share,"RI-A time, L=12",state,-6.905373090267126,9,0,0.1,0.1,,
+private_share,"RI-A time, L=6",district W,-5.130471372552544,24,0,0.04,0.04,,
+private_share,"RI-A time, L=12",district W,-7.714331832227153,9,0,0.1,0.1,,
+private_share,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",state,-4.8967865187974695,1000,88,0.08891108891108891,0.000999000999000999,2.8072906463808365,5.6532315630004
+private_share,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",district W,-6.75117102065841,1000,14,0.014985014985014986,0.000999000999000999,2.67481387183727,5.081289216940432
+private_share,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",state,-5.74028230821359,1000,85,0.08591408591408592,0.000999000999000999,3.164120566010565,6.356813793773095
+private_share,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",district W,-7.269670118206896,1000,14,0.014985014985014986,0.000999000999000999,3.154283325153912,6.066973948502729
+public_cs_rate,"RI-A time, L=6",state,3.2836370532099615,24,4,0.2,0.04,,
+public_cs_rate,"RI-A time, L=12",state,4.891566732860637,9,0,0.1,0.1,,
+public_cs_rate,"RI-A time, L=6",district W,2.4475912419343144,24,7,0.32,0.04,,
+public_cs_rate,"RI-A time, L=12",district W,3.8138109956313935,9,0,0.1,0.1,,
+public_cs_rate,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",state,4.472807878413761,1000,55,0.055944055944055944,0.000999000999000999,1.4485599568330767,4.5653371619049254
+public_cs_rate,"RI-B1 units, vs Andhra (pseudo-treated: 10 KA/MH districts)",district W,3.8091073405168596,1000,94,0.09490509490509491,0.000999000999000999,1.4412278252335549,4.425421300224142
+public_cs_rate,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",state,2.7874771921770396,1000,66,0.06693306693306693,0.000999000999000999,1.7545438554263302,2.9820887621118524
+public_cs_rate,"RI-B2 units, vs all 3 states (pseudo-treated: 10 districts of one control state)",district W,2.2526453687421824,1000,165,0.16583416583416583,0.000999000999000999,1.681772295885462,2.841661507778843

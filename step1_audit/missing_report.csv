@@ -1,0 +1,169 @@
+state,period,variable,district_months,missing_as_reported,missing_as_reported_%,filled_by_home_imputation,missing_after_filling,missing_after_filling_%,zero_reported,zero_%,positive_reported
+Telangana,all years,public_deliveries,1980,252,12.7,0,252,12.7,0,0.0,1728
+Telangana,all years,private_deliveries,1980,588,29.7,0,588,29.7,0,0.0,1392
+Telangana,all years,public_cs,1980,252,12.7,0,252,12.7,33,1.7,1695
+Telangana,all years,private_cs,1980,678,34.2,0,678,34.2,3,0.2,1299
+Telangana,all years,home_deliveries,1980,421,21.3,169,252,12.7,782,39.5,777
+Telangana,all years,total_deliveries,1980,720,36.4,132,588,29.7,0,0.0,1260
+Telangana,2014-15,public_deliveries,120,0,0.0,0,0,0.0,0,0.0,120
+Telangana,2014-15,private_deliveries,120,66,55.0,0,66,55.0,0,0.0,54
+Telangana,2014-15,public_cs,120,0,0.0,0,0,0.0,0,0.0,120
+Telangana,2014-15,private_cs,120,65,54.2,0,65,54.2,1,0.8,54
+Telangana,2014-15,home_deliveries,120,24,20.0,24,0,0.0,13,10.8,83
+Telangana,2014-15,total_deliveries,120,67,55.8,1,66,55.0,0,0.0,53
+Telangana,2015-16,public_deliveries,372,252,67.7,0,252,67.7,0,0.0,120
+Telangana,2015-16,private_deliveries,372,252,67.7,0,252,67.7,0,0.0,120
+Telangana,2015-16,public_cs,372,252,67.7,0,252,67.7,0,0.0,120
+Telangana,2015-16,private_cs,372,267,71.8,0,267,71.8,0,0.0,105
+Telangana,2015-16,home_deliveries,372,266,71.5,14,252,67.7,35,9.4,71
+Telangana,2015-16,total_deliveries,372,266,71.5,14,252,67.7,0,0.0,106
+Telangana,2016-17,public_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2016-17,private_deliveries,372,263,70.7,0,263,70.7,0,0.0,109
+Telangana,2016-17,public_cs,372,0,0.0,0,0,0.0,12,3.2,360
+Telangana,2016-17,private_cs,372,276,74.2,0,276,74.2,0,0.0,96
+Telangana,2016-17,home_deliveries,372,30,8.1,30,0,0.0,142,38.2,200
+Telangana,2016-17,total_deliveries,372,279,75.0,16,263,70.7,0,0.0,93
+Telangana,2017-18,public_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2017-18,private_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2017-18,public_cs,372,0,0.0,0,0,0.0,12,3.2,360
+Telangana,2017-18,private_cs,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2017-18,home_deliveries,372,29,7.8,29,0,0.0,143,38.4,200
+Telangana,2017-18,total_deliveries,372,29,7.8,29,0,0.0,0,0.0,343
+Telangana,2018-19,public_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2018-19,private_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2018-19,public_cs,372,0,0.0,0,0,0.0,8,2.2,364
+Telangana,2018-19,private_cs,372,34,9.1,0,34,9.1,2,0.5,336
+Telangana,2018-19,home_deliveries,372,32,8.6,32,0,0.0,211,56.7,129
+Telangana,2018-19,total_deliveries,372,32,8.6,32,0,0.0,0,0.0,340
+Telangana,2019-20,public_deliveries,372,0,0.0,0,0,0.0,0,0.0,372
+Telangana,2019-20,private_deliveries,372,7,1.9,0,7,1.9,0,0.0,365
+Telangana,2019-20,public_cs,372,0,0.0,0,0,0.0,1,0.3,371
+Telangana,2019-20,private_cs,372,36,9.7,0,36,9.7,0,0.0,336
+Telangana,2019-20,home_deliveries,372,40,10.8,40,0,0.0,238,64.0,94
+Telangana,2019-20,total_deliveries,372,47,12.6,40,7,1.9,0,0.0,325
+Andhra Pradesh,all years,public_deliveries,936,0,0.0,0,0,0.0,0,0.0,936
+Andhra Pradesh,all years,private_deliveries,936,79,8.4,0,79,8.4,0,0.0,857
+Andhra Pradesh,all years,public_cs,936,1,0.1,0,1,0.1,0,0.0,935
+Andhra Pradesh,all years,private_cs,936,152,16.2,0,152,16.2,3,0.3,781
+Andhra Pradesh,all years,home_deliveries,936,0,0.0,0,0,0.0,113,12.1,823
+Andhra Pradesh,all years,total_deliveries,936,79,8.4,0,79,8.4,0,0.0,857
+Andhra Pradesh,2014-15,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2014-15,private_deliveries,156,78,50.0,0,78,50.0,0,0.0,78
+Andhra Pradesh,2014-15,public_cs,156,1,0.6,0,1,0.6,0,0.0,155
+Andhra Pradesh,2014-15,private_cs,156,93,59.6,0,93,59.6,0,0.0,63
+Andhra Pradesh,2014-15,home_deliveries,156,0,0.0,0,0,0.0,3,1.9,153
+Andhra Pradesh,2014-15,total_deliveries,156,78,50.0,0,78,50.0,0,0.0,78
+Andhra Pradesh,2015-16,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2015-16,private_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2015-16,public_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2015-16,private_cs,156,12,7.7,0,12,7.7,0,0.0,144
+Andhra Pradesh,2015-16,home_deliveries,156,0,0.0,0,0,0.0,10,6.4,146
+Andhra Pradesh,2015-16,total_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2016-17,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2016-17,private_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2016-17,public_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2016-17,private_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2016-17,home_deliveries,156,0,0.0,0,0,0.0,15,9.6,141
+Andhra Pradesh,2016-17,total_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2017-18,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2017-18,private_deliveries,156,1,0.6,0,1,0.6,0,0.0,155
+Andhra Pradesh,2017-18,public_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2017-18,private_cs,156,16,10.3,0,16,10.3,0,0.0,140
+Andhra Pradesh,2017-18,home_deliveries,156,0,0.0,0,0,0.0,11,7.1,145
+Andhra Pradesh,2017-18,total_deliveries,156,1,0.6,0,1,0.6,0,0.0,155
+Andhra Pradesh,2018-19,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2018-19,private_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2018-19,public_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2018-19,private_cs,156,14,9.0,0,14,9.0,0,0.0,142
+Andhra Pradesh,2018-19,home_deliveries,156,0,0.0,0,0,0.0,22,14.1,134
+Andhra Pradesh,2018-19,total_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2019-20,public_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2019-20,private_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2019-20,public_cs,156,0,0.0,0,0,0.0,0,0.0,156
+Andhra Pradesh,2019-20,private_cs,156,17,10.9,0,17,10.9,3,1.9,136
+Andhra Pradesh,2019-20,home_deliveries,156,0,0.0,0,0,0.0,52,33.3,104
+Andhra Pradesh,2019-20,total_deliveries,156,0,0.0,0,0,0.0,0,0.0,156
+Karnataka,all years,public_deliveries,2160,0,0.0,0,0,0.0,0,0.0,2160
+Karnataka,all years,private_deliveries,2160,0,0.0,0,0,0.0,1,0.0,2159
+Karnataka,all years,public_cs,2160,0,0.0,0,0,0.0,0,0.0,2160
+Karnataka,all years,private_cs,2160,0,0.0,0,0,0.0,3,0.1,2157
+Karnataka,all years,home_deliveries,2160,0,0.0,0,0,0.0,427,19.8,1733
+Karnataka,all years,total_deliveries,2160,0,0.0,0,0,0.0,0,0.0,2160
+Karnataka,2014-15,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2014-15,private_deliveries,360,0,0.0,0,0,0.0,1,0.3,359
+Karnataka,2014-15,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2014-15,private_cs,360,0,0.0,0,0,0.0,1,0.3,359
+Karnataka,2014-15,home_deliveries,360,0,0.0,0,0,0.0,32,8.9,328
+Karnataka,2014-15,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2015-16,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2015-16,private_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2015-16,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2015-16,private_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2015-16,home_deliveries,360,0,0.0,0,0,0.0,46,12.8,314
+Karnataka,2015-16,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2016-17,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2016-17,private_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2016-17,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2016-17,private_cs,360,0,0.0,0,0,0.0,2,0.6,358
+Karnataka,2016-17,home_deliveries,360,0,0.0,0,0,0.0,55,15.3,305
+Karnataka,2016-17,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2017-18,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2017-18,private_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2017-18,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2017-18,private_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2017-18,home_deliveries,360,0,0.0,0,0,0.0,90,25.0,270
+Karnataka,2017-18,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2018-19,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2018-19,private_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2018-19,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2018-19,private_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2018-19,home_deliveries,360,0,0.0,0,0,0.0,97,26.9,263
+Karnataka,2018-19,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2019-20,public_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2019-20,private_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2019-20,public_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2019-20,private_cs,360,0,0.0,0,0,0.0,0,0.0,360
+Karnataka,2019-20,home_deliveries,360,0,0.0,0,0,0.0,107,29.7,253
+Karnataka,2019-20,total_deliveries,360,0,0.0,0,0,0.0,0,0.0,360
+Maharashtra,all years,public_deliveries,2520,0,0.0,0,0,0.0,0,0.0,2520
+Maharashtra,all years,private_deliveries,2520,3,0.1,0,3,0.1,0,0.0,2517
+Maharashtra,all years,public_cs,2520,0,0.0,0,0,0.0,31,1.2,2489
+Maharashtra,all years,private_cs,2520,8,0.3,0,8,0.3,71,2.8,2441
+Maharashtra,all years,home_deliveries,2520,14,0.6,14,0,0.0,336,13.3,2170
+Maharashtra,all years,total_deliveries,2520,17,0.7,14,3,0.1,0,0.0,2503
+Maharashtra,2014-15,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2014-15,private_deliveries,420,1,0.2,0,1,0.2,0,0.0,419
+Maharashtra,2014-15,public_cs,420,0,0.0,0,0,0.0,8,1.9,412
+Maharashtra,2014-15,private_cs,420,0,0.0,0,0,0.0,5,1.2,415
+Maharashtra,2014-15,home_deliveries,420,0,0.0,0,0,0.0,24,5.7,396
+Maharashtra,2014-15,total_deliveries,420,1,0.2,0,1,0.2,0,0.0,419
+Maharashtra,2015-16,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2015-16,private_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2015-16,public_cs,420,0,0.0,0,0,0.0,10,2.4,410
+Maharashtra,2015-16,private_cs,420,0,0.0,0,0,0.0,24,5.7,396
+Maharashtra,2015-16,home_deliveries,420,5,1.2,5,0,0.0,50,11.9,365
+Maharashtra,2015-16,total_deliveries,420,5,1.2,5,0,0.0,0,0.0,415
+Maharashtra,2016-17,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2016-17,private_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2016-17,public_cs,420,0,0.0,0,0,0.0,11,2.6,409
+Maharashtra,2016-17,private_cs,420,0,0.0,0,0,0.0,13,3.1,407
+Maharashtra,2016-17,home_deliveries,420,9,2.1,9,0,0.0,58,13.8,353
+Maharashtra,2016-17,total_deliveries,420,9,2.1,9,0,0.0,0,0.0,411
+Maharashtra,2017-18,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2017-18,private_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2017-18,public_cs,420,0,0.0,0,0,0.0,2,0.5,418
+Maharashtra,2017-18,private_cs,420,6,1.4,0,6,1.4,12,2.9,402
+Maharashtra,2017-18,home_deliveries,420,0,0.0,0,0,0.0,50,11.9,370
+Maharashtra,2017-18,total_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2018-19,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2018-19,private_deliveries,420,2,0.5,0,2,0.5,0,0.0,418
+Maharashtra,2018-19,public_cs,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2018-19,private_cs,420,2,0.5,0,2,0.5,10,2.4,408
+Maharashtra,2018-19,home_deliveries,420,0,0.0,0,0,0.0,67,16.0,353
+Maharashtra,2018-19,total_deliveries,420,2,0.5,0,2,0.5,0,0.0,418
+Maharashtra,2019-20,public_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2019-20,private_deliveries,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2019-20,public_cs,420,0,0.0,0,0,0.0,0,0.0,420
+Maharashtra,2019-20,private_cs,420,0,0.0,0,0,0.0,7,1.7,413
+Maharashtra,2019-20,home_deliveries,420,0,0.0,0,0,0.0,87,20.7,333
+Maharashtra,2019-20,total_deliveries,420,0,0.0,0,0,0.0,0,0.0,420

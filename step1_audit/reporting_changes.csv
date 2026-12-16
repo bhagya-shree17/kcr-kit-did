@@ -1,0 +1,198 @@
+state,district,district_key,variable,pattern,from_month,to_month,months_missing,split_related
+Telangana,Adilabad,ADILABAD,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Telangana,Adilabad,ADILABAD,private_cs,not yet reporting,2014-04,2015-03,12,
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,private_cs,gap,2019-07,2019-07,1,
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,home_deliveries,gap,2020-01,2020-01,1,
+Telangana,Hyderabad,HYDERABAD,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Telangana,Hyderabad,HYDERABAD,private_cs,not yet reporting,2014-04,2017-03,36,
+Telangana,Hyderabad,HYDERABAD,private_cs,gap,2019-04,2019-06,3,
+Telangana,Hyderabad,HYDERABAD,home_deliveries,not yet reporting,2014-04,2017-07,40,
+Telangana,Hyderabad,HYDERABAD,home_deliveries,gap,2018-04,2018-12,9,
+Telangana,Hyderabad,HYDERABAD,home_deliveries,stops reporting,2019-02,2020-03,14,
+Telangana,JAGITIAL,JAGITIAL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JAGITIAL,JAGITIAL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JAGITIAL,JAGITIAL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JAGITIAL,JAGITIAL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JAGITIAL,JAGITIAL,private_cs,gap,2019-07,2019-09,3,
+Telangana,JAGITIAL,JAGITIAL,private_cs,gap,2019-11,2020-02,4,
+Telangana,JAGITIAL,JAGITIAL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JANGOAN,JANGOAN,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JANGOAN,JANGOAN,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JANGOAN,JANGOAN,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JANGOAN,JANGOAN,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JANGOAN,JANGOAN,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_deliveries,gap,2019-04,2019-09,6,
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_deliveries,gap,2020-01,2020-01,1,
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_cs,gap,2019-04,2019-09,6,
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,private_cs,gap,2020-01,2020-01,1,
+Telangana,JOGULAMBA GADWAL,JOGULAMBA GADWAL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,KAMAREDDY,KAMAREDDY,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,KAMAREDDY,KAMAREDDY,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,KAMAREDDY,KAMAREDDY,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,KAMAREDDY,KAMAREDDY,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,KAMAREDDY,KAMAREDDY,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,Karim Nagar,KARIM NAGAR,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Telangana,Karim Nagar,KARIM NAGAR,private_cs,not yet reporting,2014-04,2015-03,12,
+Telangana,Karim Nagar,KARIM NAGAR,private_cs,gap,2018-04,2018-10,7,
+Telangana,Karim Nagar,KARIM NAGAR,private_cs,gap,2019-01,2019-03,3,
+Telangana,Khammam,KHAMMAM,private_deliveries,gap,2016-10,2017-03,6,
+Telangana,Khammam,KHAMMAM,private_cs,gap,2016-10,2017-03,6,
+Telangana,KOMARAM BHEEM,KOMARAM BHEEM,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,KOMARAM BHEEM,KOMARAM BHEEM,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,KOMARAM BHEEM,KOMARAM BHEEM,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,KOMARAM BHEEM,KOMARAM BHEEM,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,KOMARAM BHEEM,KOMARAM BHEEM,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MAHABUBABAD,MAHABUBABAD,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MAHABUBABAD,MAHABUBABAD,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MAHABUBABAD,MAHABUBABAD,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MAHABUBABAD,MAHABUBABAD,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MAHABUBABAD,MAHABUBABAD,private_cs,stops reporting,2018-04,2020-03,24,
+Telangana,MAHABUBABAD,MAHABUBABAD,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,Mahbubnagar,MAHBUBNAGAR,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Telangana,Mahbubnagar,MAHBUBNAGAR,private_cs,not yet reporting,2014-04,2015-03,12,
+Telangana,MANCHERIAL,MANCHERIAL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MANCHERIAL,MANCHERIAL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MANCHERIAL,MANCHERIAL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MANCHERIAL,MANCHERIAL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MANCHERIAL,MANCHERIAL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,Medak,MEDAK,private_deliveries,not yet reporting,2014-04,2014-09,6,
+Telangana,Medak,MEDAK,private_deliveries,gap,2014-11,2015-03,5,
+Telangana,Medak,MEDAK,private_deliveries,gap,2016-11,2017-03,5,
+Telangana,Medak,MEDAK,private_cs,not yet reporting,2014-04,2014-09,6,
+Telangana,Medak,MEDAK,private_cs,gap,2014-11,2015-03,5,
+Telangana,Medak,MEDAK,private_cs,gap,2016-11,2017-03,5,
+Telangana,Medak,MEDAK,home_deliveries,not yet reporting,2014-04,2015-03,12,
+Telangana,Medak,MEDAK,home_deliveries,gap,2015-08,2015-08,1,
+Telangana,Medak,MEDAK,home_deliveries,gap,2016-01,2016-01,1,
+Telangana,Medak,MEDAK,home_deliveries,gap,2016-04,2016-05,2,
+Telangana,Medak,MEDAK,home_deliveries,gap,2016-08,2016-09,2,
+Telangana,Medak,MEDAK,home_deliveries,gap,2016-11,2017-07,9,
+Telangana,Medak,MEDAK,home_deliveries,gap,2017-10,2018-03,6,
+Telangana,Medak,MEDAK,home_deliveries,gap,2018-05,2018-09,5,
+Telangana,Medak,MEDAK,home_deliveries,stops reporting,2018-11,2020-03,17,
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,home_deliveries,gap,2018-11,2018-11,1,
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,home_deliveries,gap,2019-01,2019-02,2,
+Telangana,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,home_deliveries,gap,2019-11,2019-11,1,
+Telangana,NAGARKURNOOL,NAGARKURNOOL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,NAGARKURNOOL,NAGARKURNOOL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,NAGARKURNOOL,NAGARKURNOOL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,NAGARKURNOOL,NAGARKURNOOL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,NAGARKURNOOL,NAGARKURNOOL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,NIRMAL,NIRMAL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,NIRMAL,NIRMAL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,NIRMAL,NIRMAL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,NIRMAL,NIRMAL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,NIRMAL,NIRMAL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,PEDDAPALLI,PEDDAPALLI,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,PEDDAPALLI,PEDDAPALLI,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,PEDDAPALLI,PEDDAPALLI,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,PEDDAPALLI,PEDDAPALLI,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,PEDDAPALLI,PEDDAPALLI,private_cs,gap,2019-09,2019-11,3,
+Telangana,PEDDAPALLI,PEDDAPALLI,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,private_cs,gap,2019-04,2019-05,2,
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,RAJANNA SIRCILLA,RAJANNA SIRCILLA,home_deliveries,stops reporting,2020-01,2020-03,3,
+Telangana,Ranga Reddy,RANGA REDDY,private_deliveries,not yet reporting,2014-04,2014-10,7,
+Telangana,Ranga Reddy,RANGA REDDY,private_cs,gap,2014-05,2014-10,6,
+Telangana,Ranga Reddy,RANGA REDDY,private_cs,gap,2015-04,2015-06,3,
+Telangana,Ranga Reddy,RANGA REDDY,private_cs,gap,2016-10,2016-10,1,
+Telangana,SANGAREDDY,SANGAREDDY,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SANGAREDDY,SANGAREDDY,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SANGAREDDY,SANGAREDDY,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SANGAREDDY,SANGAREDDY,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SANGAREDDY,SANGAREDDY,home_deliveries,not yet reporting,2015-04,2016-05,14,yes (ignored per instruction)
+Telangana,SANGAREDDY,SANGAREDDY,home_deliveries,gap,2016-07,2016-08,2,
+Telangana,SANGAREDDY,SANGAREDDY,home_deliveries,gap,2016-11,2017-07,9,
+Telangana,SANGAREDDY,SANGAREDDY,home_deliveries,gap,2017-10,2018-03,6,
+Telangana,SANGAREDDY,SANGAREDDY,home_deliveries,stops reporting,2020-03,2020-03,1,
+Telangana,SIDDIPET,SIDDIPET,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SIDDIPET,SIDDIPET,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SIDDIPET,SIDDIPET,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SIDDIPET,SIDDIPET,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SIDDIPET,SIDDIPET,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SIDDIPET,SIDDIPET,home_deliveries,gap,2017-11,2018-04,6,
+Telangana,SIDDIPET,SIDDIPET,home_deliveries,gap,2018-06,2018-06,1,
+Telangana,SIDDIPET,SIDDIPET,home_deliveries,gap,2018-09,2018-11,3,
+Telangana,SIDDIPET,SIDDIPET,home_deliveries,gap,2019-01,2020-01,13,
+Telangana,SURYAPET,SURYAPET,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SURYAPET,SURYAPET,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SURYAPET,SURYAPET,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,SURYAPET,SURYAPET,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,SURYAPET,SURYAPET,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,VIKARABAD,VIKARABAD,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,VIKARABAD,VIKARABAD,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,VIKARABAD,VIKARABAD,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,VIKARABAD,VIKARABAD,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,VIKARABAD,VIKARABAD,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WANAPARTHY,WANAPARTHY,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WANAPARTHY,WANAPARTHY,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,WANAPARTHY,WANAPARTHY,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WANAPARTHY,WANAPARTHY,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,WANAPARTHY,WANAPARTHY,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WARANGAL RURAL,WARANGAL RURAL,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WARANGAL RURAL,WARANGAL RURAL,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,WARANGAL RURAL,WARANGAL RURAL,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,WARANGAL RURAL,WARANGAL RURAL,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,WARANGAL RURAL,WARANGAL RURAL,private_cs,gap,2018-04,2019-03,12,
+Telangana,WARANGAL RURAL,WARANGAL RURAL,private_cs,gap,2020-02,2020-02,1,
+Telangana,WARANGAL RURAL,WARANGAL RURAL,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,YADADRI BHONAGIRI,YADADRI BHONAGIRI,public_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,YADADRI BHONAGIRI,YADADRI BHONAGIRI,private_deliveries,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,YADADRI BHONAGIRI,YADADRI BHONAGIRI,public_cs,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Telangana,YADADRI BHONAGIRI,YADADRI BHONAGIRI,private_cs,not yet reporting,2015-04,2017-03,24,yes (ignored per instruction)
+Telangana,YADADRI BHONAGIRI,YADADRI BHONAGIRI,home_deliveries,not yet reporting,2015-04,2016-03,12,yes (ignored per instruction)
+Andhra Pradesh,Anantapur,ANANTAPUR,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Anantapur,ANANTAPUR,public_cs,gap,2014-08,2014-08,1,
+Andhra Pradesh,Anantapur,ANANTAPUR,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Chittoor,CHITTOOR,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Chittoor,CHITTOOR,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,East Godavari,EAST GODAVARI,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,East Godavari,EAST GODAVARI,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Guntur,GUNTUR,private_cs,gap,2015-01,2015-03,3,
+Andhra Pradesh,Guntur,GUNTUR,private_cs,gap,2017-08,2017-09,2,
+Andhra Pradesh,Guntur,GUNTUR,private_cs,stops reporting,2017-12,2020-03,28,
+Andhra Pradesh,Krishna,KRISHNA,private_deliveries,gap,2014-10,2015-03,6,
+Andhra Pradesh,Krishna,KRISHNA,private_cs,gap,2014-10,2015-03,6,
+Andhra Pradesh,Krishna,KRISHNA,private_cs,gap,2019-12,2019-12,1,
+Andhra Pradesh,Kurnool,KURNOOL,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Kurnool,KURNOOL,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Nellore,NELLORE,private_deliveries,gap,2018-03,2018-03,1,
+Andhra Pradesh,Nellore,NELLORE,private_cs,gap,2017-06,2018-03,10,
+Andhra Pradesh,Nellore,NELLORE,private_cs,gap,2018-07,2018-07,1,
+Andhra Pradesh,Nellore,NELLORE,private_cs,gap,2019-07,2019-10,4,
+Andhra Pradesh,Prakasam,PRAKASAM,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Prakasam,PRAKASAM,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Srikakulam,SRIKAKULAM,private_deliveries,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Srikakulam,SRIKAKULAM,private_cs,not yet reporting,2014-04,2015-03,12,
+Andhra Pradesh,Vizianagaram,VIZIANAGARAM,private_cs,gap,2018-04,2018-04,1,
+Andhra Pradesh,West Godavari,WEST GODAVARI,private_cs,not yet reporting,2014-04,2016-03,24,
+Maharashtra,Brihan Mumbai,BRIHAN MUMBAI,home_deliveries,gap,2015-11,2016-07,9,
+Maharashtra,Brihan Mumbai,BRIHAN MUMBAI,home_deliveries,gap,2016-11,2017-03,5,
+Maharashtra,Dhule,DHULE,private_cs,gap,2017-06,2017-06,1,
+Maharashtra,Gadchiroli,GADCHIROLI,private_deliveries,gap,2015-02,2015-02,1,
+Maharashtra,Nandurbar,NANDURBAR,private_deliveries,gap,2019-02,2019-03,2,
+Maharashtra,Nandurbar,NANDURBAR,private_cs,gap,2019-02,2019-03,2,
+Maharashtra,Parbhani,PARBHANI,private_cs,gap,2017-11,2018-03,5,

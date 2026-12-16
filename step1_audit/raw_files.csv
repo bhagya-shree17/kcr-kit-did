@@ -1,0 +1,25 @@
+state,role,fy,original_file,copy_in_state_folder,detected_format,extension,bytes,sha256,copy_identical
+Telangana,treated,2014-15,2014-2015/Telangana2.xls,data_by_state/Telangana/2014-15_Telangana2.xls,html,.xls,8651853,fc73bc7115e18e0592c6760f91904a5049ce2434fe0839080b6e86f5f12ee5bb,yes
+Andhra Pradesh,control,2014-15,2014-2015/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2014-15_Andhra Pradesh.xls,html,.xls,11286889,f55224fd18f811d11879f7a8bb93028c2f912abe96dc8e419ba658ba3629937a,yes
+Karnataka,control,2014-15,2014-2015/Karnataka.xls,data_by_state/Karnataka/2014-15_Karnataka.xls,html,.xls,26083325,503d76db2f1e9a61dec795e0d50acd945da09b8dadd46c008938a86a8a7422f8,yes
+Maharashtra,control,2014-15,2014-2015/Maharashtra.xls,data_by_state/Maharashtra/2014-15_Maharashtra.xls,html,.xls,30460877,44fc42d512465b132642802a6bbfd42fd5cd1d7ca46ae2a531e7ee25ae8d6c7a,yes
+Telangana,treated,2015-16,2015-2016/Telangana.xls,data_by_state/Telangana/2015-16_Telangana.xls,html,.xls,26772510,81d8632b4dfe66aec0becdc79debc1cad84a629dd2a9ef2cc0611e5469fc8340,yes
+Andhra Pradesh,control,2015-16,2015-2016/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2015-16_Andhra Pradesh.xls,html,.xls,11473476,1b7aeac3ea883c061d3a878d18445b23bf68688cbb933834678485e500f65198,yes
+Karnataka,control,2015-16,2015-2016/Karnataka.xls,data_by_state/Karnataka/2015-16_Karnataka.xls,html,.xls,26466972,8a34974a0eb9c48af8a2f12a8de0c27718e8b9383139989928ea25dd454e87af,yes
+Maharashtra,control,2015-16,2015-2016/Maharashtra.xls,data_by_state/Maharashtra/2015-16_Maharashtra.xls,html,.xls,30938674,f02a6efce4ceb559251b6470f790b5b833f1c2534fdc19b6e557562a91559609,yes
+Telangana,treated,2016-17,2016-2017/Telangana.xls,data_by_state/Telangana/2016-17_Telangana.xls,html,.xls,27115884,30ac4811286106ab185ba15db078bae19778bde8b5a7bf5afb4c1a416194c220,yes
+Andhra Pradesh,control,2016-17,2016-2017/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2016-17_Andhra Pradesh.xls,html,.xls,11449627,dfd5e82fb0849c3571e3e35f164e50c6e9e76fd1d404fe06f6ff3e95a8afa6e9,yes
+Karnataka,control,2016-17,2016-2017/Karnataka.xls,data_by_state/Karnataka/2016-17_Karnataka.xls,html,.xls,26483867,7ddf06744f85491367d7a64278aa1aa0aa29adb88ee98b667f53445887bc2bcc,yes
+Maharashtra,control,2016-17,2016-2017/Maharashtra.xls,data_by_state/Maharashtra/2016-17_Maharashtra.xls,html,.xls,30953653,b4470de1beb23f3e3f5411faa532b3a141274fef2183d538742f71adac8bbd4a,yes
+Telangana,treated,2017-18,2017-2018/Telangana.xlsx,data_by_state/Telangana/2017-18_Telangana.xlsx,zip_xlsx,.xlsx,4729596,e05ffadb3393981d6950e4f5735a097bbe74c5a43855612d640790e58754690d,yes
+Andhra Pradesh,control,2017-18,2017-2018/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2017-18_Andhra Pradesh.xls,html,.xls,54197443,53d25df6e3b3bd3a0ea442163f7cd7586b71f2d91418caaf2dabbdeb456dbbe3,yes
+Karnataka,control,2017-18,2017-2018/Karnataka.xls,data_by_state/Karnataka/2017-18_Karnataka.xls,html,.xls,125379457,7da6633d0bf823fdd500e38aa0b73837ee0f96aab373043880ce1497c539de64,yes
+Maharashtra,control,2017-18,2017-2018/Maharashtra.xls,data_by_state/Maharashtra/2017-18_Maharashtra.xls,html,.xls,145996380,d7d758fcbf8c6840f50fdecde77c886ed3cf768ee49346ad7dc705b394a31c87,yes
+Telangana,treated,2018-19,2018-2019/Telangana.xls,data_by_state/Telangana/2018-19_Telangana.xls,html,.xls,128384353,6d6c5c12aa6bd07b066ab9efe2cbb3d9b986b29295d68b82562bfb57c07c70a1,yes
+Andhra Pradesh,control,2018-19,2018-2019/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2018-19_Andhra Pradesh.xls,html,.xls,54294098,53167fe46cfdc76faa09c93e7c965e536b27bc59650a144b53b2cebe4776f7dd,yes
+Karnataka,control,2018-19,2018-2019/Karnataka.xls,data_by_state/Karnataka/2018-19_Karnataka.xls,html,.xls,125376042,403e86883d09e0f9c29be89cd6143b880f3b7cdfda00cd284c1a44beb44553fa,yes
+Maharashtra,control,2018-19,2018-2019/Maharashtra.xls,data_by_state/Maharashtra/2018-19_Maharashtra.xls,html,.xls,146086762,d093f410fadf7e7a554c632d5670e3fb911a667c9d4cb280a60baac775310822,yes
+Telangana,treated,2019-20,2019-2020/Telangana.xls,data_by_state/Telangana/2019-20_Telangana.xls,html,.xls,107636371,ba365065b40f911cfa34087baf6170546a6b41f0e9ae92e4c7a57102897f9eed,yes
+Andhra Pradesh,control,2019-20,2019-2020/Andhra Pradesh.xls,data_by_state/Andhra Pradesh/2019-20_Andhra Pradesh.xls,html,.xls,45502344,6a8e6b490a086061db23955ec4d7bc9d7fcf34f93c75a3601b688de50de75690,yes
+Karnataka,control,2019-20,2019-2020/Karnataka.xls,data_by_state/Karnataka/2019-20_Karnataka.xls,html,.xls,105087675,6cbe2acb0407560a7cbb79fbbd2b0caff8b3bb5422ab3b7b1804c2bd488b9d05,yes
+Maharashtra,control,2019-20,2019-2020/Maharashtra.xls,data_by_state/Maharashtra/2019-20_Maharashtra.xls,html,.xls,122436633,d8cfee5d464a33fce16e70c67def9f5c335567d7b0198e48390c277eb65e2174,yes

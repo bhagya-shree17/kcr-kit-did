@@ -1,0 +1,33 @@
+district_key,district_in_data,parent_district,parent_district_key,basis,also_took_mandals_from,months_in_data,first_month,last_month,note,status
+ADILABAD,Adilabad,Adilabad,ADILABAD,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+KOMARAM BHEEM,KOMARAM BHEEM,Adilabad,ADILABAD,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+MANCHERIAL,MANCHERIAL,Adilabad,ADILABAD,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+NIRMAL,NIRMAL,Adilabad,ADILABAD,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+HYDERABAD,Hyderabad,Hyderabad,HYDERABAD,same name (unchanged),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+KARIM NAGAR,Karim Nagar,Karim Nagar,KARIM NAGAR,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+JAGITIAL,JAGITIAL,Karim Nagar,KARIM NAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+PEDDAPALLI,PEDDAPALLI,Karim Nagar,KARIM NAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+RAJANNA SIRCILLA,RAJANNA SIRCILLA,Karim Nagar,KARIM NAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+KHAMMAM,Khammam,Khammam,KHAMMAM,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM,Khammam,KHAMMAM,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+MAHBUBNAGAR,Mahbubnagar,Mahbubnagar,MAHBUBNAGAR,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+JOGULAMBA GADWAL,JOGULAMBA GADWAL,Mahbubnagar,MAHBUBNAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+NAGARKURNOOL,NAGARKURNOOL,Mahbubnagar,MAHBUBNAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+WANAPARTHY,WANAPARTHY,Mahbubnagar,MAHBUBNAGAR,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+MEDAK,Medak,Medak,MEDAK,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+SANGAREDDY,SANGAREDDY,Medak,MEDAK,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+SIDDIPET,SIDDIPET,Medak,MEDAK,main parent,Karim Nagar; Warangal,60,2015-04,2020-03,"Husnabad, Koheda, Bejjanki from Karimnagar; Cherial, Maddur, Komuravelli from Warangal (Jangaon division)",confirmed by user 2026-11-06
+NALGONDA,Nalgonda,Nalgonda,NALGONDA,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+SURYAPET,SURYAPET,Nalgonda,NALGONDA,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+YADADRI BHONAGIRI,YADADRI BHONAGIRI,Nalgonda,NALGONDA,main parent,,60,2015-04,2020-03,Gundala (originally Nalgonda) moved here from Jangaon later; effectively all Nalgonda,confirmed by user 2026-11-06
+NIZAMABAD,Nizamabad,Nizamabad,NIZAMABAD,same name (reduced area from Oct 2016),,72,2014-04,2020-03,,confirmed by user 2026-11-06
+KAMAREDDY,KAMAREDDY,Nizamabad,NIZAMABAD,single parent,,60,2015-04,2020-03,not independently verified for small transfers,confirmed by user 2026-11-06
+RANGA REDDY,Ranga Reddy,Ranga Reddy,RANGA REDDY,same name (reduced area from Oct 2016),Mahbubnagar,72,2014-04,2020-03,also gained Shadnagar-area mandals from Mahbubnagar; exact list not verified,confirmed by user 2026-11-06
+MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI,Ranga Reddy,RANGA REDDY,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+VIKARABAD,VIKARABAD,Ranga Reddy,RANGA REDDY,main parent,Mahbubnagar,60,2015-04,2020-03,mandals from Ranga Reddy and Mahbubnagar; Mahbubnagar part (Kodangal area) not verified,confirmed by user 2026-11-06
+WARANGAL,Warangal,Warangal,WARANGAL,same name (2014-15 only),,12,2014-04,2015-03,the 2014-15 file names the undivided district Warangal,confirmed by user 2026-11-06
+JANGOAN,JANGOAN,Warangal,WARANGAL,main parent,Nalgonda,60,2015-04,2020-03,"mostly Jangaon revenue division; Gundala from Nalgonda, later moved to Yadadri Bhuvanagiri",confirmed by user 2026-11-06
+JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY,Warangal,WARANGAL,main parent,Karim Nagar; Khammam,60,2015-04,2020-03,parts of Karimnagar (e.g. Mahadevpur) and possibly Khammam annexed,confirmed by user 2026-11-06
+MAHABUBABAD,MAHABUBABAD,Warangal,WARANGAL,main parent,Khammam,60,2015-04,2020-03,carved mainly from Warangal; Khammam part not verified,confirmed by user 2026-11-06
+WARANGAL RURAL,WARANGAL RURAL,Warangal,WARANGAL,single parent,,60,2015-04,2020-03,,confirmed by user 2026-11-06
+WARANGAL URBAN,Warangal Urban,Warangal,WARANGAL,main parent,Karim Nagar,60,2015-04,2020-03,"in 2015-16 this is the only Warangal row with data, standing in for the old district; a few mandals came from Karimnagar",confirmed by user 2026-11-06

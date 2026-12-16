@@ -1,0 +1,77 @@
+state,column,rows,missing,missing_pct
+Telangana,state,1980,0,0.0
+Telangana,district,1980,0,0.0
+Telangana,district_key,1980,0,0.0
+Telangana,fy,1980,0,0.0
+Telangana,month,1980,0,0.0
+Telangana,public_deliveries,1980,252,12.7
+Telangana,private_deliveries,1980,588,29.7
+Telangana,public_cs,1980,252,12.7
+Telangana,private_cs,1980,678,34.2
+Telangana,home_deliveries,1980,252,12.7
+Telangana,total_deliveries,1980,588,29.7
+Telangana,public_delivery_share,1980,588,29.7
+Telangana,private_delivery_share,1980,588,29.7
+Telangana,public_cs_rate,1980,252,12.7
+Telangana,private_cs_rate,1980,679,34.3
+Telangana,treatment,1980,0,0.0
+Telangana,post,1980,0,0.0
+Telangana,time_index,1980,0,0.0
+Telangana,home_deliveries_imputed,1980,0,0.0
+Andhra Pradesh,state,936,0,0.0
+Andhra Pradesh,district,936,0,0.0
+Andhra Pradesh,district_key,936,0,0.0
+Andhra Pradesh,fy,936,0,0.0
+Andhra Pradesh,month,936,0,0.0
+Andhra Pradesh,public_deliveries,936,0,0.0
+Andhra Pradesh,private_deliveries,936,79,8.4
+Andhra Pradesh,public_cs,936,1,0.1
+Andhra Pradesh,private_cs,936,152,16.2
+Andhra Pradesh,home_deliveries,936,0,0.0
+Andhra Pradesh,total_deliveries,936,79,8.4
+Andhra Pradesh,public_delivery_share,936,79,8.4
+Andhra Pradesh,private_delivery_share,936,79,8.4
+Andhra Pradesh,public_cs_rate,936,1,0.1
+Andhra Pradesh,private_cs_rate,936,152,16.2
+Andhra Pradesh,treatment,936,0,0.0
+Andhra Pradesh,post,936,0,0.0
+Andhra Pradesh,time_index,936,0,0.0
+Andhra Pradesh,home_deliveries_imputed,936,0,0.0
+Karnataka,state,2160,0,0.0
+Karnataka,district,2160,0,0.0
+Karnataka,district_key,2160,0,0.0
+Karnataka,fy,2160,0,0.0
+Karnataka,month,2160,0,0.0
+Karnataka,public_deliveries,2160,0,0.0
+Karnataka,private_deliveries,2160,0,0.0
+Karnataka,public_cs,2160,0,0.0
+Karnataka,private_cs,2160,0,0.0
+Karnataka,home_deliveries,2160,0,0.0
+Karnataka,total_deliveries,2160,0,0.0
+Karnataka,public_delivery_share,2160,0,0.0
+Karnataka,private_delivery_share,2160,0,0.0
+Karnataka,public_cs_rate,2160,0,0.0
+Karnataka,private_cs_rate,2160,1,0.0
+Karnataka,treatment,2160,0,0.0
+Karnataka,post,2160,0,0.0
+Karnataka,time_index,2160,0,0.0
+Karnataka,home_deliveries_imputed,2160,0,0.0
+Maharashtra,state,2520,0,0.0
+Maharashtra,district,2520,0,0.0
+Maharashtra,district_key,2520,0,0.0
+Maharashtra,fy,2520,0,0.0
+Maharashtra,month,2520,0,0.0
+Maharashtra,public_deliveries,2520,0,0.0
+Maharashtra,private_deliveries,2520,3,0.1
+Maharashtra,public_cs,2520,0,0.0
+Maharashtra,private_cs,2520,8,0.3
+Maharashtra,home_deliveries,2520,0,0.0
+Maharashtra,total_deliveries,2520,3,0.1
+Maharashtra,public_delivery_share,2520,3,0.1
+Maharashtra,private_delivery_share,2520,3,0.1
+Maharashtra,public_cs_rate,2520,0,0.0
+Maharashtra,private_cs_rate,2520,9,0.4
+Maharashtra,treatment,2520,0,0.0
+Maharashtra,post,2520,0,0.0
+Maharashtra,time_index,2520,0,0.0
+Maharashtra,home_deliveries_imputed,2520,0,0.0

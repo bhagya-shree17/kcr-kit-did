@@ -1,0 +1,328 @@
+state,fy,district,district_key
+Andhra Pradesh,2017-18,Anantapur,ANANTAPUR
+Andhra Pradesh,2017-18,Chittoor,CHITTOOR
+Andhra Pradesh,2017-18,Cuddapah,CUDDAPAH
+Andhra Pradesh,2017-18,East Godavari,EAST GODAVARI
+Andhra Pradesh,2017-18,Guntur,GUNTUR
+Andhra Pradesh,2017-18,Krishna,KRISHNA
+Andhra Pradesh,2017-18,Kurnool,KURNOOL
+Andhra Pradesh,2017-18,Nellore,NELLORE
+Andhra Pradesh,2017-18,Prakasam,PRAKASAM
+Andhra Pradesh,2017-18,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2017-18,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2017-18,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2017-18,West Godavari,WEST GODAVARI
+Andhra Pradesh,2018-19,Anantapur,ANANTAPUR
+Andhra Pradesh,2018-19,Chittoor,CHITTOOR
+Andhra Pradesh,2018-19,Cuddapah,CUDDAPAH
+Andhra Pradesh,2018-19,East Godavari,EAST GODAVARI
+Andhra Pradesh,2018-19,Guntur,GUNTUR
+Andhra Pradesh,2018-19,Krishna,KRISHNA
+Andhra Pradesh,2018-19,Kurnool,KURNOOL
+Andhra Pradesh,2018-19,Nellore,NELLORE
+Andhra Pradesh,2018-19,Prakasam,PRAKASAM
+Andhra Pradesh,2018-19,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2018-19,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2018-19,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2018-19,West Godavari,WEST GODAVARI
+Andhra Pradesh,2019-20,Anantapur,ANANTAPUR
+Andhra Pradesh,2019-20,Chittoor,CHITTOOR
+Andhra Pradesh,2019-20,Cuddapah,CUDDAPAH
+Andhra Pradesh,2019-20,East Godavari,EAST GODAVARI
+Andhra Pradesh,2019-20,Guntur,GUNTUR
+Andhra Pradesh,2019-20,Krishna,KRISHNA
+Andhra Pradesh,2019-20,Kurnool,KURNOOL
+Andhra Pradesh,2019-20,Nellore,NELLORE
+Andhra Pradesh,2019-20,Prakasam,PRAKASAM
+Andhra Pradesh,2019-20,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2019-20,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2019-20,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2019-20,West Godavari,WEST GODAVARI
+Karnataka,2017-18,Bagalkote,BAGALKOTE
+Karnataka,2017-18,Bangalore Rural,BANGALORE RURAL
+Karnataka,2017-18,Bangalore Urban,BANGALORE URBAN
+Karnataka,2017-18,Belgaum,BELGAUM
+Karnataka,2017-18,Bellary,BELLARY
+Karnataka,2017-18,Bidar,BIDAR
+Karnataka,2017-18,Bijapur,BIJAPUR
+Karnataka,2017-18,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2017-18,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2017-18,Chikmagalur,CHIKMAGALUR
+Karnataka,2017-18,Chitradurga,CHITRADURGA
+Karnataka,2017-18,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2017-18,Davanagere,DAVANAGERE
+Karnataka,2017-18,Dharwad,DHARWAD
+Karnataka,2017-18,Gadag,GADAG
+Karnataka,2017-18,Gulbarga,GULBARGA
+Karnataka,2017-18,Hassan,HASSAN
+Karnataka,2017-18,Haveri,HAVERI
+Karnataka,2017-18,Kodagu,KODAGU
+Karnataka,2017-18,Kolar,KOLAR
+Karnataka,2017-18,Koppal,KOPPAL
+Karnataka,2017-18,Mandya,MANDYA
+Karnataka,2017-18,Mysore,MYSORE
+Karnataka,2017-18,Raichur,RAICHUR
+Karnataka,2017-18,Ramanagar,RAMANAGAR
+Karnataka,2017-18,Shimoga,SHIMOGA
+Karnataka,2017-18,Tumkur,TUMKUR
+Karnataka,2017-18,Udupi,UDUPI
+Karnataka,2017-18,Uttara Kannada,UTTARA KANNADA
+Karnataka,2017-18,Yadgir,YADGIR
+Karnataka,2018-19,Bagalkote,BAGALKOTE
+Karnataka,2018-19,Bangalore Rural,BANGALORE RURAL
+Karnataka,2018-19,Bangalore Urban,BANGALORE URBAN
+Karnataka,2018-19,Belgaum,BELGAUM
+Karnataka,2018-19,Bellary,BELLARY
+Karnataka,2018-19,Bidar,BIDAR
+Karnataka,2018-19,Bijapur,BIJAPUR
+Karnataka,2018-19,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2018-19,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2018-19,Chikmagalur,CHIKMAGALUR
+Karnataka,2018-19,Chitradurga,CHITRADURGA
+Karnataka,2018-19,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2018-19,Davanagere,DAVANAGERE
+Karnataka,2018-19,Dharwad,DHARWAD
+Karnataka,2018-19,Gadag,GADAG
+Karnataka,2018-19,Gulbarga,GULBARGA
+Karnataka,2018-19,Hassan,HASSAN
+Karnataka,2018-19,Haveri,HAVERI
+Karnataka,2018-19,Kodagu,KODAGU
+Karnataka,2018-19,Kolar,KOLAR
+Karnataka,2018-19,Koppal,KOPPAL
+Karnataka,2018-19,Mandya,MANDYA
+Karnataka,2018-19,Mysore,MYSORE
+Karnataka,2018-19,Raichur,RAICHUR
+Karnataka,2018-19,Ramanagar,RAMANAGAR
+Karnataka,2018-19,Shimoga,SHIMOGA
+Karnataka,2018-19,Tumkur,TUMKUR
+Karnataka,2018-19,Udupi,UDUPI
+Karnataka,2018-19,Uttara Kannada,UTTARA KANNADA
+Karnataka,2018-19,Yadgir,YADGIR
+Karnataka,2019-20,Bagalkote,BAGALKOTE
+Karnataka,2019-20,Bangalore Rural,BANGALORE RURAL
+Karnataka,2019-20,Bangalore Urban,BANGALORE URBAN
+Karnataka,2019-20,Belgaum,BELGAUM
+Karnataka,2019-20,Bellary,BELLARY
+Karnataka,2019-20,Bidar,BIDAR
+Karnataka,2019-20,Bijapur,BIJAPUR
+Karnataka,2019-20,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2019-20,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2019-20,Chikmagalur,CHIKMAGALUR
+Karnataka,2019-20,Chitradurga,CHITRADURGA
+Karnataka,2019-20,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2019-20,Davanagere,DAVANAGERE
+Karnataka,2019-20,Dharwad,DHARWAD
+Karnataka,2019-20,Gadag,GADAG
+Karnataka,2019-20,Gulbarga,GULBARGA
+Karnataka,2019-20,Hassan,HASSAN
+Karnataka,2019-20,Haveri,HAVERI
+Karnataka,2019-20,Kodagu,KODAGU
+Karnataka,2019-20,Kolar,KOLAR
+Karnataka,2019-20,Koppal,KOPPAL
+Karnataka,2019-20,Mandya,MANDYA
+Karnataka,2019-20,Mysore,MYSORE
+Karnataka,2019-20,Raichur,RAICHUR
+Karnataka,2019-20,Ramanagar,RAMANAGAR
+Karnataka,2019-20,Shimoga,SHIMOGA
+Karnataka,2019-20,Tumkur,TUMKUR
+Karnataka,2019-20,Udupi,UDUPI
+Karnataka,2019-20,Uttara Kannada,UTTARA KANNADA
+Karnataka,2019-20,Yadgir,YADGIR
+Maharashtra,2017-18,Ahmadnagar,AHMEDNAGAR
+Maharashtra,2017-18,Akola,AKOLA
+Maharashtra,2017-18,Amravati,AMRAVATI
+Maharashtra,2017-18,Aurangabad,AURANGABAD
+Maharashtra,2017-18,Bhandara,BHANDARA
+Maharashtra,2017-18,Bid,BID
+Maharashtra,2017-18,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2017-18,Buldana,BULDANA
+Maharashtra,2017-18,Chandrapur,CHANDRAPUR
+Maharashtra,2017-18,Dhule,DHULE
+Maharashtra,2017-18,Gadchiroli,GADCHIROLI
+Maharashtra,2017-18,Gondiya,GONDIYA
+Maharashtra,2017-18,Hingoli,HINGOLI
+Maharashtra,2017-18,Jalgaon,JALGAON
+Maharashtra,2017-18,Jalna,JALNA
+Maharashtra,2017-18,Kolhapur,KOLHAPUR
+Maharashtra,2017-18,Latur,LATUR
+Maharashtra,2017-18,Nagpur,NAGPUR
+Maharashtra,2017-18,Nanded,NANDED
+Maharashtra,2017-18,Nandurbar,NANDURBAR
+Maharashtra,2017-18,Nashik,NASHIK
+Maharashtra,2017-18,Osmanabad,OSMANABAD
+Maharashtra,2017-18,Palghar,PALGHAR
+Maharashtra,2017-18,Parbhani,PARBHANI
+Maharashtra,2017-18,Pune,PUNE
+Maharashtra,2017-18,Raigarh,RAIGARH
+Maharashtra,2017-18,Ratnagiri,RATNAGIRI
+Maharashtra,2017-18,Sangli,SANGLI
+Maharashtra,2017-18,Satara,SATARA
+Maharashtra,2017-18,Sindhudurg,SINDHUDURG
+Maharashtra,2017-18,Solapur,SOLAPUR
+Maharashtra,2017-18,Thane,THANE
+Maharashtra,2017-18,Wardha,WARDHA
+Maharashtra,2017-18,Washim,WASHIM
+Maharashtra,2017-18,Yavatmal,YAVATMAL
+Maharashtra,2018-19,Ahmadnagar,AHMEDNAGAR
+Maharashtra,2018-19,Akola,AKOLA
+Maharashtra,2018-19,Amravati,AMRAVATI
+Maharashtra,2018-19,Aurangabad,AURANGABAD
+Maharashtra,2018-19,Bhandara,BHANDARA
+Maharashtra,2018-19,Bid,BID
+Maharashtra,2018-19,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2018-19,Buldana,BULDANA
+Maharashtra,2018-19,Chandrapur,CHANDRAPUR
+Maharashtra,2018-19,Dhule,DHULE
+Maharashtra,2018-19,Gadchiroli,GADCHIROLI
+Maharashtra,2018-19,Gondiya,GONDIYA
+Maharashtra,2018-19,Hingoli,HINGOLI
+Maharashtra,2018-19,Jalgaon,JALGAON
+Maharashtra,2018-19,Jalna,JALNA
+Maharashtra,2018-19,Kolhapur,KOLHAPUR
+Maharashtra,2018-19,Latur,LATUR
+Maharashtra,2018-19,Nagpur,NAGPUR
+Maharashtra,2018-19,Nanded,NANDED
+Maharashtra,2018-19,Nandurbar,NANDURBAR
+Maharashtra,2018-19,Nashik,NASHIK
+Maharashtra,2018-19,Osmanabad,OSMANABAD
+Maharashtra,2018-19,Palghar,PALGHAR
+Maharashtra,2018-19,Parbhani,PARBHANI
+Maharashtra,2018-19,Pune,PUNE
+Maharashtra,2018-19,Raigarh,RAIGARH
+Maharashtra,2018-19,Ratnagiri,RATNAGIRI
+Maharashtra,2018-19,Sangli,SANGLI
+Maharashtra,2018-19,Satara,SATARA
+Maharashtra,2018-19,Sindhudurg,SINDHUDURG
+Maharashtra,2018-19,Solapur,SOLAPUR
+Maharashtra,2018-19,Thane,THANE
+Maharashtra,2018-19,Wardha,WARDHA
+Maharashtra,2018-19,Washim,WASHIM
+Maharashtra,2018-19,Yavatmal,YAVATMAL
+Maharashtra,2019-20,Ahmadnagar,AHMEDNAGAR
+Maharashtra,2019-20,Akola,AKOLA
+Maharashtra,2019-20,Amravati,AMRAVATI
+Maharashtra,2019-20,Aurangabad,AURANGABAD
+Maharashtra,2019-20,Bhandara,BHANDARA
+Maharashtra,2019-20,Bid,BID
+Maharashtra,2019-20,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2019-20,Buldana,BULDANA
+Maharashtra,2019-20,Chandrapur,CHANDRAPUR
+Maharashtra,2019-20,Dhule,DHULE
+Maharashtra,2019-20,Gadchiroli,GADCHIROLI
+Maharashtra,2019-20,Gondiya,GONDIYA
+Maharashtra,2019-20,Hingoli,HINGOLI
+Maharashtra,2019-20,Jalgaon,JALGAON
+Maharashtra,2019-20,Jalna,JALNA
+Maharashtra,2019-20,Kolhapur,KOLHAPUR
+Maharashtra,2019-20,Latur,LATUR
+Maharashtra,2019-20,Nagpur,NAGPUR
+Maharashtra,2019-20,Nanded,NANDED
+Maharashtra,2019-20,Nandurbar,NANDURBAR
+Maharashtra,2019-20,Nashik,NASHIK
+Maharashtra,2019-20,Osmanabad,OSMANABAD
+Maharashtra,2019-20,Palghar,PALGHAR
+Maharashtra,2019-20,Parbhani,PARBHANI
+Maharashtra,2019-20,Pune,PUNE
+Maharashtra,2019-20,Raigarh,RAIGARH
+Maharashtra,2019-20,Ratnagiri,RATNAGIRI
+Maharashtra,2019-20,Sangli,SANGLI
+Maharashtra,2019-20,Satara,SATARA
+Maharashtra,2019-20,Sindhudurg,SINDHUDURG
+Maharashtra,2019-20,Solapur,SOLAPUR
+Maharashtra,2019-20,Thane,THANE
+Maharashtra,2019-20,Wardha,WARDHA
+Maharashtra,2019-20,Washim,WASHIM
+Maharashtra,2019-20,Yavatmal,YAVATMAL
+Telangana,2017-18,Adilabad,ADILABAD
+Telangana,2017-18,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM
+Telangana,2017-18,Hyderabad,HYDERABAD
+Telangana,2017-18,JAGITIAL,JAGITIAL
+Telangana,2017-18,JANGOAN,JANGOAN
+Telangana,2017-18,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY
+Telangana,2017-18,JOGULAMBA GADWAL,JOGULAMBA GADWAL
+Telangana,2017-18,KAMAREDDY,KAMAREDDY
+Telangana,2017-18,Karim Nagar,KARIM NAGAR
+Telangana,2017-18,Khammam,KHAMMAM
+Telangana,2017-18,KOMARAM BHEEM,KOMARAM BHEEM
+Telangana,2017-18,MAHABUBABAD,MAHABUBABAD
+Telangana,2017-18,Mahbubnagar,MAHBUBNAGAR
+Telangana,2017-18,MANCHERIAL,MANCHERIAL
+Telangana,2017-18,Medak,MEDAK
+Telangana,2017-18,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI
+Telangana,2017-18,NAGARKURNOOL,NAGARKURNOOL
+Telangana,2017-18,Nalgonda,NALGONDA
+Telangana,2017-18,NIRMAL,NIRMAL
+Telangana,2017-18,Nizamabad,NIZAMABAD
+Telangana,2017-18,PEDDAPALLI,PEDDAPALLI
+Telangana,2017-18,RAJANNA SIRCILLA,RAJANNA SIRCILLA
+Telangana,2017-18,Ranga Reddy,RANGA REDDY
+Telangana,2017-18,SANGAREDDY,SANGAREDDY
+Telangana,2017-18,SIDDIPET,SIDDIPET
+Telangana,2017-18,SURYAPET,SURYAPET
+Telangana,2017-18,VIKARABAD,VIKARABAD
+Telangana,2017-18,WANAPARTHY,WANAPARTHY
+Telangana,2017-18,WARANGAL RURAL,WARANGAL RURAL
+Telangana,2017-18,Warangal Urban,WARANGAL URBAN
+Telangana,2017-18,YADADRI BHONAGIRI,YADADRI BHONAGIRI
+Telangana,2018-19,Adilabad,ADILABAD
+Telangana,2018-19,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM
+Telangana,2018-19,Hyderabad,HYDERABAD
+Telangana,2018-19,JAGITIAL,JAGITIAL
+Telangana,2018-19,JANGOAN,JANGOAN
+Telangana,2018-19,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY
+Telangana,2018-19,JOGULAMBA GADWAL,JOGULAMBA GADWAL
+Telangana,2018-19,KAMAREDDY,KAMAREDDY
+Telangana,2018-19,Karim Nagar,KARIM NAGAR
+Telangana,2018-19,Khammam,KHAMMAM
+Telangana,2018-19,KOMARAM BHEEM,KOMARAM BHEEM
+Telangana,2018-19,MAHABUBABAD,MAHABUBABAD
+Telangana,2018-19,Mahbubnagar,MAHBUBNAGAR
+Telangana,2018-19,MANCHERIAL,MANCHERIAL
+Telangana,2018-19,Medak,MEDAK
+Telangana,2018-19,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI
+Telangana,2018-19,NAGARKURNOOL,NAGARKURNOOL
+Telangana,2018-19,Nalgonda,NALGONDA
+Telangana,2018-19,NIRMAL,NIRMAL
+Telangana,2018-19,Nizamabad,NIZAMABAD
+Telangana,2018-19,PEDDAPALLI,PEDDAPALLI
+Telangana,2018-19,RAJANNA SIRCILLA,RAJANNA SIRCILLA
+Telangana,2018-19,Ranga Reddy,RANGA REDDY
+Telangana,2018-19,SANGAREDDY,SANGAREDDY
+Telangana,2018-19,SIDDIPET,SIDDIPET
+Telangana,2018-19,SURYAPET,SURYAPET
+Telangana,2018-19,VIKARABAD,VIKARABAD
+Telangana,2018-19,WANAPARTHY,WANAPARTHY
+Telangana,2018-19,WARANGAL RURAL,WARANGAL RURAL
+Telangana,2018-19,Warangal Urban,WARANGAL URBAN
+Telangana,2018-19,YADADRI BHONAGIRI,YADADRI BHONAGIRI
+Telangana,2019-20,Adilabad,ADILABAD
+Telangana,2019-20,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM
+Telangana,2019-20,Hyderabad,HYDERABAD
+Telangana,2019-20,JAGITIAL,JAGITIAL
+Telangana,2019-20,JANGOAN,JANGOAN
+Telangana,2019-20,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY
+Telangana,2019-20,JOGULAMBA GADWAL,JOGULAMBA GADWAL
+Telangana,2019-20,KAMAREDDY,KAMAREDDY
+Telangana,2019-20,Karim Nagar,KARIM NAGAR
+Telangana,2019-20,Khammam,KHAMMAM
+Telangana,2019-20,KOMARAM BHEEM,KOMARAM BHEEM
+Telangana,2019-20,MAHABUBABAD,MAHABUBABAD
+Telangana,2019-20,Mahbubnagar,MAHBUBNAGAR
+Telangana,2019-20,MANCHERIAL,MANCHERIAL
+Telangana,2019-20,Medak,MEDAK
+Telangana,2019-20,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI
+Telangana,2019-20,NAGARKURNOOL,NAGARKURNOOL
+Telangana,2019-20,Nalgonda,NALGONDA
+Telangana,2019-20,NIRMAL,NIRMAL
+Telangana,2019-20,Nizamabad,NIZAMABAD
+Telangana,2019-20,PEDDAPALLI,PEDDAPALLI
+Telangana,2019-20,RAJANNA SIRCILLA,RAJANNA SIRCILLA
+Telangana,2019-20,Ranga Reddy,RANGA REDDY
+Telangana,2019-20,SANGAREDDY,SANGAREDDY
+Telangana,2019-20,SIDDIPET,SIDDIPET
+Telangana,2019-20,SURYAPET,SURYAPET
+Telangana,2019-20,VIKARABAD,VIKARABAD
+Telangana,2019-20,WANAPARTHY,WANAPARTHY
+Telangana,2019-20,WARANGAL RURAL,WARANGAL RURAL
+Telangana,2019-20,Warangal Urban,WARANGAL URBAN
+Telangana,2019-20,YADADRI BHONAGIRI,YADADRI BHONAGIRI

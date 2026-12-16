@@ -1,0 +1,217 @@
+state,fy,column,na_count,non_na_count
+Telangana,2017-18,state,0,372
+Telangana,2017-18,district,0,372
+Telangana,2017-18,district_key,0,372
+Telangana,2017-18,fy,0,372
+Telangana,2017-18,month,0,372
+Telangana,2017-18,public_deliveries,0,372
+Telangana,2017-18,private_deliveries,0,372
+Telangana,2017-18,public_cs,0,372
+Telangana,2017-18,private_cs,0,372
+Telangana,2017-18,home_deliveries,29,343
+Telangana,2017-18,total_deliveries,29,343
+Telangana,2017-18,public_delivery_share,29,343
+Telangana,2017-18,private_delivery_share,29,343
+Telangana,2017-18,public_cs_rate,0,372
+Telangana,2017-18,private_cs_rate,0,372
+Telangana,2017-18,treatment,0,372
+Telangana,2017-18,post,0,372
+Telangana,2017-18,time_index,0,372
+Telangana,2018-19,state,0,372
+Telangana,2018-19,district,0,372
+Telangana,2018-19,district_key,0,372
+Telangana,2018-19,fy,0,372
+Telangana,2018-19,month,0,372
+Telangana,2018-19,public_deliveries,0,372
+Telangana,2018-19,private_deliveries,0,372
+Telangana,2018-19,public_cs,0,372
+Telangana,2018-19,private_cs,34,338
+Telangana,2018-19,home_deliveries,32,340
+Telangana,2018-19,total_deliveries,32,340
+Telangana,2018-19,public_delivery_share,32,340
+Telangana,2018-19,private_delivery_share,32,340
+Telangana,2018-19,public_cs_rate,0,372
+Telangana,2018-19,private_cs_rate,34,338
+Telangana,2018-19,treatment,0,372
+Telangana,2018-19,post,0,372
+Telangana,2018-19,time_index,0,372
+Telangana,2019-20,state,0,372
+Telangana,2019-20,district,0,372
+Telangana,2019-20,district_key,0,372
+Telangana,2019-20,fy,0,372
+Telangana,2019-20,month,0,372
+Telangana,2019-20,public_deliveries,0,372
+Telangana,2019-20,private_deliveries,7,365
+Telangana,2019-20,public_cs,0,372
+Telangana,2019-20,private_cs,36,336
+Telangana,2019-20,home_deliveries,40,332
+Telangana,2019-20,total_deliveries,47,325
+Telangana,2019-20,public_delivery_share,47,325
+Telangana,2019-20,private_delivery_share,47,325
+Telangana,2019-20,public_cs_rate,0,372
+Telangana,2019-20,private_cs_rate,36,336
+Telangana,2019-20,treatment,0,372
+Telangana,2019-20,post,0,372
+Telangana,2019-20,time_index,0,372
+Andhra Pradesh,2017-18,state,0,156
+Andhra Pradesh,2017-18,district,0,156
+Andhra Pradesh,2017-18,district_key,0,156
+Andhra Pradesh,2017-18,fy,0,156
+Andhra Pradesh,2017-18,month,0,156
+Andhra Pradesh,2017-18,public_deliveries,0,156
+Andhra Pradesh,2017-18,private_deliveries,1,155
+Andhra Pradesh,2017-18,public_cs,0,156
+Andhra Pradesh,2017-18,private_cs,16,140
+Andhra Pradesh,2017-18,home_deliveries,0,156
+Andhra Pradesh,2017-18,total_deliveries,1,155
+Andhra Pradesh,2017-18,public_delivery_share,1,155
+Andhra Pradesh,2017-18,private_delivery_share,1,155
+Andhra Pradesh,2017-18,public_cs_rate,0,156
+Andhra Pradesh,2017-18,private_cs_rate,16,140
+Andhra Pradesh,2017-18,treatment,0,156
+Andhra Pradesh,2017-18,post,0,156
+Andhra Pradesh,2017-18,time_index,0,156
+Andhra Pradesh,2018-19,state,0,156
+Andhra Pradesh,2018-19,district,0,156
+Andhra Pradesh,2018-19,district_key,0,156
+Andhra Pradesh,2018-19,fy,0,156
+Andhra Pradesh,2018-19,month,0,156
+Andhra Pradesh,2018-19,public_deliveries,0,156
+Andhra Pradesh,2018-19,private_deliveries,0,156
+Andhra Pradesh,2018-19,public_cs,0,156
+Andhra Pradesh,2018-19,private_cs,14,142
+Andhra Pradesh,2018-19,home_deliveries,0,156
+Andhra Pradesh,2018-19,total_deliveries,0,156
+Andhra Pradesh,2018-19,public_delivery_share,0,156
+Andhra Pradesh,2018-19,private_delivery_share,0,156
+Andhra Pradesh,2018-19,public_cs_rate,0,156
+Andhra Pradesh,2018-19,private_cs_rate,14,142
+Andhra Pradesh,2018-19,treatment,0,156
+Andhra Pradesh,2018-19,post,0,156
+Andhra Pradesh,2018-19,time_index,0,156
+Andhra Pradesh,2019-20,state,0,156
+Andhra Pradesh,2019-20,district,0,156
+Andhra Pradesh,2019-20,district_key,0,156
+Andhra Pradesh,2019-20,fy,0,156
+Andhra Pradesh,2019-20,month,0,156
+Andhra Pradesh,2019-20,public_deliveries,0,156
+Andhra Pradesh,2019-20,private_deliveries,0,156
+Andhra Pradesh,2019-20,public_cs,0,156
+Andhra Pradesh,2019-20,private_cs,17,139
+Andhra Pradesh,2019-20,home_deliveries,0,156
+Andhra Pradesh,2019-20,total_deliveries,0,156
+Andhra Pradesh,2019-20,public_delivery_share,0,156
+Andhra Pradesh,2019-20,private_delivery_share,0,156
+Andhra Pradesh,2019-20,public_cs_rate,0,156
+Andhra Pradesh,2019-20,private_cs_rate,17,139
+Andhra Pradesh,2019-20,treatment,0,156
+Andhra Pradesh,2019-20,post,0,156
+Andhra Pradesh,2019-20,time_index,0,156
+Karnataka,2017-18,state,0,360
+Karnataka,2017-18,district,0,360
+Karnataka,2017-18,district_key,0,360
+Karnataka,2017-18,fy,0,360
+Karnataka,2017-18,month,0,360
+Karnataka,2017-18,public_deliveries,0,360
+Karnataka,2017-18,private_deliveries,0,360
+Karnataka,2017-18,public_cs,0,360
+Karnataka,2017-18,private_cs,0,360
+Karnataka,2017-18,home_deliveries,0,360
+Karnataka,2017-18,total_deliveries,0,360
+Karnataka,2017-18,public_delivery_share,0,360
+Karnataka,2017-18,private_delivery_share,0,360
+Karnataka,2017-18,public_cs_rate,0,360
+Karnataka,2017-18,private_cs_rate,0,360
+Karnataka,2017-18,treatment,0,360
+Karnataka,2017-18,post,0,360
+Karnataka,2017-18,time_index,0,360
+Karnataka,2018-19,state,0,360
+Karnataka,2018-19,district,0,360
+Karnataka,2018-19,district_key,0,360
+Karnataka,2018-19,fy,0,360
+Karnataka,2018-19,month,0,360
+Karnataka,2018-19,public_deliveries,0,360
+Karnataka,2018-19,private_deliveries,0,360
+Karnataka,2018-19,public_cs,0,360
+Karnataka,2018-19,private_cs,0,360
+Karnataka,2018-19,home_deliveries,0,360
+Karnataka,2018-19,total_deliveries,0,360
+Karnataka,2018-19,public_delivery_share,0,360
+Karnataka,2018-19,private_delivery_share,0,360
+Karnataka,2018-19,public_cs_rate,0,360
+Karnataka,2018-19,private_cs_rate,0,360
+Karnataka,2018-19,treatment,0,360
+Karnataka,2018-19,post,0,360
+Karnataka,2018-19,time_index,0,360
+Karnataka,2019-20,state,0,360
+Karnataka,2019-20,district,0,360
+Karnataka,2019-20,district_key,0,360
+Karnataka,2019-20,fy,0,360
+Karnataka,2019-20,month,0,360
+Karnataka,2019-20,public_deliveries,0,360
+Karnataka,2019-20,private_deliveries,0,360
+Karnataka,2019-20,public_cs,0,360
+Karnataka,2019-20,private_cs,0,360
+Karnataka,2019-20,home_deliveries,0,360
+Karnataka,2019-20,total_deliveries,0,360
+Karnataka,2019-20,public_delivery_share,0,360
+Karnataka,2019-20,private_delivery_share,0,360
+Karnataka,2019-20,public_cs_rate,0,360
+Karnataka,2019-20,private_cs_rate,0,360
+Karnataka,2019-20,treatment,0,360
+Karnataka,2019-20,post,0,360
+Karnataka,2019-20,time_index,0,360
+Maharashtra,2017-18,state,0,420
+Maharashtra,2017-18,district,0,420
+Maharashtra,2017-18,district_key,0,420
+Maharashtra,2017-18,fy,0,420
+Maharashtra,2017-18,month,0,420
+Maharashtra,2017-18,public_deliveries,0,420
+Maharashtra,2017-18,private_deliveries,0,420
+Maharashtra,2017-18,public_cs,0,420
+Maharashtra,2017-18,private_cs,6,414
+Maharashtra,2017-18,home_deliveries,0,420
+Maharashtra,2017-18,total_deliveries,0,420
+Maharashtra,2017-18,public_delivery_share,0,420
+Maharashtra,2017-18,private_delivery_share,0,420
+Maharashtra,2017-18,public_cs_rate,0,420
+Maharashtra,2017-18,private_cs_rate,6,414
+Maharashtra,2017-18,treatment,0,420
+Maharashtra,2017-18,post,0,420
+Maharashtra,2017-18,time_index,0,420
+Maharashtra,2018-19,state,0,420
+Maharashtra,2018-19,district,0,420
+Maharashtra,2018-19,district_key,0,420
+Maharashtra,2018-19,fy,0,420
+Maharashtra,2018-19,month,0,420
+Maharashtra,2018-19,public_deliveries,0,420
+Maharashtra,2018-19,private_deliveries,2,418
+Maharashtra,2018-19,public_cs,0,420
+Maharashtra,2018-19,private_cs,2,418
+Maharashtra,2018-19,home_deliveries,0,420
+Maharashtra,2018-19,total_deliveries,2,418
+Maharashtra,2018-19,public_delivery_share,2,418
+Maharashtra,2018-19,private_delivery_share,2,418
+Maharashtra,2018-19,public_cs_rate,0,420
+Maharashtra,2018-19,private_cs_rate,2,418
+Maharashtra,2018-19,treatment,0,420
+Maharashtra,2018-19,post,0,420
+Maharashtra,2018-19,time_index,0,420
+Maharashtra,2019-20,state,0,420
+Maharashtra,2019-20,district,0,420
+Maharashtra,2019-20,district_key,0,420
+Maharashtra,2019-20,fy,0,420
+Maharashtra,2019-20,month,0,420
+Maharashtra,2019-20,public_deliveries,0,420
+Maharashtra,2019-20,private_deliveries,0,420
+Maharashtra,2019-20,public_cs,0,420
+Maharashtra,2019-20,private_cs,0,420
+Maharashtra,2019-20,home_deliveries,0,420
+Maharashtra,2019-20,total_deliveries,0,420
+Maharashtra,2019-20,public_delivery_share,0,420
+Maharashtra,2019-20,private_delivery_share,0,420
+Maharashtra,2019-20,public_cs_rate,0,420
+Maharashtra,2019-20,private_cs_rate,0,420
+Maharashtra,2019-20,treatment,0,420
+Maharashtra,2019-20,post,0,420
+Maharashtra,2019-20,time_index,0,420

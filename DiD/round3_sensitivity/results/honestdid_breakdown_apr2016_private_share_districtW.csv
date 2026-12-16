@@ -1,0 +1,4 @@
+"spec","target","estimate","original_lb","original_ub","breakdown_Mbar_relative_magnitudes","breakdown_M_smoothness","rm_rows_with_open_endpoint_warning","sd_rows_with_solver_warning"
+"apr2016_private_share_districtW","avg_all_post",-4.11463637757655,-4.91688044175785,-3.31239231339526,0.2,0,10,23
+"apr2016_private_share_districtW","first_year",-5.19989791031024,-6.02166973602224,-4.37812608459824,0.4,0.25,0,0
+"apr2016_private_share_districtW","first_quarter",-3.69115705782936,-4.82603214548054,-2.55628197017818,0.6,0.5,0,23

@@ -1,0 +1,11 @@
+check,state,fy,district,district_key,month,column,code,value,expected,detail
+6_cs_le_deliveries,Karnataka,2016-17,Chamrajnagar,CHAMRAJNAGAR,2016-10,private_cs,,68,63,private_cs=68 > private_deliveries=63
+6_cs_le_deliveries,Karnataka,2014-15,Chikkaballapur,CHIKKABALLAPUR,2014-06,private_cs,,39,36,private_cs=39 > private_deliveries=36
+6_cs_le_deliveries,Karnataka,2014-15,Chikkaballapur,CHIKKABALLAPUR,2015-02,private_cs,,10,8,private_cs=10 > private_deliveries=8
+6_cs_le_deliveries,Karnataka,2015-16,Haveri,HAVERI,2016-02,private_cs,,266,131,private_cs=266 > private_deliveries=131
+6_cs_le_deliveries,Maharashtra,2016-17,Ahmednagar,AHMEDNAGAR,2017-03,private_cs,,4702,4165,private_cs=4702 > private_deliveries=4165
+9_cs_rate_above_1,Karnataka,2016-17,Chamrajnagar,CHAMRAJNAGAR,2016-10,private_cs_rate,,1.0793650793650793,<=1,"cs rate above 1 (reported, not changed)"
+9_cs_rate_above_1,Karnataka,2014-15,Chikkaballapur,CHIKKABALLAPUR,2014-06,private_cs_rate,,1.0833333333333333,<=1,"cs rate above 1 (reported, not changed)"
+9_cs_rate_above_1,Karnataka,2014-15,Chikkaballapur,CHIKKABALLAPUR,2015-02,private_cs_rate,,1.25,<=1,"cs rate above 1 (reported, not changed)"
+9_cs_rate_above_1,Karnataka,2015-16,Haveri,HAVERI,2016-02,private_cs_rate,,2.030534351145038,<=1,"cs rate above 1 (reported, not changed)"
+9_cs_rate_above_1,Maharashtra,2016-17,Ahmednagar,AHMEDNAGAR,2017-03,private_cs_rate,,1.1289315726290516,<=1,"cs rate above 1 (reported, not changed)"

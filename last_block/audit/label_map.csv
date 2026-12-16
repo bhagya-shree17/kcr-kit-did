@@ -1,0 +1,73 @@
+state,fy,output_column,code,raw_label,measure_column,sheet,raw_code,n_districts
+Telangana,2017-18,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2000000000000002,31
+Telangana,2017-18,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2000000000000002,31
+Telangana,2017-18,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,31
+Telangana,2017-18,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,31
+Telangana,2017-18,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,31
+Telangana,2017-18,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,31
+Andhra Pradesh,2017-18,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,13
+Andhra Pradesh,2017-18,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,13
+Andhra Pradesh,2017-18,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,13
+Andhra Pradesh,2017-18,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,13
+Andhra Pradesh,2017-18,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,13
+Andhra Pradesh,2017-18,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,13
+Karnataka,2017-18,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,30
+Karnataka,2017-18,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,30
+Karnataka,2017-18,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,30
+Karnataka,2017-18,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,30
+Karnataka,2017-18,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,30
+Karnataka,2017-18,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,30
+Maharashtra,2017-18,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,35
+Maharashtra,2017-18,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,35
+Maharashtra,2017-18,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,35
+Maharashtra,2017-18,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,35
+Maharashtra,2017-18,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,35
+Maharashtra,2017-18,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,35
+Telangana,2018-19,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,31
+Telangana,2018-19,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,31
+Telangana,2018-19,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,31
+Telangana,2018-19,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,31
+Telangana,2018-19,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,31
+Telangana,2018-19,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,31
+Andhra Pradesh,2018-19,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,13
+Andhra Pradesh,2018-19,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,13
+Andhra Pradesh,2018-19,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,13
+Andhra Pradesh,2018-19,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,13
+Andhra Pradesh,2018-19,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,13
+Andhra Pradesh,2018-19,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,13
+Karnataka,2018-19,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,30
+Karnataka,2018-19,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,30
+Karnataka,2018-19,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,30
+Karnataka,2018-19,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,30
+Karnataka,2018-19,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,30
+Karnataka,2018-19,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,30
+Maharashtra,2018-19,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,2.2,35
+Maharashtra,2018-19,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,2.2,35
+Maharashtra,2018-19,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,3.1,35
+Maharashtra,2018-19,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,3.1,35
+Maharashtra,2018-19,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,2.1.1.a,35
+Maharashtra,2018-19,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,2.1.1.b,35
+Telangana,2019-20,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,'2.2',31
+Telangana,2019-20,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,'2.2',31
+Telangana,2019-20,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,'3.1',31
+Telangana,2019-20,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,'3.1',31
+Telangana,2019-20,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,'2.1.1.a',31
+Telangana,2019-20,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,'2.1.1.b',31
+Andhra Pradesh,2019-20,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,'2.2',13
+Andhra Pradesh,2019-20,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,'2.2',13
+Andhra Pradesh,2019-20,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,'3.1',13
+Andhra Pradesh,2019-20,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,'3.1',13
+Andhra Pradesh,2019-20,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,'2.1.1.a',13
+Andhra Pradesh,2019-20,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,'2.1.1.b',13
+Karnataka,2019-20,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,'2.2',30
+Karnataka,2019-20,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,'2.2',30
+Karnataka,2019-20,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,'3.1',30
+Karnataka,2019-20,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,'3.1',30
+Karnataka,2019-20,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,'2.1.1.a',30
+Karnataka,2019-20,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,'2.1.1.b',30
+Maharashtra,2019-20,public_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Public [A],Sheet1,'2.2',35
+Maharashtra,2019-20,private_deliveries,2.2,Number of Institutional Deliveries conducted (Including C-Sections),Private [B],Sheet1,'2.2',35
+Maharashtra,2019-20,public_cs,3.1,Total C -Section deliveries performed,Public [A],Sheet1,'3.1',35
+Maharashtra,2019-20,private_cs,3.1,Total C -Section deliveries performed,Private [B],Sheet1,'3.1',35
+Maharashtra,2019-20,home_deliveries,2.1.1.a,Number of Home Deliveries attended by Skill Birth Attendant(SBA) (Doctor/Nurse/ANM),Total [(A+B) or (C+D)],Sheet1,'2.1.1.a',35
+Maharashtra,2019-20,home_deliveries,2.1.1.b,Number of Home Deliveries attended by Non SBA (Trained Birth Attendant(TBA) /Relatives/etc.),Total [(A+B) or (C+D)],Sheet1,'2.1.1.b',35

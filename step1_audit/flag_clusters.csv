@@ -1,0 +1,36 @@
+state,month,variable,districts_flagged,districts_reporting,flagged_%,types
+Andhra Pradesh,2014-05,home_deliveries,4,13,30.8,drop 2; spike 2
+Andhra Pradesh,2014-10,home_deliveries,3,13,23.1,spike 2; drop 1
+Andhra Pradesh,2014-11,home_deliveries,3,13,23.1,spike 3
+Andhra Pradesh,2014-12,home_deliveries,3,13,23.1,spike 2; drop 1
+Andhra Pradesh,2015-02,public_cs,3,13,23.1,drop 3
+Andhra Pradesh,2015-02,public_deliveries,3,13,23.1,drop 3
+Andhra Pradesh,2015-03,public_cs,5,13,38.5,drop 5
+Karnataka,2017-04,private_cs,3,30,10.0,drop 3
+Karnataka,2017-05,private_cs,3,30,10.0,drop 3
+Karnataka,2020-03,private_deliveries,3,30,10.0,drop 3
+Maharashtra,2015-06,private_cs,4,35,11.4,drop 3; zero in an active series 1
+Maharashtra,2015-09,private_cs,5,35,14.3,spike 5
+Maharashtra,2015-10,private_cs,8,35,22.9,drop 6; zero in an active series 2
+Maharashtra,2015-10,public_cs,4,35,11.4,drop 3; spike 1
+Maharashtra,2015-11,private_deliveries,5,35,14.3,drop 5
+Maharashtra,2015-12,private_cs,8,35,22.9,drop 6; zero in an active series 2
+Maharashtra,2015-12,private_deliveries,5,35,14.3,drop 5
+Maharashtra,2016-01,private_cs,6,35,17.1,drop 4; zero in an active series 2
+Maharashtra,2016-01,private_deliveries,5,35,14.3,drop 5
+Maharashtra,2016-02,private_deliveries,4,35,11.4,drop 4
+Maharashtra,2016-03,private_cs,4,35,11.4,drop 2; spike 1; zero in an active series 1
+Maharashtra,2016-03,private_deliveries,5,35,14.3,drop 5
+Maharashtra,2016-04,private_cs,4,35,11.4,spike 2; drop 1; zero in an active series 1
+Maharashtra,2016-06,private_cs,4,35,11.4,drop 4
+Maharashtra,2016-09,private_cs,4,35,11.4,spike 2; drop 2
+Maharashtra,2016-10,private_cs,4,35,11.4,drop 2; spike 2
+Maharashtra,2016-11,private_cs,5,35,14.3,drop 3; spike 2
+Maharashtra,2017-03,private_cs,5,35,14.3,drop 3; spike 2; C-sections exceed deliveries (private_deliveries = 4165) 1
+Maharashtra,2017-06,private_cs,4,34,11.8,drop 2; spike 1; zero in an active series 1
+Maharashtra,2017-08,private_cs,4,35,11.4,spike 3; drop 1
+Maharashtra,2017-09,private_cs,4,35,11.4,spike 2; drop 2
+Maharashtra,2018-03,private_cs,5,34,14.7,drop 4; spike 1
+Maharashtra,2019-03,private_cs,4,34,11.8,drop 4
+Telangana,2016-09,home_deliveries,3,29,10.3,spike 3
+Telangana,2019-03,private_deliveries,4,31,12.9,drop 4

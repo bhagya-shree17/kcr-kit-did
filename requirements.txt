@@ -1,0 +1,8 @@
+pandas
+numpy
+statsmodels
+pyfixest
+linearmodels
+wildboottest
+matplotlib
+openpyxl

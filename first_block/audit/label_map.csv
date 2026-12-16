@@ -1,0 +1,61 @@
+state,fy,output_column,code,raw_label,sheet,n_districts
+Telangana,2014-15,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,10
+Telangana,2014-15,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,10
+Telangana,2014-15,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,10
+Telangana,2014-15,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,10
+Telangana,2014-15,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,10
+Telangana,2015-16,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,31
+Telangana,2015-16,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,31
+Telangana,2015-16,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,31
+Telangana,2015-16,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,31
+Telangana,2015-16,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,31
+Telangana,2016-17,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,31
+Telangana,2016-17,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,31
+Telangana,2016-17,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,31
+Telangana,2016-17,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,31
+Telangana,2016-17,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,31
+Andhra Pradesh,2014-15,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2014-15,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2014-15,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,13
+Andhra Pradesh,2014-15,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,13
+Andhra Pradesh,2014-15,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,13
+Andhra Pradesh,2015-16,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2015-16,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2015-16,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,13
+Andhra Pradesh,2015-16,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,13
+Andhra Pradesh,2015-16,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,13
+Andhra Pradesh,2016-17,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2016-17,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,13
+Andhra Pradesh,2016-17,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,13
+Andhra Pradesh,2016-17,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,13
+Andhra Pradesh,2016-17,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,13
+Karnataka,2014-15,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,30
+Karnataka,2014-15,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,30
+Karnataka,2014-15,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,30
+Karnataka,2014-15,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,30
+Karnataka,2014-15,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,30
+Karnataka,2015-16,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,30
+Karnataka,2015-16,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,30
+Karnataka,2015-16,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,30
+Karnataka,2015-16,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,30
+Karnataka,2015-16,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,30
+Karnataka,2016-17,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,30
+Karnataka,2016-17,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,30
+Karnataka,2016-17,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,30
+Karnataka,2016-17,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,30
+Karnataka,2016-17,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,30
+Maharashtra,2014-15,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2014-15,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2014-15,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,35
+Maharashtra,2014-15,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,35
+Maharashtra,2014-15,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,35
+Maharashtra,2015-16,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2015-16,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2015-16,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,35
+Maharashtra,2015-16,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,35
+Maharashtra,2015-16,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,35
+Maharashtra,2016-17,public_deliveries,2.2,Deliveries conducted at Public Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2016-17,private_deliveries,2.3,Deliveries conducted at Private Institutions (Including C-Sections),Sheet1,35
+Maharashtra,2016-17,public_cs,3.1.5,"Total Number of Caesarean (C-Section) deliveries performed at Public facilities i.e. PHC, CHC, SDH, DH and other State owned public institutions (sum of items from 3.1.1 to 3.1.4)",Sheet1,35
+Maharashtra,2016-17,private_cs,3.2,No. of C-section deliveries performed at Private facilities,Sheet1,35
+Maharashtra,2016-17,home_deliveries,2.1.1.c,Total number of deliveries conducted at Home and attended by trained or non-trained SBA (i.e. sum of 2.1.1.a and 2.1.1.b),Sheet1,35

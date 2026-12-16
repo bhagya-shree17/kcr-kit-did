@@ -1,0 +1,3 @@
+apr2016_public_share_of_institutional_stateA   avg_all_post  est   1.28 | orig [  0.90,   1.66] | breakdown RM 0.1 | SD 0.2 | open-endpoint rows 6
+apr2016_public_share_of_institutional_stateA   first_year    est   4.26 | orig [  3.82,   4.71] | breakdown RM 0.4 | SD 0.2 | open-endpoint rows 0
+apr2016_public_share_of_institutional_stateA   first_quarter est   3.12 | orig [  2.34,   3.90] | breakdown RM 0.7 | SD 1.3 | open-endpoint rows 0

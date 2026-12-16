@@ -1,0 +1,307 @@
+state,fy,district,district_key
+Andhra Pradesh,2014-15,Anantapur,ANANTAPUR
+Andhra Pradesh,2014-15,Chittoor,CHITTOOR
+Andhra Pradesh,2014-15,Cuddapah,CUDDAPAH
+Andhra Pradesh,2014-15,East Godavari,EAST GODAVARI
+Andhra Pradesh,2014-15,Guntur,GUNTUR
+Andhra Pradesh,2014-15,Krishna,KRISHNA
+Andhra Pradesh,2014-15,Kurnool,KURNOOL
+Andhra Pradesh,2014-15,Nellore,NELLORE
+Andhra Pradesh,2014-15,Prakasam,PRAKASAM
+Andhra Pradesh,2014-15,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2014-15,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2014-15,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2014-15,West Godavari,WEST GODAVARI
+Andhra Pradesh,2015-16,Anantapur,ANANTAPUR
+Andhra Pradesh,2015-16,Chittoor,CHITTOOR
+Andhra Pradesh,2015-16,Cuddapah,CUDDAPAH
+Andhra Pradesh,2015-16,East Godavari,EAST GODAVARI
+Andhra Pradesh,2015-16,Guntur,GUNTUR
+Andhra Pradesh,2015-16,Krishna,KRISHNA
+Andhra Pradesh,2015-16,Kurnool,KURNOOL
+Andhra Pradesh,2015-16,Nellore,NELLORE
+Andhra Pradesh,2015-16,Prakasam,PRAKASAM
+Andhra Pradesh,2015-16,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2015-16,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2015-16,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2015-16,West Godavari,WEST GODAVARI
+Andhra Pradesh,2016-17,Anantapur,ANANTAPUR
+Andhra Pradesh,2016-17,Chittoor,CHITTOOR
+Andhra Pradesh,2016-17,Cuddapah,CUDDAPAH
+Andhra Pradesh,2016-17,East Godavari,EAST GODAVARI
+Andhra Pradesh,2016-17,Guntur,GUNTUR
+Andhra Pradesh,2016-17,Krishna,KRISHNA
+Andhra Pradesh,2016-17,Kurnool,KURNOOL
+Andhra Pradesh,2016-17,Nellore,NELLORE
+Andhra Pradesh,2016-17,Prakasam,PRAKASAM
+Andhra Pradesh,2016-17,Srikakulam,SRIKAKULAM
+Andhra Pradesh,2016-17,Vishakapatnam,VISHAKAPATNAM
+Andhra Pradesh,2016-17,Vizianagaram,VIZIANAGARAM
+Andhra Pradesh,2016-17,West Godavari,WEST GODAVARI
+Karnataka,2014-15,Bagalkote,BAGALKOTE
+Karnataka,2014-15,Bangalore Rural,BANGALORE RURAL
+Karnataka,2014-15,Bangalore Urban,BANGALORE URBAN
+Karnataka,2014-15,Belgaum,BELGAUM
+Karnataka,2014-15,Bellary,BELLARY
+Karnataka,2014-15,Bidar,BIDAR
+Karnataka,2014-15,Bijapur,BIJAPUR
+Karnataka,2014-15,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2014-15,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2014-15,Chikmagalur,CHIKMAGALUR
+Karnataka,2014-15,Chitradurga,CHITRADURGA
+Karnataka,2014-15,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2014-15,Davanagere,DAVANAGERE
+Karnataka,2014-15,Dharwad,DHARWAD
+Karnataka,2014-15,Gadag,GADAG
+Karnataka,2014-15,Gulbarga,GULBARGA
+Karnataka,2014-15,Hassan,HASSAN
+Karnataka,2014-15,Haveri,HAVERI
+Karnataka,2014-15,Kodagu,KODAGU
+Karnataka,2014-15,Kolar,KOLAR
+Karnataka,2014-15,Koppal,KOPPAL
+Karnataka,2014-15,Mandya,MANDYA
+Karnataka,2014-15,Mysore,MYSORE
+Karnataka,2014-15,Raichur,RAICHUR
+Karnataka,2014-15,Ramanagar,RAMANAGAR
+Karnataka,2014-15,Shimoga,SHIMOGA
+Karnataka,2014-15,Tumkur,TUMKUR
+Karnataka,2014-15,Udupi,UDUPI
+Karnataka,2014-15,Uttara Kannada,UTTARA KANNADA
+Karnataka,2014-15,Yadgir,YADGIR
+Karnataka,2015-16,Bagalkote,BAGALKOTE
+Karnataka,2015-16,Bangalore Rural,BANGALORE RURAL
+Karnataka,2015-16,Bangalore Urban,BANGALORE URBAN
+Karnataka,2015-16,Belgaum,BELGAUM
+Karnataka,2015-16,Bellary,BELLARY
+Karnataka,2015-16,Bidar,BIDAR
+Karnataka,2015-16,Bijapur,BIJAPUR
+Karnataka,2015-16,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2015-16,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2015-16,Chikmagalur,CHIKMAGALUR
+Karnataka,2015-16,Chitradurga,CHITRADURGA
+Karnataka,2015-16,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2015-16,Davanagere,DAVANAGERE
+Karnataka,2015-16,Dharwad,DHARWAD
+Karnataka,2015-16,Gadag,GADAG
+Karnataka,2015-16,Gulbarga,GULBARGA
+Karnataka,2015-16,Hassan,HASSAN
+Karnataka,2015-16,Haveri,HAVERI
+Karnataka,2015-16,Kodagu,KODAGU
+Karnataka,2015-16,Kolar,KOLAR
+Karnataka,2015-16,Koppal,KOPPAL
+Karnataka,2015-16,Mandya,MANDYA
+Karnataka,2015-16,Mysore,MYSORE
+Karnataka,2015-16,Raichur,RAICHUR
+Karnataka,2015-16,Ramanagar,RAMANAGAR
+Karnataka,2015-16,Shimoga,SHIMOGA
+Karnataka,2015-16,Tumkur,TUMKUR
+Karnataka,2015-16,Udupi,UDUPI
+Karnataka,2015-16,Uttara Kannada,UTTARA KANNADA
+Karnataka,2015-16,Yadgir,YADGIR
+Karnataka,2016-17,Bagalkote,BAGALKOTE
+Karnataka,2016-17,Bangalore Rural,BANGALORE RURAL
+Karnataka,2016-17,Bangalore Urban,BANGALORE URBAN
+Karnataka,2016-17,Belgaum,BELGAUM
+Karnataka,2016-17,Bellary,BELLARY
+Karnataka,2016-17,Bidar,BIDAR
+Karnataka,2016-17,Bijapur,BIJAPUR
+Karnataka,2016-17,Chamrajnagar,CHAMRAJNAGAR
+Karnataka,2016-17,Chikkaballapur,CHIKKABALLAPUR
+Karnataka,2016-17,Chikmagalur,CHIKMAGALUR
+Karnataka,2016-17,Chitradurga,CHITRADURGA
+Karnataka,2016-17,Dakshina Kannada,DAKSHINA KANNADA
+Karnataka,2016-17,Davanagere,DAVANAGERE
+Karnataka,2016-17,Dharwad,DHARWAD
+Karnataka,2016-17,Gadag,GADAG
+Karnataka,2016-17,Gulbarga,GULBARGA
+Karnataka,2016-17,Hassan,HASSAN
+Karnataka,2016-17,Haveri,HAVERI
+Karnataka,2016-17,Kodagu,KODAGU
+Karnataka,2016-17,Kolar,KOLAR
+Karnataka,2016-17,Koppal,KOPPAL
+Karnataka,2016-17,Mandya,MANDYA
+Karnataka,2016-17,Mysore,MYSORE
+Karnataka,2016-17,Raichur,RAICHUR
+Karnataka,2016-17,Ramanagar,RAMANAGAR
+Karnataka,2016-17,Shimoga,SHIMOGA
+Karnataka,2016-17,Tumkur,TUMKUR
+Karnataka,2016-17,Udupi,UDUPI
+Karnataka,2016-17,Uttara Kannada,UTTARA KANNADA
+Karnataka,2016-17,Yadgir,YADGIR
+Maharashtra,2014-15,Ahmednagar,AHMEDNAGAR
+Maharashtra,2014-15,Akola,AKOLA
+Maharashtra,2014-15,Amravati,AMRAVATI
+Maharashtra,2014-15,Aurangabad,AURANGABAD
+Maharashtra,2014-15,Bhandara,BHANDARA
+Maharashtra,2014-15,Bid,BID
+Maharashtra,2014-15,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2014-15,Buldana,BULDANA
+Maharashtra,2014-15,Chandrapur,CHANDRAPUR
+Maharashtra,2014-15,Dhule,DHULE
+Maharashtra,2014-15,Gadchiroli,GADCHIROLI
+Maharashtra,2014-15,Gondiya,GONDIYA
+Maharashtra,2014-15,Hingoli,HINGOLI
+Maharashtra,2014-15,Jalgaon,JALGAON
+Maharashtra,2014-15,Jalna,JALNA
+Maharashtra,2014-15,Kolhapur,KOLHAPUR
+Maharashtra,2014-15,Latur,LATUR
+Maharashtra,2014-15,Nagpur,NAGPUR
+Maharashtra,2014-15,Nanded,NANDED
+Maharashtra,2014-15,Nandurbar,NANDURBAR
+Maharashtra,2014-15,Nashik,NASHIK
+Maharashtra,2014-15,Osmanabad,OSMANABAD
+Maharashtra,2014-15,Palghar,PALGHAR
+Maharashtra,2014-15,Parbhani,PARBHANI
+Maharashtra,2014-15,Pune,PUNE
+Maharashtra,2014-15,Raigarh,RAIGARH
+Maharashtra,2014-15,Ratnagiri,RATNAGIRI
+Maharashtra,2014-15,Sangli,SANGLI
+Maharashtra,2014-15,Satara,SATARA
+Maharashtra,2014-15,Sindhudurg,SINDHUDURG
+Maharashtra,2014-15,Solapur,SOLAPUR
+Maharashtra,2014-15,Thane,THANE
+Maharashtra,2014-15,Wardha,WARDHA
+Maharashtra,2014-15,Washim,WASHIM
+Maharashtra,2014-15,Yavatmal,YAVATMAL
+Maharashtra,2015-16,Ahmednagar,AHMEDNAGAR
+Maharashtra,2015-16,Akola,AKOLA
+Maharashtra,2015-16,Amravati,AMRAVATI
+Maharashtra,2015-16,Aurangabad,AURANGABAD
+Maharashtra,2015-16,Bhandara,BHANDARA
+Maharashtra,2015-16,Bid,BID
+Maharashtra,2015-16,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2015-16,Buldana,BULDANA
+Maharashtra,2015-16,Chandrapur,CHANDRAPUR
+Maharashtra,2015-16,Dhule,DHULE
+Maharashtra,2015-16,Gadchiroli,GADCHIROLI
+Maharashtra,2015-16,Gondiya,GONDIYA
+Maharashtra,2015-16,Hingoli,HINGOLI
+Maharashtra,2015-16,Jalgaon,JALGAON
+Maharashtra,2015-16,Jalna,JALNA
+Maharashtra,2015-16,Kolhapur,KOLHAPUR
+Maharashtra,2015-16,Latur,LATUR
+Maharashtra,2015-16,Nagpur,NAGPUR
+Maharashtra,2015-16,Nanded,NANDED
+Maharashtra,2015-16,Nandurbar,NANDURBAR
+Maharashtra,2015-16,Nashik,NASHIK
+Maharashtra,2015-16,Osmanabad,OSMANABAD
+Maharashtra,2015-16,Palghar,PALGHAR
+Maharashtra,2015-16,Parbhani,PARBHANI
+Maharashtra,2015-16,Pune,PUNE
+Maharashtra,2015-16,Raigarh,RAIGARH
+Maharashtra,2015-16,Ratnagiri,RATNAGIRI
+Maharashtra,2015-16,Sangli,SANGLI
+Maharashtra,2015-16,Satara,SATARA
+Maharashtra,2015-16,Sindhudurg,SINDHUDURG
+Maharashtra,2015-16,Solapur,SOLAPUR
+Maharashtra,2015-16,Thane,THANE
+Maharashtra,2015-16,Wardha,WARDHA
+Maharashtra,2015-16,Washim,WASHIM
+Maharashtra,2015-16,Yavatmal,YAVATMAL
+Maharashtra,2016-17,Ahmednagar,AHMEDNAGAR
+Maharashtra,2016-17,Akola,AKOLA
+Maharashtra,2016-17,Amravati,AMRAVATI
+Maharashtra,2016-17,Aurangabad,AURANGABAD
+Maharashtra,2016-17,Bhandara,BHANDARA
+Maharashtra,2016-17,Bid,BID
+Maharashtra,2016-17,Brihan Mumbai,BRIHAN MUMBAI
+Maharashtra,2016-17,Buldana,BULDANA
+Maharashtra,2016-17,Chandrapur,CHANDRAPUR
+Maharashtra,2016-17,Dhule,DHULE
+Maharashtra,2016-17,Gadchiroli,GADCHIROLI
+Maharashtra,2016-17,Gondiya,GONDIYA
+Maharashtra,2016-17,Hingoli,HINGOLI
+Maharashtra,2016-17,Jalgaon,JALGAON
+Maharashtra,2016-17,Jalna,JALNA
+Maharashtra,2016-17,Kolhapur,KOLHAPUR
+Maharashtra,2016-17,Latur,LATUR
+Maharashtra,2016-17,Nagpur,NAGPUR
+Maharashtra,2016-17,Nanded,NANDED
+Maharashtra,2016-17,Nandurbar,NANDURBAR
+Maharashtra,2016-17,Nashik,NASHIK
+Maharashtra,2016-17,Osmanabad,OSMANABAD
+Maharashtra,2016-17,Palghar,PALGHAR
+Maharashtra,2016-17,Parbhani,PARBHANI
+Maharashtra,2016-17,Pune,PUNE
+Maharashtra,2016-17,Raigarh,RAIGARH
+Maharashtra,2016-17,Ratnagiri,RATNAGIRI
+Maharashtra,2016-17,Sangli,SANGLI
+Maharashtra,2016-17,Satara,SATARA
+Maharashtra,2016-17,Sindhudurg,SINDHUDURG
+Maharashtra,2016-17,Solapur,SOLAPUR
+Maharashtra,2016-17,Thane,THANE
+Maharashtra,2016-17,Wardha,WARDHA
+Maharashtra,2016-17,Washim,WASHIM
+Maharashtra,2016-17,Yavatmal,YAVATMAL
+Telangana,2014-15,Adilabad,ADILABAD
+Telangana,2014-15,Hyderabad,HYDERABAD
+Telangana,2014-15,Karim Nagar,KARIM NAGAR
+Telangana,2014-15,Khammam,KHAMMAM
+Telangana,2014-15,Mahbubnagar,MAHBUBNAGAR
+Telangana,2014-15,Medak,MEDAK
+Telangana,2014-15,Nalgonda,NALGONDA
+Telangana,2014-15,Nizamabad,NIZAMABAD
+Telangana,2014-15,Ranga Reddy,RANGA REDDY
+Telangana,2014-15,Warangal,WARANGAL
+Telangana,2015-16,Adilabad,ADILABAD
+Telangana,2015-16,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM
+Telangana,2015-16,Hyderabad,HYDERABAD
+Telangana,2015-16,JAGITIAL,JAGITIAL
+Telangana,2015-16,JANGOAN,JANGOAN
+Telangana,2015-16,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY
+Telangana,2015-16,JOGULAMBA GADWAL,JOGULAMBA GADWAL
+Telangana,2015-16,KAMAREDDY,KAMAREDDY
+Telangana,2015-16,Karim Nagar,KARIM NAGAR
+Telangana,2015-16,Khammam,KHAMMAM
+Telangana,2015-16,KOMARAM BHEEM,KOMARAM BHEEM
+Telangana,2015-16,MAHABUBABAD,MAHABUBABAD
+Telangana,2015-16,Mahbubnagar,MAHBUBNAGAR
+Telangana,2015-16,MANCHERIAL,MANCHERIAL
+Telangana,2015-16,Medak,MEDAK
+Telangana,2015-16,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI
+Telangana,2015-16,NAGARKURNOOL,NAGARKURNOOL
+Telangana,2015-16,Nalgonda,NALGONDA
+Telangana,2015-16,NIRMAL,NIRMAL
+Telangana,2015-16,Nizamabad,NIZAMABAD
+Telangana,2015-16,PEDDAPALLI,PEDDAPALLI
+Telangana,2015-16,RAJANNA SIRCILLA,RAJANNA SIRCILLA
+Telangana,2015-16,Ranga Reddy,RANGA REDDY
+Telangana,2015-16,SANGAREDDY,SANGAREDDY
+Telangana,2015-16,SIDDIPET,SIDDIPET
+Telangana,2015-16,SURYAPET,SURYAPET
+Telangana,2015-16,VIKARABAD,VIKARABAD
+Telangana,2015-16,WANAPARTHY,WANAPARTHY
+Telangana,2015-16,WARANGAL RURAL,WARANGAL RURAL
+Telangana,2015-16,Warangal Urban,WARANGAL URBAN
+Telangana,2015-16,YADADRI BHONAGIRI,YADADRI BHONAGIRI
+Telangana,2016-17,Adilabad,ADILABAD
+Telangana,2016-17,BHADRADRI KOTHAGUDEM,BHADRADRI KOTHAGUDEM
+Telangana,2016-17,Hyderabad,HYDERABAD
+Telangana,2016-17,JAGITIAL,JAGITIAL
+Telangana,2016-17,JANGOAN,JANGOAN
+Telangana,2016-17,JAYASHANKAR BHUPALPALLY,JAYASHANKAR BHUPALPALLY
+Telangana,2016-17,JOGULAMBA GADWAL,JOGULAMBA GADWAL
+Telangana,2016-17,KAMAREDDY,KAMAREDDY
+Telangana,2016-17,Karim Nagar,KARIM NAGAR
+Telangana,2016-17,Khammam,KHAMMAM
+Telangana,2016-17,KOMARAM BHEEM,KOMARAM BHEEM
+Telangana,2016-17,MAHABUBABAD,MAHABUBABAD
+Telangana,2016-17,Mahbubnagar,MAHBUBNAGAR
+Telangana,2016-17,MANCHERIAL,MANCHERIAL
+Telangana,2016-17,Medak,MEDAK
+Telangana,2016-17,MEDCHAL MALKAJGIRI,MEDCHAL MALKAJGIRI
+Telangana,2016-17,NAGARKURNOOL,NAGARKURNOOL
+Telangana,2016-17,Nalgonda,NALGONDA
+Telangana,2016-17,NIRMAL,NIRMAL
+Telangana,2016-17,Nizamabad,NIZAMABAD
+Telangana,2016-17,PEDDAPALLI,PEDDAPALLI
+Telangana,2016-17,RAJANNA SIRCILLA,RAJANNA SIRCILLA
+Telangana,2016-17,Ranga Reddy,RANGA REDDY
+Telangana,2016-17,SANGAREDDY,SANGAREDDY
+Telangana,2016-17,SIDDIPET,SIDDIPET
+Telangana,2016-17,SURYAPET,SURYAPET
+Telangana,2016-17,VIKARABAD,VIKARABAD
+Telangana,2016-17,WANAPARTHY,WANAPARTHY
+Telangana,2016-17,WARANGAL RURAL,WARANGAL RURAL
+Telangana,2016-17,Warangal Urban,WARANGAL URBAN
+Telangana,2016-17,YADADRI BHONAGIRI,YADADRI BHONAGIRI

@@ -1,0 +1,3 @@
+apr2016_private_share_districtW                avg_all_post  est  -4.11 | orig [ -4.92,  -3.31] | breakdown RM 0.2 | SD 0 | open-endpoint rows 10
+apr2016_private_share_districtW                first_year    est  -5.20 | orig [ -6.02,  -4.38] | breakdown RM 0.4 | SD 0.25 | open-endpoint rows 0
+apr2016_private_share_districtW                first_quarter est  -3.69 | orig [ -4.83,  -2.56] | breakdown RM 0.6 | SD 0.5 | open-endpoint rows 0

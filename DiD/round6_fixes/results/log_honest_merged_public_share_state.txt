@@ -1,0 +1,3 @@
+merged_public_share_state                      avg_all_post  est   3.25 | orig [  2.71,   3.79] | breakdown RM 0.2 | SD 0 | open-endpoint rows 5
+merged_public_share_state                      first_year    est   5.39 | orig [  4.82,   5.96] | breakdown RM 0.6 | SD 0.5 | open-endpoint rows 0
+merged_public_share_state                      first_quarter est   3.99 | orig [  2.88,   5.10] | breakdown RM 1 | SD 1.4 | open-endpoint rows 0

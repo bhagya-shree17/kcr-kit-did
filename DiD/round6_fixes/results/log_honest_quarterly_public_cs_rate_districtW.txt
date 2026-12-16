@@ -1,0 +1,3 @@
+quarterly_public_cs_rate_districtW             avg_all_post  est   2.11 | orig [  1.78,   2.44] | breakdown RM 0.1 | SD 0.2 | open-endpoint rows 3
+quarterly_public_cs_rate_districtW             first_year    est   2.41 | orig [  1.90,   2.92] | breakdown RM 0.25 | SD 0 | open-endpoint rows 0
+quarterly_public_cs_rate_districtW             first_quarter est   1.86 | orig [  1.24,   2.48] | breakdown RM 0.4 | SD 1.8 | open-endpoint rows 0

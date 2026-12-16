@@ -1,0 +1,33 @@
+window,outcome,state,districts,kept,dropped,pre_months,post_months
+apr2016,public_share,Telangana,10,7,KHAMMAM; MAHBUBNAGAR; MEDAK,14,32
+apr2016,public_share,Andhra Pradesh,13,12,NELLORE,14,32
+apr2016,public_share,Karnataka,30,30,,14,32
+apr2016,public_share,Maharashtra,35,34,NANDURBAR,14,32
+apr2016,private_share,Telangana,10,7,KHAMMAM; MAHBUBNAGAR; MEDAK,14,32
+apr2016,private_share,Andhra Pradesh,13,12,NELLORE,14,32
+apr2016,private_share,Karnataka,30,30,,14,32
+apr2016,private_share,Maharashtra,35,34,NANDURBAR,14,32
+apr2016,home_share,Telangana,10,7,KHAMMAM; MAHBUBNAGAR; MEDAK,14,32
+apr2016,home_share,Andhra Pradesh,13,12,NELLORE,14,32
+apr2016,home_share,Karnataka,30,30,,14,32
+apr2016,home_share,Maharashtra,35,34,NANDURBAR,14,32
+apr2016,public_share_of_institutional,Telangana,10,7,KHAMMAM; MAHBUBNAGAR; MEDAK,14,32
+apr2016,public_share_of_institutional,Andhra Pradesh,13,12,NELLORE,14,32
+apr2016,public_share_of_institutional,Karnataka,30,30,,14,32
+apr2016,public_share_of_institutional,Maharashtra,35,34,NANDURBAR,14,32
+apr2016,public_cs_rate,Telangana,10,10,,14,32
+apr2016,public_cs_rate,Andhra Pradesh,13,13,,14,32
+apr2016,public_cs_rate,Karnataka,30,30,,14,32
+apr2016,public_cs_rate,Maharashtra,35,35,,14,32
+apr2016,private_cs_rate,Telangana,10,3,HYDERABAD; KARIM NAGAR; KHAMMAM; MAHBUBNAGAR; MEDAK; RANGA REDDY; WARANGAL,14,32
+apr2016,private_cs_rate,Andhra Pradesh,13,9,GUNTUR; KRISHNA; NELLORE; VIZIANAGARAM,14,32
+apr2016,private_cs_rate,Karnataka,30,30,,14,32
+apr2016,private_cs_rate,Maharashtra,35,33,NANDURBAR; PARBHANI,14,32
+apr2015,public_cs_rate,Telangana,10,10,,26,32
+apr2015,public_cs_rate,Andhra Pradesh,13,13,,26,32
+apr2015,public_cs_rate,Karnataka,30,30,,26,32
+apr2015,public_cs_rate,Maharashtra,35,35,,26,32
+apr2015,private_cs_rate,Telangana,10,3,HYDERABAD; KARIM NAGAR; KHAMMAM; MAHBUBNAGAR; MEDAK; RANGA REDDY; WARANGAL,26,32
+apr2015,private_cs_rate,Andhra Pradesh,13,8,GUNTUR; KRISHNA; NELLORE; VIZIANAGARAM; WEST GODAVARI,26,32
+apr2015,private_cs_rate,Karnataka,30,30,,26,32
+apr2015,private_cs_rate,Maharashtra,35,33,NANDURBAR; PARBHANI,26,32

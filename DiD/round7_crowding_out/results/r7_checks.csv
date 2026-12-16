@@ -1,0 +1,6 @@
+check,result,detail
+C1 state DiD from raw counts,PASS,max abs diff 2.22e-15
+C2 district W by WLS with dummies,PASS,max abs diff 1.60e-13
+C3 adding-up,PASS,max deviation 3.55e-15
+C4 randomization p-values,PASS,"max abs diff 0.00e+00; draws per design {'B1': 1000, 'B2': 1000}"
+C5 link to round 6,PASS,round-6 public share DiD 4.811 pp; count-index public DiD 4.179; share identity holds
