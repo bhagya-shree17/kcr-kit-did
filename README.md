@@ -6,7 +6,7 @@ Term paper, Causal Methods in Health Economics and Public Policy (ECO717), IIT K
 
 ## Question
 
-In June 2017 Telangana launched the KCR Kit scheme, a cash transfer paid only to women who give birth in a public hospital. We ask whether it moved births from private hospitals and homes into public hospitals, and whether it changed C-section rates.
+In June 2017 Telangana launched the KCR Kit scheme, a cash transfer paid only to women who give birth in a public hospital. I ask whether it moved births from private hospitals and homes into public hospitals, and whether it changed C-section rates.
 
 ## Data
 
@@ -22,7 +22,7 @@ The result is a panel of 7,596 district-months, and an analysis panel with Telan
 ## Methods
 
 - Difference-in-differences and event studies at state and district level, with Andhra Pradesh as the main comparison state.
-- **Randomisation inference** for a single treated state: Newey–West standard errors flagged 57–71% of placebo dates in the pre-period as significant, so we do not rely on them.
+- **Randomisation inference** for a single treated state: Newey–West standard errors flagged 57–71% of placebo dates in the pre-period as significant, so I do not rely on them.
 - Robustness: synthetic difference-in-differences, HonestDiD bounds on violations of parallel trends, alternative samples and comparison states.
 - **Crowding out:** a count-based DiD on monthly deliveries by provider, to see where the extra public-hospital births came from.
 
