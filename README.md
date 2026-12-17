@@ -1,6 +1,5 @@
 # Difference in Deliveries: Evaluating Telangana's KCR Kit Maternity Scheme
 
-Arsh Aryan, Bhagyashree and Sanghamitra Tomar
 Term paper, Causal Methods in Health Economics and Public Policy (ECO717), IIT Kanpur, November 2026
 
 **Paper:** [`paper/KCR_Kit_term_paper.pdf`](paper/KCR_Kit_term_paper.pdf)
