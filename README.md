@@ -6,7 +6,7 @@ Term paper, Causal Methods in Health Economics and Public Policy (ECO717), IIT K
 
 ## Question
 
-In June 2017 Telangana launched the KCR Kit scheme, a cash transfer paid only to women who give birth in a public hospital. I ask whether it moved births from private hospitals and homes into public hospitals, and whether it changed C-section rates.
+In June 2017 Telangana launched the KCR Kit scheme, a cash transfer paid only to women who give birth in a public hospital. This paper examines whether it moved births from private hospitals and homes into public hospitals, and whether it changed C-section rates.
 
 ## Data
 
